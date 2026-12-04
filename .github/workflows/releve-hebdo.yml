@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: releve-hebdo
@@ -28,7 +29,8 @@ jobs:
       - name: Relever les annonces sur Apify
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python scripts/fetch_apify.py
+        # Un second essai complet 5 minutes plus tard si le premier échoue (site source ou Apify indisponible un moment)
+        run: python scripts/fetch_apify.py || (echo "Premier essai en échec, nouvel essai dans 5 minutes" && sleep 300 && python scripts/fetch_apify.py)
 
       - name: Régénérer les pages
         run: python scripts/build_site.py
@@ -44,3 +46,14 @@ jobs:
             git commit -m "Relevé du $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # En cas d'échec, une issue GitHub est ouverte : le propriétaire du dépôt est prévenu par email
+      # (les échecs du 23 et du 30 novembre 2026 étaient passés inaperçus).
+      - name: Signaler l'échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Relevé du $(date -u +%Y-%m-%d) en échec" \
+            --body "Le relevé hebdomadaire a échoué, le site garde le relevé précédent. Journal : ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Une fois la cause corrigée, relancer depuis l'onglet Actions (Relevé hebdomadaire, Run workflow), puis fermer cette issue."
