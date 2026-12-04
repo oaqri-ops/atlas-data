@@ -1,22 +1,5488 @@
 {
- "n": 12356,
- "median": 12497,
- "median_price": 1276600,
+ "n": 12351,
+ "median": 12487,
+ "median_price": 1280000,
  "median_surface": 98,
- "min": 2000,
+ "min": 2027,
  "max": 100000,
- "cross_dups": 1422,
- "raw": 18709,
- "date": "2026-11-18",
+ "cross_dups": 1521,
+ "raw": 18762,
+ "date": "2026-12-04",
  "source": "avito+mubawab",
  "source_name": "Avito et Mubawab",
- "changes": null,
+ "changes": {
+  "new": 1243,
+  "gone": 1137,
+  "cuts": [
+   {
+    "id": "58789238",
+    "district": "Anfa",
+    "surface": 118,
+    "bedrooms": 2,
+    "before": 3650000,
+    "after": 1650000,
+    "pct": -0.547945205479452
+   },
+   {
+    "id": "58473075",
+    "district": "Dar Bouazza",
+    "surface": 71,
+    "bedrooms": 2,
+    "before": 1635000,
+    "after": 890000,
+    "pct": -0.45565749235474007
+   },
+   {
+    "id": "8448102",
+    "district": "Les Princesses",
+    "surface": 140,
+    "bedrooms": 2,
+    "before": 4100000,
+    "after": 2650000,
+    "pct": -0.35365853658536583
+   },
+   {
+    "id": "58725700",
+    "district": "Anfa",
+    "surface": 70,
+    "bedrooms": 2,
+    "before": 2600000,
+    "after": 1750000,
+    "pct": -0.32692307692307687
+   },
+   {
+    "id": "8448887",
+    "district": "Les Princesses",
+    "surface": 40,
+    "bedrooms": 1,
+    "before": 1200000,
+    "after": 930000,
+    "pct": -0.22499999999999998
+   },
+   {
+    "id": "57853340",
+    "district": "Autre secteur",
+    "surface": 72,
+    "bedrooms": 1,
+    "before": 2400000,
+    "after": 1900000,
+    "pct": -0.20833333333333337
+   },
+   {
+    "id": "8264319",
+    "district": "Sidi Maarouf",
+    "surface": 116,
+    "bedrooms": 3,
+    "before": 1250000,
+    "after": 1000000,
+    "pct": -0.19999999999999996
+   },
+   {
+    "id": "56160232",
+    "district": "Al Mostakbal",
+    "surface": 116,
+    "bedrooms": 3,
+    "before": 1250000,
+    "after": 1000000,
+    "pct": -0.19999999999999996
+   },
+   {
+    "id": "58593010",
+    "district": "Quartier des Hôpitaux",
+    "surface": 53,
+    "bedrooms": 1,
+    "before": 1110000,
+    "after": 900000,
+    "pct": -0.18918918918918914
+   },
+   {
+    "id": "57584772",
+    "district": "2 Mars",
+    "surface": 85,
+    "bedrooms": 2,
+    "before": 1500000,
+    "after": 1220000,
+    "pct": -0.18666666666666665
+   },
+   {
+    "id": "58212536",
+    "district": "Sidi Moumen",
+    "surface": 72,
+    "bedrooms": 1,
+    "before": 700000,
+    "after": 587000,
+    "pct": -0.16142857142857148
+   },
+   {
+    "id": "58373121",
+    "district": "Les Princesses",
+    "surface": 149,
+    "bedrooms": 3,
+    "before": 2850000,
+    "after": 2400000,
+    "pct": -0.1578947368421053
+   },
+   {
+    "id": "8429257",
+    "district": "Gauthier",
+    "surface": 121,
+    "bedrooms": 2,
+    "before": 2700000,
+    "after": 2300000,
+    "pct": -0.14814814814814814
+   },
+   {
+    "id": "8442080",
+    "district": "Maârif Extension",
+    "surface": 71,
+    "bedrooms": 1,
+    "before": 1290000,
+    "after": 1100000,
+    "pct": -0.1472868217054264
+   },
+   {
+    "id": "58951544",
+    "district": "Maarif",
+    "surface": 71,
+    "bedrooms": 1,
+    "before": 1290000,
+    "after": 1100000,
+    "pct": -0.1472868217054264
+   },
+   {
+    "id": "8447379",
+    "district": "Beauséjour",
+    "surface": 100,
+    "bedrooms": 3,
+    "before": 1400000,
+    "after": 1200000,
+    "pct": -0.1428571428571429
+   },
+   {
+    "id": "57715291",
+    "district": "Quartier des Hôpitaux",
+    "surface": 134,
+    "bedrooms": 3,
+    "before": 1400000,
+    "after": 1200000,
+    "pct": -0.1428571428571429
+   },
+   {
+    "id": "8139805",
+    "district": "Anfa",
+    "surface": 49,
+    "bedrooms": 1,
+    "before": 1100000,
+    "after": 950000,
+    "pct": -0.13636363636363635
+   },
+   {
+    "id": "8324173",
+    "district": "Les Princesses",
+    "surface": 40,
+    "bedrooms": 1,
+    "before": 1100000,
+    "after": 950000,
+    "pct": -0.13636363636363635
+   },
+   {
+    "id": "8205085",
+    "district": "Oasis",
+    "surface": 98,
+    "bedrooms": 3,
+    "before": 1900000,
+    "after": 1650000,
+    "pct": -0.13157894736842102
+   },
+   {
+    "id": "56865481",
+    "district": "Maarif",
+    "surface": 98,
+    "bedrooms": 3,
+    "before": 1900000,
+    "after": 1650000,
+    "pct": -0.13157894736842102
+   },
+   {
+    "id": "8226710",
+    "district": "Ain Sebaa",
+    "surface": 42,
+    "bedrooms": 1,
+    "before": 650000,
+    "after": 567000,
+    "pct": -0.12769230769230766
+   },
+   {
+    "id": "57935842",
+    "district": "Autre secteur",
+    "surface": 112,
+    "bedrooms": 2,
+    "before": 1600000,
+    "after": 1400000,
+    "pct": -0.125
+   },
+   {
+    "id": "57878463",
+    "district": "Californie",
+    "surface": 93,
+    "bedrooms": 2,
+    "before": 1420000,
+    "after": 1250000,
+    "pct": -0.11971830985915488
+   },
+   {
+    "id": "58925866",
+    "district": "Franceville",
+    "surface": 104,
+    "bedrooms": 2,
+    "before": 2150000,
+    "after": 1900000,
+    "pct": -0.11627906976744184
+   },
+   {
+    "id": "58478277",
+    "district": "Quartier des Hôpitaux",
+    "surface": 156,
+    "bedrooms": 3,
+    "before": 2850000,
+    "after": 2525000,
+    "pct": -0.11403508771929827
+   },
+   {
+    "id": "58960810",
+    "district": "Maarif",
+    "surface": 163,
+    "bedrooms": 3,
+    "before": 2200000,
+    "after": 1950000,
+    "pct": -0.11363636363636365
+   },
+   {
+    "id": "56528220",
+    "district": "Bouskoura",
+    "surface": 77,
+    "bedrooms": 2,
+    "before": 1350000,
+    "after": 1200000,
+    "pct": -0.11111111111111116
+   },
+   {
+    "id": "58647225",
+    "district": "Dar Bouazza",
+    "surface": 70,
+    "bedrooms": 2,
+    "before": 348000,
+    "after": 310000,
+    "pct": -0.10919540229885061
+   },
+   {
+    "id": "58918451",
+    "district": "Sidi Moumen",
+    "surface": 73,
+    "bedrooms": 2,
+    "before": 657000,
+    "after": 587000,
+    "pct": -0.106544901065449
+   },
+   {
+    "id": "58186558",
+    "district": "Sidi Bernoussi",
+    "surface": 71,
+    "bedrooms": 2,
+    "before": 547681,
+    "after": 490000,
+    "pct": -0.10531860699932993
+   },
+   {
+    "id": "59091277",
+    "district": "Sidi Moumen",
+    "surface": 75,
+    "bedrooms": 3,
+    "before": 580000,
+    "after": 520000,
+    "pct": -0.10344827586206895
+   },
+   {
+    "id": "58991114",
+    "district": "Oasis",
+    "surface": 61,
+    "bedrooms": 1,
+    "before": 1500000,
+    "after": 1350000,
+    "pct": -0.09999999999999998
+   },
+   {
+    "id": "59086343",
+    "district": "Oulfa",
+    "surface": 58,
+    "bedrooms": 2,
+    "before": 500000,
+    "after": 450000,
+    "pct": -0.09999999999999998
+   },
+   {
+    "id": "58798071",
+    "district": "Maarif",
+    "surface": 131,
+    "bedrooms": 3,
+    "before": 2000000,
+    "after": 1800000,
+    "pct": -0.09999999999999998
+   },
+   {
+    "id": "58710009",
+    "district": "Sidi Belyout",
+    "surface": 86,
+    "bedrooms": 2,
+    "before": 1100000,
+    "after": 990000,
+    "pct": -0.09999999999999998
+   },
+   {
+    "id": "57878699",
+    "district": "La Gironde",
+    "surface": 144,
+    "bedrooms": 2,
+    "before": 1600000,
+    "after": 1440000,
+    "pct": -0.09999999999999998
+   },
+   {
+    "id": "58979594",
+    "district": "Dar Bouazza",
+    "surface": 76,
+    "bedrooms": 3,
+    "before": 1200000,
+    "after": 1090000,
+    "pct": -0.09166666666666667
+   },
+   {
+    "id": "59085574",
+    "district": "Bourgogne",
+    "surface": 70,
+    "bedrooms": 1,
+    "before": 1650000,
+    "after": 1500000,
+    "pct": -0.09090909090909094
+   },
+   {
+    "id": "8438220",
+    "district": "Hermitage",
+    "surface": 40,
+    "bedrooms": 1,
+    "before": 1150000,
+    "after": 1050000,
+    "pct": -0.08695652173913049
+   },
+   {
+    "id": "8443487",
+    "district": "Beauséjour",
+    "surface": 104,
+    "bedrooms": 3,
+    "before": 1050000,
+    "after": 960000,
+    "pct": -0.08571428571428574
+   },
+   {
+    "id": "58807718",
+    "district": "Sidi Moumen",
+    "surface": 55,
+    "bedrooms": 2,
+    "before": 360000,
+    "after": 330000,
+    "pct": -0.08333333333333337
+   },
+   {
+    "id": "51381100",
+    "district": "La Gironde",
+    "surface": 104,
+    "bedrooms": 3,
+    "before": 1069000,
+    "after": 980000,
+    "pct": -0.08325537885874645
+   },
+   {
+    "id": "58921227",
+    "district": "Californie",
+    "surface": 122,
+    "bedrooms": 3,
+    "before": 2450000,
+    "after": 2250000,
+    "pct": -0.08163265306122447
+   },
+   {
+    "id": "8156543",
+    "district": "Gauthier",
+    "surface": 55,
+    "bedrooms": 1,
+    "before": 1520000,
+    "after": 1400000,
+    "pct": -0.07894736842105265
+   },
+   {
+    "id": "8394717",
+    "district": "Racine",
+    "surface": 282,
+    "bedrooms": 4,
+    "before": 5200000,
+    "after": 4800000,
+    "pct": -0.07692307692307687
+   },
+   {
+    "id": "58905425",
+    "district": "Sidi Moumen",
+    "surface": 67,
+    "bedrooms": 2,
+    "before": 650000,
+    "after": 600000,
+    "pct": -0.07692307692307687
+   },
+   {
+    "id": "58655658",
+    "district": "Californie",
+    "surface": 186,
+    "bedrooms": 4,
+    "before": 2700000,
+    "after": 2500000,
+    "pct": -0.07407407407407407
+   },
+   {
+    "id": "58617914",
+    "district": "Aïn Borja",
+    "surface": 126,
+    "bedrooms": 3,
+    "before": 890000,
+    "after": 825000,
+    "pct": -0.0730337078651685
+   },
+   {
+    "id": "8416640",
+    "district": "Casablanca Finance City",
+    "surface": 80,
+    "bedrooms": 1,
+    "before": 2080000,
+    "after": 1930000,
+    "pct": -0.07211538461538458
+   },
+   {
+    "id": "58775099",
+    "district": "Bournazil",
+    "surface": 109,
+    "bedrooms": 3,
+    "before": 700000,
+    "after": 650000,
+    "pct": -0.0714285714285714
+   },
+   {
+    "id": "58997394",
+    "district": "Oulfa",
+    "surface": 56,
+    "bedrooms": 2,
+    "before": 560000,
+    "after": 520000,
+    "pct": -0.0714285714285714
+   },
+   {
+    "id": "58920350",
+    "district": "Oulfa",
+    "surface": 54,
+    "bedrooms": 2,
+    "before": 560000,
+    "after": 520000,
+    "pct": -0.0714285714285714
+   },
+   {
+    "id": "58604273",
+    "district": "Riviera",
+    "surface": 139,
+    "bedrooms": 3,
+    "before": 2100000,
+    "after": 1950000,
+    "pct": -0.0714285714285714
+   },
+   {
+    "id": "58317925",
+    "district": "Belvédère",
+    "surface": 89,
+    "bedrooms": 2,
+    "before": 1400000,
+    "after": 1300000,
+    "pct": -0.0714285714285714
+   },
+   {
+    "id": "8373273",
+    "district": "Al Osra",
+    "surface": 120,
+    "bedrooms": 4,
+    "before": 1150000,
+    "after": 1070000,
+    "pct": -0.06956521739130439
+   },
+   {
+    "id": "8129047",
+    "district": "Belvédère",
+    "surface": 106,
+    "bedrooms": 2,
+    "before": 1525000,
+    "after": 1420000,
+    "pct": -0.06885245901639347
+   },
+   {
+    "id": "57111930",
+    "district": "Ain Sebaa",
+    "surface": 82,
+    "bedrooms": 3,
+    "before": 880000,
+    "after": 820000,
+    "pct": -0.06818181818181823
+   },
+   {
+    "id": "58226448",
+    "district": "Sidi Moumen",
+    "surface": 64,
+    "bedrooms": 2,
+    "before": 590000,
+    "after": 550000,
+    "pct": -0.06779661016949157
+   },
+   {
+    "id": "56368025",
+    "district": "Mandarona",
+    "surface": 95,
+    "bedrooms": 2,
+    "before": 900000,
+    "after": 840000,
+    "pct": -0.06666666666666665
+   },
+   {
+    "id": "8437331",
+    "district": "C.I.L",
+    "surface": 176,
+    "bedrooms": 3,
+    "before": 3000000,
+    "after": 2800000,
+    "pct": -0.06666666666666665
+   },
+   {
+    "id": "57900553",
+    "district": "Hay Hassani",
+    "surface": 61,
+    "bedrooms": 2,
+    "before": 450000,
+    "after": 420000,
+    "pct": -0.06666666666666665
+   },
+   {
+    "id": "58242506",
+    "district": "Hay Moulay Rachid",
+    "surface": 74,
+    "bedrooms": 2,
+    "before": 460000,
+    "after": 430000,
+    "pct": -0.06521739130434778
+   },
+   {
+    "id": "8433196",
+    "district": "Val Fleuri",
+    "surface": 162,
+    "bedrooms": 3,
+    "before": 2350000,
+    "after": 2200000,
+    "pct": -0.06382978723404253
+   },
+   {
+    "id": "8341226",
+    "district": "Lusitania",
+    "surface": 124,
+    "bedrooms": 2,
+    "before": 950000,
+    "after": 890000,
+    "pct": -0.06315789473684208
+   },
+   {
+    "id": "59098500",
+    "district": "Autre secteur",
+    "surface": 140,
+    "bedrooms": 3,
+    "before": 950000,
+    "after": 890000,
+    "pct": -0.06315789473684208
+   },
+   {
+    "id": "8382949",
+    "district": "Maarif",
+    "surface": 163,
+    "bedrooms": 2,
+    "before": 3200000,
+    "after": 3000000,
+    "pct": -0.0625
+   },
+   {
+    "id": "58175170",
+    "district": "Sidi Maarouf",
+    "surface": 135,
+    "bedrooms": 3,
+    "before": 1120000,
+    "after": 1050000,
+    "pct": -0.0625
+   },
+   {
+    "id": "57643131",
+    "district": "Autre secteur",
+    "surface": 79,
+    "bedrooms": 2,
+    "before": 800000,
+    "after": 750000,
+    "pct": -0.0625
+   },
+   {
+    "id": "58447282",
+    "district": "Alsace Lorraine",
+    "surface": 105,
+    "bedrooms": 2,
+    "before": 1700000,
+    "after": 1600000,
+    "pct": -0.05882352941176472
+   },
+   {
+    "id": "8450364",
+    "district": "Ben Ejdia",
+    "surface": 70,
+    "bedrooms": 2,
+    "before": 900000,
+    "after": 850000,
+    "pct": -0.05555555555555558
+   },
+   {
+    "id": "58856040",
+    "district": "2 Mars",
+    "surface": 160,
+    "bedrooms": 3,
+    "before": 1800000,
+    "after": 1700000,
+    "pct": -0.05555555555555558
+   },
+   {
+    "id": "8393994",
+    "district": "Oasis",
+    "surface": 50,
+    "bedrooms": 1,
+    "before": 1450000,
+    "after": 1370000,
+    "pct": -0.05517241379310345
+   },
+   {
+    "id": "59028585",
+    "district": "Bourgogne",
+    "surface": 114,
+    "bedrooms": 3,
+    "before": 1850000,
+    "after": 1750000,
+    "pct": -0.05405405405405406
+   },
+   {
+    "id": "57345292",
+    "district": "Oulfa",
+    "surface": 46,
+    "bedrooms": 2,
+    "before": 280000,
+    "after": 265000,
+    "pct": -0.0535714285714286
+   },
+   {
+    "id": "56981175",
+    "district": "C.I.L",
+    "surface": 151,
+    "bedrooms": 3,
+    "before": 1900000,
+    "after": 1800000,
+    "pct": -0.052631578947368474
+   },
+   {
+    "id": "57679930",
+    "district": "Anfa",
+    "surface": 140,
+    "bedrooms": 3,
+    "before": 2300000,
+    "after": 2180000,
+    "pct": -0.05217391304347829
+   },
+   {
+    "id": "8428675",
+    "district": "Les Princesses",
+    "surface": 178,
+    "bedrooms": 3,
+    "before": 3900000,
+    "after": 3700000,
+    "pct": -0.05128205128205132
+   },
+   {
+    "id": "8377942",
+    "district": "Dar Bouazza",
+    "surface": 232,
+    "bedrooms": 2,
+    "before": 1950000,
+    "after": 1850000,
+    "pct": -0.05128205128205132
+   },
+   {
+    "id": "59085794",
+    "district": "Nassim",
+    "surface": 126,
+    "bedrooms": 3,
+    "before": 1570000,
+    "after": 1490000,
+    "pct": -0.05095541401273884
+   },
+   {
+    "id": "58845937",
+    "district": "Roches Noires",
+    "surface": 112,
+    "bedrooms": 2,
+    "before": 800000,
+    "after": 760000,
+    "pct": -0.050000000000000044
+   },
+   {
+    "id": "58287157",
+    "district": "Hay Mohammadi",
+    "surface": 96,
+    "bedrooms": 3,
+    "before": 800000,
+    "after": 760000,
+    "pct": -0.050000000000000044
+   },
+   {
+    "id": "58587423",
+    "district": "Oulfa",
+    "surface": 55,
+    "bedrooms": 2,
+    "before": 400000,
+    "after": 380000,
+    "pct": -0.050000000000000044
+   },
+   {
+    "id": "56876624",
+    "district": "Belvédère",
+    "surface": 111,
+    "bedrooms": 2,
+    "before": 1000000,
+    "after": 950000,
+    "pct": -0.050000000000000044
+   },
+   {
+    "id": "8371183",
+    "district": "Gauthier",
+    "surface": 223,
+    "bedrooms": 4,
+    "before": 3100000,
+    "after": 2950000,
+    "pct": -0.048387096774193505
+   },
+   {
+    "id": "8450682",
+    "district": "Maârif Extension",
+    "surface": 88,
+    "bedrooms": 2,
+    "before": 1050000,
+    "after": 1000000,
+    "pct": -0.04761904761904767
+   },
+   {
+    "id": "58643635",
+    "district": "Palmier",
+    "surface": 56,
+    "bedrooms": 1,
+    "before": 1176000,
+    "after": 1120000,
+    "pct": -0.04761904761904767
+   },
+   {
+    "id": "59087498",
+    "district": "Autre secteur",
+    "surface": 88,
+    "bedrooms": 2,
+    "before": 1050000,
+    "after": 1000000,
+    "pct": -0.04761904761904767
+   },
+   {
+    "id": "58861807",
+    "district": "Aïn Chock",
+    "surface": 77,
+    "bedrooms": 2,
+    "before": 840000,
+    "after": 800000,
+    "pct": -0.04761904761904767
+   },
+   {
+    "id": "8342372",
+    "district": "Californie",
+    "surface": 151,
+    "bedrooms": 2,
+    "before": 2229600,
+    "after": 2123780,
+    "pct": -0.04746142805884468
+   },
+   {
+    "id": "8064230",
+    "district": "Les Princesses",
+    "surface": 143,
+    "bedrooms": 3,
+    "before": 2217620,
+    "after": 2112370,
+    "pct": -0.04746079129877978
+   },
+   {
+    "id": "57572364",
+    "district": "Hay Hassani",
+    "surface": 157,
+    "bedrooms": 3,
+    "before": 2157740,
+    "after": 2055340,
+    "pct": -0.04745706155514562
+   },
+   {
+    "id": "8333453",
+    "district": "Beauséjour",
+    "surface": 129,
+    "bedrooms": 2,
+    "before": 1678710,
+    "after": 1599060,
+    "pct": -0.04744714691638219
+   },
+   {
+    "id": "57868228",
+    "district": "Hay Hassani",
+    "surface": 129,
+    "bedrooms": 2,
+    "before": 1678709,
+    "after": 1599064,
+    "pct": -0.04744419670115552
+   },
+   {
+    "id": "58734514",
+    "district": "Aïn Diab",
+    "surface": 298,
+    "bedrooms": 3,
+    "before": 4300000,
+    "after": 4100000,
+    "pct": -0.046511627906976716
+   },
+   {
+    "id": "8386171",
+    "district": "Gauthier",
+    "surface": 142,
+    "bedrooms": 2,
+    "before": 2200000,
+    "after": 2100000,
+    "pct": -0.045454545454545414
+   },
+   {
+    "id": "59091411",
+    "district": "Bouskoura",
+    "surface": 92,
+    "bedrooms": 2,
+    "before": 1100000,
+    "after": 1050000,
+    "pct": -0.045454545454545414
+   },
+   {
+    "id": "8338852",
+    "district": "Belvédère",
+    "surface": 92,
+    "bedrooms": 2,
+    "before": 1150000,
+    "after": 1100000,
+    "pct": -0.04347826086956519
+   },
+   {
+    "id": "58434131",
+    "district": "Lissasfa",
+    "surface": 105,
+    "bedrooms": 3,
+    "before": 1150000,
+    "after": 1100000,
+    "pct": -0.04347826086956519
+   },
+   {
+    "id": "57993208",
+    "district": "Val Fleuri",
+    "surface": 160,
+    "bedrooms": 3,
+    "before": 2300000,
+    "after": 2200000,
+    "pct": -0.04347826086956519
+   },
+   {
+    "id": "8356075",
+    "district": "Dar Bouazza",
+    "surface": 137,
+    "bedrooms": 3,
+    "before": 2300000,
+    "after": 2200000,
+    "pct": -0.04347826086956519
+   },
+   {
+    "id": "59004578",
+    "district": "Autre secteur",
+    "surface": 113,
+    "bedrooms": 2,
+    "before": 1900000,
+    "after": 1818000,
+    "pct": -0.04315789473684206
+   },
+   {
+    "id": "59069593",
+    "district": "Errahma",
+    "surface": 84,
+    "bedrooms": 2,
+    "before": 603500,
+    "after": 577500,
+    "pct": -0.04308202154101082
+   },
+   {
+    "id": "57944895",
+    "district": "Maarif",
+    "surface": 174,
+    "bedrooms": 3,
+    "before": 2390000,
+    "after": 2290000,
+    "pct": -0.04184100418410042
+   },
+   {
+    "id": "8287431",
+    "district": "Aïn Chock",
+    "surface": 88,
+    "bedrooms": 2,
+    "before": 1200000,
+    "after": 1150000,
+    "pct": -0.04166666666666663
+   },
+   {
+    "id": "57573380",
+    "district": "Racine",
+    "surface": 241,
+    "bedrooms": 3,
+    "before": 3650000,
+    "after": 3500000,
+    "pct": -0.04109589041095896
+   },
+   {
+    "id": "8375424",
+    "district": "Hay Smara",
+    "surface": 88,
+    "bedrooms": 3,
+    "before": 620000,
+    "after": 595000,
+    "pct": -0.040322580645161255
+   },
+   {
+    "id": "8450692",
+    "district": "Maarif",
+    "surface": 71,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1200000,
+    "pct": -0.040000000000000036
+   },
+   {
+    "id": "59063961",
+    "district": "Maarif",
+    "surface": 78,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1200000,
+    "pct": -0.040000000000000036
+   },
+   {
+    "id": "58350567",
+    "district": "Casablanca Finance City",
+    "surface": 168,
+    "bedrooms": 3,
+    "before": 5000000,
+    "after": 4800000,
+    "pct": -0.040000000000000036
+   },
+   {
+    "id": "59001241",
+    "district": "Californie",
+    "surface": 97,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1200000,
+    "pct": -0.040000000000000036
+   },
+   {
+    "id": "8251314",
+    "district": "Maârif Extension",
+    "surface": 85,
+    "bedrooms": 2,
+    "before": 1300000,
+    "after": 1250000,
+    "pct": -0.038461538461538436
+   },
+   {
+    "id": "8411478",
+    "district": "Bouskoura",
+    "surface": 112,
+    "bedrooms": 2,
+    "before": 2350000,
+    "after": 2260000,
+    "pct": -0.03829787234042559
+   },
+   {
+    "id": "8414224",
+    "district": "Aïn Diab",
+    "surface": 225,
+    "bedrooms": 4,
+    "before": 5450000,
+    "after": 5250000,
+    "pct": -0.03669724770642202
+   },
+   {
+    "id": "59087229",
+    "district": "Belvédère",
+    "surface": 125,
+    "bedrooms": 2,
+    "before": 1370000,
+    "after": 1320000,
+    "pct": -0.03649635036496346
+   },
+   {
+    "id": "8454433",
+    "district": "Aïn Diab",
+    "surface": 159,
+    "bedrooms": 2,
+    "before": 3300000,
+    "after": 3180000,
+    "pct": -0.036363636363636376
+   },
+   {
+    "id": "58753605",
+    "district": "Les Princesses",
+    "surface": 135,
+    "bedrooms": 3,
+    "before": 2490000,
+    "after": 2400000,
+    "pct": -0.03614457831325302
+   },
+   {
+    "id": "58876322",
+    "district": "Maarif",
+    "surface": 156,
+    "bedrooms": 3,
+    "before": 2800000,
+    "after": 2700000,
+    "pct": -0.0357142857142857
+   },
+   {
+    "id": "59021023",
+    "district": "La Gironde",
+    "surface": 81,
+    "bedrooms": 2,
+    "before": 850000,
+    "after": 820000,
+    "pct": -0.03529411764705881
+   },
+   {
+    "id": "58991828",
+    "district": "Racine",
+    "surface": 206,
+    "bedrooms": 3,
+    "before": 2900000,
+    "after": 2800000,
+    "pct": -0.03448275862068961
+   },
+   {
+    "id": "58991256",
+    "district": "Hay Hassani",
+    "surface": 120,
+    "bedrooms": 3,
+    "before": 1190000,
+    "after": 1150000,
+    "pct": -0.03361344537815125
+   },
+   {
+    "id": "59048870",
+    "district": "Bouskoura",
+    "surface": 60,
+    "bedrooms": 1,
+    "before": 600000,
+    "after": 580000,
+    "pct": -0.033333333333333326
+   },
+   {
+    "id": "58660245",
+    "district": "Route d'Azemmour",
+    "surface": 121,
+    "bedrooms": 2,
+    "before": 1550000,
+    "after": 1500000,
+    "pct": -0.032258064516129004
+   },
+   {
+    "id": "56568112",
+    "district": "Sidi Moumen",
+    "surface": 149,
+    "bedrooms": 3,
+    "before": 930000,
+    "after": 900000,
+    "pct": -0.032258064516129004
+   },
+   {
+    "id": "57097559",
+    "district": "Anfa",
+    "surface": 175,
+    "bedrooms": 4,
+    "before": 3150000,
+    "after": 3050000,
+    "pct": -0.031746031746031744
+   },
+   {
+    "id": "58971969",
+    "district": "Sidi Belyout",
+    "surface": 140,
+    "bedrooms": 2,
+    "before": 1600000,
+    "after": 1550000,
+    "pct": -0.03125
+   },
+   {
+    "id": "58371726",
+    "district": "Oulfa",
+    "surface": 125,
+    "bedrooms": 2,
+    "before": 1290000,
+    "after": 1250000,
+    "pct": -0.03100775193798455
+   },
+   {
+    "id": "8048390",
+    "district": "Californie",
+    "surface": 116,
+    "bedrooms": 3,
+    "before": 1856000,
+    "after": 1800000,
+    "pct": -0.030172413793103425
+   },
+   {
+    "id": "8094915",
+    "district": "Bourgogne",
+    "surface": 142,
+    "bedrooms": 3,
+    "before": 1700000,
+    "after": 1650000,
+    "pct": -0.02941176470588236
+   },
+   {
+    "id": "8433406",
+    "district": "Hermitage",
+    "surface": 110,
+    "bedrooms": 3,
+    "before": 1700000,
+    "after": 1650000,
+    "pct": -0.02941176470588236
+   },
+   {
+    "id": "58852740",
+    "district": "2 Mars",
+    "surface": 110,
+    "bedrooms": 3,
+    "before": 1700000,
+    "after": 1650000,
+    "pct": -0.02941176470588236
+   },
+   {
+    "id": "58212644",
+    "district": "Maârif Extension",
+    "surface": 111,
+    "bedrooms": 2,
+    "before": 1700000,
+    "after": 1650000,
+    "pct": -0.02941176470588236
+   },
+   {
+    "id": "56521768",
+    "district": "Ferme Bretone",
+    "surface": 96,
+    "bedrooms": 2,
+    "before": 1700000,
+    "after": 1650000,
+    "pct": -0.02941176470588236
+   },
+   {
+    "id": "8130200",
+    "district": "Bourgogne",
+    "surface": 50,
+    "bedrooms": 1,
+    "before": 1390000,
+    "after": 1350000,
+    "pct": -0.02877697841726623
+   },
+   {
+    "id": "59090698",
+    "district": "Aïn Chock",
+    "surface": 63,
+    "bedrooms": 2,
+    "before": 720000,
+    "after": 700000,
+    "pct": -0.02777777777777779
+   },
+   {
+    "id": "58956860",
+    "district": "Maarif",
+    "surface": 126,
+    "bedrooms": 3,
+    "before": 1850000,
+    "after": 1800000,
+    "pct": -0.027027027027026973
+   },
+   {
+    "id": "58544869",
+    "district": "Racine",
+    "surface": 182,
+    "bedrooms": 3,
+    "before": 3700000,
+    "after": 3600000,
+    "pct": -0.027027027027026973
+   },
+   {
+    "id": "8441393",
+    "district": "Les Princesses",
+    "surface": 109,
+    "bedrooms": 3,
+    "before": 1875000,
+    "after": 1825000,
+    "pct": -0.026666666666666616
+   },
+   {
+    "id": "8328446",
+    "district": "Les Princesses",
+    "surface": 160,
+    "bedrooms": 3,
+    "before": 2350000,
+    "after": 2290000,
+    "pct": -0.025531914893617058
+   },
+   {
+    "id": "58943381",
+    "district": "Sidi Moumen",
+    "surface": 60,
+    "bedrooms": 2,
+    "before": 395000,
+    "after": 385000,
+    "pct": -0.025316455696202556
+   },
+   {
+    "id": "58036158",
+    "district": "Aïn Chock",
+    "surface": 91,
+    "bedrooms": 3,
+    "before": 800000,
+    "after": 780000,
+    "pct": -0.025000000000000022
+   },
+   {
+    "id": "58092275",
+    "district": "Bachkou",
+    "surface": 138,
+    "bedrooms": 3,
+    "before": 2000000,
+    "after": 1950000,
+    "pct": -0.025000000000000022
+   },
+   {
+    "id": "59028432",
+    "district": "Hermitage",
+    "surface": 140,
+    "bedrooms": 3,
+    "before": 2100000,
+    "after": 2050000,
+    "pct": -0.023809523809523836
+   },
+   {
+    "id": "8010682",
+    "district": "Casablanca Finance City",
+    "surface": 71,
+    "bedrooms": 2,
+    "before": 1690000,
+    "after": 1650000,
+    "pct": -0.023668639053254448
+   },
+   {
+    "id": "58280792",
+    "district": "Roches Noires",
+    "surface": 75,
+    "bedrooms": 1,
+    "before": 860000,
+    "after": 840000,
+    "pct": -0.023255813953488413
+   },
+   {
+    "id": "58687007",
+    "district": "Ferme Bretone",
+    "surface": 56,
+    "bedrooms": 1,
+    "before": 1320000,
+    "after": 1290000,
+    "pct": -0.022727272727272707
+   },
+   {
+    "id": "7831761",
+    "district": "Quartier des Hôpitaux",
+    "surface": 169,
+    "bedrooms": 3,
+    "before": 2350000,
+    "after": 2300000,
+    "pct": -0.021276595744680882
+   },
+   {
+    "id": "8334913",
+    "district": "Oasis",
+    "surface": 59,
+    "bedrooms": 1,
+    "before": 1430000,
+    "after": 1400000,
+    "pct": -0.020979020979020935
+   },
+   {
+    "id": "58853363",
+    "district": "Val Fleuri",
+    "surface": 162,
+    "bedrooms": 3,
+    "before": 2400000,
+    "after": 2350000,
+    "pct": -0.02083333333333337
+   },
+   {
+    "id": "8234581",
+    "district": "Beauséjour",
+    "surface": 155,
+    "bedrooms": 3,
+    "before": 2420000,
+    "after": 2370000,
+    "pct": -0.02066115702479343
+   },
+   {
+    "id": "57521295",
+    "district": "Hay Hassani",
+    "surface": 155,
+    "bedrooms": 3,
+    "before": 2420000,
+    "after": 2370000,
+    "pct": -0.02066115702479343
+   },
+   {
+    "id": "58771879",
+    "district": "Sidi Moumen",
+    "surface": 76,
+    "bedrooms": 2,
+    "before": 490000,
+    "after": 480000,
+    "pct": -0.020408163265306145
+   },
+   {
+    "id": "58488953",
+    "district": "Hay Hassani",
+    "surface": 69,
+    "bedrooms": 2,
+    "before": 490000,
+    "after": 480000,
+    "pct": -0.020408163265306145
+   },
+   {
+    "id": "57703130",
+    "district": "Oulfa",
+    "surface": 68,
+    "bedrooms": 3,
+    "before": 490000,
+    "after": 480000,
+    "pct": -0.020408163265306145
+   },
+   {
+    "id": "57944910",
+    "district": "Maarif",
+    "surface": 130,
+    "bedrooms": 2,
+    "before": 1730000,
+    "after": 1695000,
+    "pct": -0.020231213872832332
+   },
+   {
+    "id": "8428596",
+    "district": "Racine",
+    "surface": 229,
+    "bedrooms": 3,
+    "before": 5000000,
+    "after": 4900000,
+    "pct": -0.020000000000000018
+   },
+   {
+    "id": "55587139",
+    "district": "Roches Noires",
+    "surface": 51,
+    "bedrooms": 1,
+    "before": 780000,
+    "after": 765000,
+    "pct": -0.019230769230769273
+   },
+   {
+    "id": "8136589",
+    "district": "La Gironde",
+    "surface": 104,
+    "bedrooms": 3,
+    "before": 1060000,
+    "after": 1040000,
+    "pct": -0.018867924528301883
+   },
+   {
+    "id": "59001731",
+    "district": "Val Fleuri",
+    "surface": 150,
+    "bedrooms": 3,
+    "before": 2700000,
+    "after": 2650000,
+    "pct": -0.01851851851851849
+   },
+   {
+    "id": "8378143",
+    "district": "Palmier",
+    "surface": 65,
+    "bedrooms": 2,
+    "before": 1190000,
+    "after": 1170000,
+    "pct": -0.01680672268907568
+   },
+   {
+    "id": "8447665",
+    "district": "Triangle d'Or",
+    "surface": 94,
+    "bedrooms": 2,
+    "before": 1850000,
+    "after": 1820000,
+    "pct": -0.01621621621621616
+   },
+   {
+    "id": "8441398",
+    "district": "Palmier",
+    "surface": 65,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1230000,
+    "pct": -0.016000000000000014
+   },
+   {
+    "id": "58849358",
+    "district": "Dar Bouazza",
+    "surface": 66,
+    "bedrooms": 2,
+    "before": 630000,
+    "after": 620000,
+    "pct": -0.015873015873015928
+   },
+   {
+    "id": "8374573",
+    "district": "Ain Sebaa",
+    "surface": 60,
+    "bedrooms": 2,
+    "before": 650000,
+    "after": 640000,
+    "pct": -0.01538461538461533
+   },
+   {
+    "id": "8338855",
+    "district": "Belvédère",
+    "surface": 98,
+    "bedrooms": 3,
+    "before": 1380000,
+    "after": 1360000,
+    "pct": -0.01449275362318836
+   },
+   {
+    "id": "58550782",
+    "district": "Casablanca Finance City",
+    "surface": 168,
+    "bedrooms": 2,
+    "before": 3450000,
+    "after": 3400000,
+    "pct": -0.01449275362318836
+   },
+   {
+    "id": "59018488",
+    "district": "Oasis",
+    "surface": 61,
+    "bedrooms": 1,
+    "before": 1400000,
+    "after": 1380000,
+    "pct": -0.014285714285714235
+   },
+   {
+    "id": "8444223",
+    "district": "Bouskoura",
+    "surface": 159,
+    "bedrooms": 3,
+    "before": 3500000,
+    "after": 3450000,
+    "pct": -0.014285714285714235
+   },
+   {
+    "id": "8353800",
+    "district": "Triangle d'Or",
+    "surface": 197,
+    "bedrooms": 3,
+    "before": 3650000,
+    "after": 3600000,
+    "pct": -0.013698630136986356
+   },
+   {
+    "id": "8441483",
+    "district": "Marina",
+    "surface": 170,
+    "bedrooms": 4,
+    "before": 7300000,
+    "after": 7200000,
+    "pct": -0.013698630136986356
+   },
+   {
+    "id": "58733049",
+    "district": "Sidi Bernoussi",
+    "surface": 78,
+    "bedrooms": 2,
+    "before": 740000,
+    "after": 730000,
+    "pct": -0.013513513513513487
+   },
+   {
+    "id": "57934711",
+    "district": "Oulfa",
+    "surface": 50,
+    "bedrooms": 2,
+    "before": 740000,
+    "after": 730000,
+    "pct": -0.013513513513513487
+   },
+   {
+    "id": "8429296",
+    "district": "Val Fleuri",
+    "surface": 107,
+    "bedrooms": 3,
+    "before": 1520000,
+    "after": 1500000,
+    "pct": -0.013157894736842146
+   },
+   {
+    "id": "8442886",
+    "district": "Val Fleuri",
+    "surface": 139,
+    "bedrooms": 3,
+    "before": 1950000,
+    "after": 1925000,
+    "pct": -0.012820512820512775
+   },
+   {
+    "id": "58771853",
+    "district": "Beauséjour",
+    "surface": 38,
+    "bedrooms": 1,
+    "before": 790000,
+    "after": 780000,
+    "pct": -0.012658227848101222
+   },
+   {
+    "id": "8230436",
+    "district": "Casablanca Finance City",
+    "surface": 350,
+    "bedrooms": 4,
+    "before": 8000000,
+    "after": 7900000,
+    "pct": -0.012499999999999956
+   },
+   {
+    "id": "58617055",
+    "district": "Aïn Chock",
+    "surface": 100,
+    "bedrooms": 3,
+    "before": 800000,
+    "after": 790000,
+    "pct": -0.012499999999999956
+   },
+   {
+    "id": "7714870",
+    "district": "Belvédère",
+    "surface": 122,
+    "bedrooms": 3,
+    "before": 1620000,
+    "after": 1600000,
+    "pct": -0.012345679012345734
+   },
+   {
+    "id": "58188885",
+    "district": "Roches Noires",
+    "surface": 55,
+    "bedrooms": 1,
+    "before": 880000,
+    "after": 870000,
+    "pct": -0.011363636363636354
+   },
+   {
+    "id": "8126545",
+    "district": "Maarif",
+    "surface": 40,
+    "bedrooms": 1,
+    "before": 890000,
+    "after": 880000,
+    "pct": -0.011235955056179803
+   },
+   {
+    "id": "8262069",
+    "district": "",
+    "surface": 135,
+    "bedrooms": 3,
+    "before": 1800000,
+    "after": 1780000,
+    "pct": -0.011111111111111072
+   },
+   {
+    "id": "56864141",
+    "district": "Abdelmoumen",
+    "surface": 135,
+    "bedrooms": 3,
+    "before": 1800000,
+    "after": 1780000,
+    "pct": -0.011111111111111072
+   },
+   {
+    "id": "58362873",
+    "district": "Roches Noires",
+    "surface": 110,
+    "bedrooms": 2,
+    "before": 1120000,
+    "after": 1108000,
+    "pct": -0.010714285714285676
+   },
+   {
+    "id": "8444424",
+    "district": "Oasis",
+    "surface": 45,
+    "bedrooms": 1,
+    "before": 1060000,
+    "after": 1050000,
+    "pct": -0.009433962264150941
+   },
+   {
+    "id": "8233872",
+    "district": "Oasis",
+    "surface": 65,
+    "bedrooms": 1,
+    "before": 1350000,
+    "after": 1340000,
+    "pct": -0.007407407407407418
+   },
+   {
+    "id": "8399814",
+    "district": "Casablanca Finance City",
+    "surface": 80,
+    "bedrooms": 2,
+    "before": 1450000,
+    "after": 1440000,
+    "pct": -0.006896551724137945
+   },
+   {
+    "id": "56454082",
+    "district": "Bouskoura",
+    "surface": 127,
+    "bedrooms": 3,
+    "before": 980000,
+    "after": 975000,
+    "pct": -0.005102040816326481
+   },
+   {
+    "id": "8423568",
+    "district": "Palmier",
+    "surface": 153,
+    "bedrooms": 3,
+    "before": 2550000,
+    "after": 2540000,
+    "pct": -0.0039215686274509665
+   },
+   {
+    "id": "8407506",
+    "district": "Palmier",
+    "surface": 65,
+    "bedrooms": 1,
+    "before": 1350000,
+    "after": 1345000,
+    "pct": -0.0037037037037036535
+   },
+   {
+    "id": "58433568",
+    "district": "Sidi Bernoussi",
+    "surface": 71,
+    "bedrooms": 2,
+    "before": 540000,
+    "after": 539999,
+    "pct": -1.8518518518639837e-06
+   }
+  ],
+  "rises": [
+   {
+    "id": "8446719",
+    "district": "Mers Sultan",
+    "surface": 101,
+    "bedrooms": 2,
+    "before": 1780000,
+    "after": 1818000,
+    "pct": 0.02134831460674147
+   },
+   {
+    "id": "8150422",
+    "district": "Maarif",
+    "surface": 206,
+    "bedrooms": 3,
+    "before": 1515000,
+    "after": 3180000,
+    "pct": 1.099009900990099
+   },
+   {
+    "id": "8397501",
+    "district": "Oasis",
+    "surface": 45,
+    "bedrooms": 1,
+    "before": 1070000,
+    "after": 1365000,
+    "pct": 0.2757009345794392
+   },
+   {
+    "id": "8338851",
+    "district": "Belvédère",
+    "surface": 118,
+    "bedrooms": 2,
+    "before": 1280000,
+    "after": 1530000,
+    "pct": 0.1953125
+   },
+   {
+    "id": "8311827",
+    "district": "Ferme Bretone",
+    "surface": 66,
+    "bedrooms": 1,
+    "before": 1590000,
+    "after": 1700000,
+    "pct": 0.0691823899371069
+   },
+   {
+    "id": "8338856",
+    "district": "Belvédère",
+    "surface": 129,
+    "bedrooms": 2,
+    "before": 1210000,
+    "after": 1340000,
+    "pct": 0.1074380165289257
+   },
+   {
+    "id": "58378994",
+    "district": "Casablanca Finance City",
+    "surface": 58,
+    "bedrooms": 1,
+    "before": 800000,
+    "after": 880000,
+    "pct": 0.10000000000000009
+   },
+   {
+    "id": "8132990",
+    "district": "Belvédère",
+    "surface": 106,
+    "bedrooms": 2,
+    "before": 1400000,
+    "after": 1430000,
+    "pct": 0.021428571428571352
+   },
+   {
+    "id": "8338850",
+    "district": "Belvédère",
+    "surface": 109,
+    "bedrooms": 3,
+    "before": 1040000,
+    "after": 1430000,
+    "pct": 0.375
+   },
+   {
+    "id": "8445782",
+    "district": "Marina",
+    "surface": 214,
+    "bedrooms": 2,
+    "before": 6900000,
+    "after": 6950000,
+    "pct": 0.007246376811594235
+   },
+   {
+    "id": "8338853",
+    "district": "Belvédère",
+    "surface": 55,
+    "bedrooms": 1,
+    "before": 709670,
+    "after": 900000,
+    "pct": 0.2681950765848915
+   },
+   {
+    "id": "8321064",
+    "district": "Ferme Bretone",
+    "surface": 43,
+    "bedrooms": 1,
+    "before": 1280000,
+    "after": 1800000,
+    "pct": 0.40625
+   },
+   {
+    "id": "8389429",
+    "district": "Oasis",
+    "surface": 51,
+    "bedrooms": 1,
+    "before": 1100000,
+    "after": 1150000,
+    "pct": 0.045454545454545414
+   },
+   {
+    "id": "8233859",
+    "district": "Belvédère",
+    "surface": 89,
+    "bedrooms": 2,
+    "before": 1170000,
+    "after": 1220000,
+    "pct": 0.042735042735042805
+   },
+   {
+    "id": "8338854",
+    "district": "Belvédère",
+    "surface": 170,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1470000,
+    "pct": 0.17599999999999993
+   },
+   {
+    "id": "8272965",
+    "district": "Maârif Extension",
+    "surface": 113,
+    "bedrooms": 3,
+    "before": 2440000,
+    "after": 2660000,
+    "pct": 0.0901639344262295
+   },
+   {
+    "id": "8213536",
+    "district": "Anfa",
+    "surface": 129,
+    "bedrooms": 2,
+    "before": 3850000,
+    "after": 4100000,
+    "pct": 0.06493506493506485
+   },
+   {
+    "id": "8214569",
+    "district": "Californie",
+    "surface": 237,
+    "bedrooms": 3,
+    "before": 3320000,
+    "after": 3380000,
+    "pct": 0.01807228915662651
+   },
+   {
+    "id": "8299927",
+    "district": "Sidi Moumen",
+    "surface": 98,
+    "bedrooms": 3,
+    "before": 750000,
+    "after": 860000,
+    "pct": 0.14666666666666672
+   },
+   {
+    "id": "8272960",
+    "district": "Maârif Extension",
+    "surface": 69,
+    "bedrooms": 1,
+    "before": 1400000,
+    "after": 1490000,
+    "pct": 0.06428571428571428
+   },
+   {
+    "id": "8349326",
+    "district": "Mers Sultan",
+    "surface": 54,
+    "bedrooms": 1,
+    "before": 1250000,
+    "after": 1300000,
+    "pct": 0.040000000000000036
+   },
+   {
+    "id": "8428521",
+    "district": "Sidi Moumen",
+    "surface": 95,
+    "bedrooms": 3,
+    "before": 700000,
+    "after": 750000,
+    "pct": 0.0714285714285714
+   },
+   {
+    "id": "8357587",
+    "district": "Casablanca Finance City",
+    "surface": 48,
+    "bedrooms": 1,
+    "before": 1270000,
+    "after": 1300000,
+    "pct": 0.023622047244094446
+   },
+   {
+    "id": "8442328",
+    "district": "Racine",
+    "surface": 111,
+    "bedrooms": 2,
+    "before": 2500000,
+    "after": 2800000,
+    "pct": 0.1200000000000001
+   },
+   {
+    "id": "8347240",
+    "district": "Franceville",
+    "surface": 109,
+    "bedrooms": 3,
+    "before": 1765500,
+    "after": 1831200,
+    "pct": 0.037213254035683985
+   },
+   {
+    "id": "8443010",
+    "district": "Quartier des Hôpitaux",
+    "surface": 41,
+    "bedrooms": 1,
+    "before": 750000,
+    "after": 1100000,
+    "pct": 0.46666666666666656
+   },
+   {
+    "id": "8348694",
+    "district": "Ben Ejdia",
+    "surface": 39,
+    "bedrooms": 1,
+    "before": 680000,
+    "after": 750000,
+    "pct": 0.10294117647058831
+   },
+   {
+    "id": "8425841",
+    "district": "Oasis",
+    "surface": 40,
+    "bedrooms": 1,
+    "before": 1180000,
+    "after": 1320000,
+    "pct": 0.11864406779661008
+   },
+   {
+    "id": "8452187",
+    "district": "Ain Sebaa",
+    "surface": 56,
+    "bedrooms": 2,
+    "before": 360000,
+    "after": 370000,
+    "pct": 0.02777777777777768
+   },
+   {
+    "id": "8302703",
+    "district": "Racine",
+    "surface": 41,
+    "bedrooms": 1,
+    "before": 1150000,
+    "after": 1200000,
+    "pct": 0.04347826086956519
+   },
+   {
+    "id": "8113234",
+    "district": "Nassim",
+    "surface": 94,
+    "bedrooms": 2,
+    "before": 830000,
+    "after": 900000,
+    "pct": 0.0843373493975903
+   },
+   {
+    "id": "8387330",
+    "district": "Maarif",
+    "surface": 45,
+    "bedrooms": 1,
+    "before": 670000,
+    "after": 985000,
+    "pct": 0.4701492537313432
+   },
+   {
+    "id": "55810873",
+    "district": "Ain Sebaa",
+    "surface": 95,
+    "bedrooms": 2,
+    "before": 950000,
+    "after": 960000,
+    "pct": 0.010526315789473717
+   },
+   {
+    "id": "59069837",
+    "district": "Mers Sultan",
+    "surface": 51,
+    "bedrooms": 1,
+    "before": 800000,
+    "after": 900000,
+    "pct": 0.125
+   },
+   {
+    "id": "57277274",
+    "district": "2 Mars",
+    "surface": 176,
+    "bedrooms": 3,
+    "before": 732000,
+    "after": 2640000,
+    "pct": 2.6065573770491803
+   },
+   {
+    "id": "58993535",
+    "district": "Oasis",
+    "surface": 63,
+    "bedrooms": 1,
+    "before": 1520000,
+    "after": 1530000,
+    "pct": 0.006578947368421018
+   },
+   {
+    "id": "59087203",
+    "district": "Bourgogne",
+    "surface": 122,
+    "bedrooms": 3,
+    "before": 300000,
+    "after": 3000000,
+    "pct": 9.0
+   },
+   {
+    "id": "59093579",
+    "district": "Bachkou",
+    "surface": 105,
+    "bedrooms": 2,
+    "before": 1315000,
+    "after": 1415000,
+    "pct": 0.07604562737642584
+   },
+   {
+    "id": "59093516",
+    "district": "Nassim",
+    "surface": 88,
+    "bedrooms": 2,
+    "before": 820000,
+    "after": 860000,
+    "pct": 0.04878048780487809
+   },
+   {
+    "id": "59074710",
+    "district": "Errahma",
+    "surface": 56,
+    "bedrooms": 2,
+    "before": 275000,
+    "after": 350000,
+    "pct": 0.2727272727272727
+   },
+   {
+    "id": "59045499",
+    "district": "Oulfa",
+    "surface": 46,
+    "bedrooms": 2,
+    "before": 300000,
+    "after": 310000,
+    "pct": 0.03333333333333344
+   },
+   {
+    "id": "58969102",
+    "district": "Sidi Moumen",
+    "surface": 120,
+    "bedrooms": 14,
+    "before": 250000,
+    "after": 2500000,
+    "pct": 9.0
+   },
+   {
+    "id": "58927866",
+    "district": "Californie",
+    "surface": 65,
+    "bedrooms": 1,
+    "before": 1120000,
+    "after": 1184000,
+    "pct": 0.05714285714285716
+   },
+   {
+    "id": "58687316",
+    "district": "Ferme Bretone",
+    "surface": 93,
+    "bedrooms": 2,
+    "before": 1990000,
+    "after": 2150000,
+    "pct": 0.08040201005025116
+   },
+   {
+    "id": "58619328",
+    "district": "Les Princesses",
+    "surface": 138,
+    "bedrooms": 3,
+    "before": 2250000,
+    "after": 2340000,
+    "pct": 0.040000000000000036
+   },
+   {
+    "id": "58618622",
+    "district": "Gauthier",
+    "surface": 210,
+    "bedrooms": 3,
+    "before": 3600000,
+    "after": 3950000,
+    "pct": 0.09722222222222232
+   },
+   {
+    "id": "58618572",
+    "district": "Gauthier",
+    "surface": 360,
+    "bedrooms": 4,
+    "before": 6000000,
+    "after": 6950000,
+    "pct": 0.15833333333333344
+   },
+   {
+    "id": "58561706",
+    "district": "Ben Ejdia",
+    "surface": 51,
+    "bedrooms": 1,
+    "before": 680000,
+    "after": 750000,
+    "pct": 0.10294117647058831
+   },
+   {
+    "id": "58471538",
+    "district": "Autre secteur",
+    "surface": 130,
+    "bedrooms": 3,
+    "before": 1100000,
+    "after": 1200000,
+    "pct": 0.09090909090909083
+   },
+   {
+    "id": "58365691",
+    "district": "Beauséjour",
+    "surface": 173,
+    "bedrooms": 3,
+    "before": 1640000,
+    "after": 1650000,
+    "pct": 0.0060975609756097615
+   },
+   {
+    "id": "58206625",
+    "district": "Aïn Chock",
+    "surface": 82,
+    "bedrooms": 3,
+    "before": 700000,
+    "after": 750000,
+    "pct": 0.0714285714285714
+   },
+   {
+    "id": "57867153",
+    "district": "Autre secteur",
+    "surface": 56,
+    "bedrooms": 2,
+    "before": 540000,
+    "after": 560000,
+    "pct": 0.03703703703703698
+   },
+   {
+    "id": "57853317",
+    "district": "Roches Noires",
+    "surface": 72,
+    "bedrooms": 2,
+    "before": 730000,
+    "after": 740000,
+    "pct": 0.013698630136986356
+   },
+   {
+    "id": "57468945",
+    "district": "Beauséjour",
+    "surface": 87,
+    "bedrooms": 2,
+    "before": 1040000,
+    "after": 1050000,
+    "pct": 0.009615384615384581
+   },
+   {
+    "id": "57172119",
+    "district": "C.I.L",
+    "surface": 266,
+    "bedrooms": 3,
+    "before": 3000000,
+    "after": 3200000,
+    "pct": 0.06666666666666665
+   },
+   {
+    "id": "57128255",
+    "district": "La Gironde",
+    "surface": 97,
+    "bedrooms": 2,
+    "before": 1080000,
+    "after": 1130000,
+    "pct": 0.04629629629629628
+   },
+   {
+    "id": "56681362",
+    "district": "Val Fleuri",
+    "surface": 150,
+    "bedrooms": 3,
+    "before": 1200000,
+    "after": 1600000,
+    "pct": 0.33333333333333326
+   },
+   {
+    "id": "8320282",
+    "district": "Bouskoura",
+    "surface": 106,
+    "bedrooms": 3,
+    "before": 1150000,
+    "after": 1200000,
+    "pct": 0.04347826086956519
+   },
+   {
+    "id": "8441861",
+    "district": "Bouskoura",
+    "surface": 250,
+    "bedrooms": 3,
+    "before": 5800000,
+    "after": 6000000,
+    "pct": 0.034482758620689724
+   },
+   {
+    "id": "8328360",
+    "district": "Dar Bouazza",
+    "surface": 104,
+    "bedrooms": 2,
+    "before": 1250000,
+    "after": 1450000,
+    "pct": 0.15999999999999992
+   },
+   {
+    "id": "8393015",
+    "district": "Dar Bouazza",
+    "surface": 176,
+    "bedrooms": 3,
+    "before": 3000000,
+    "after": 3200000,
+    "pct": 0.06666666666666665
+   },
+   {
+    "id": "58595181",
+    "district": "Dar Bouazza",
+    "surface": 135,
+    "bedrooms": 3,
+    "before": 1190000,
+    "after": 1350000,
+    "pct": 0.134453781512605
+   }
+  ],
+  "trend": {
+   "before": 12497,
+   "after": 12487,
+   "pct": -0.0007556844483306291
+  },
+  "prev_date": "2026-11-18",
+  "days": 16,
+  "quartiers": {
+   "Marina": {
+    "new": 3,
+    "gone": 4,
+    "cuts": [
+     {
+      "id": "8441483",
+      "district": "Marina",
+      "surface": 170,
+      "bedrooms": 4,
+      "before": 7300000,
+      "after": 7200000,
+      "pct": -0.013698630136986356
+     }
+    ],
+    "rises": [
+     {
+      "id": "8445782",
+      "district": "Marina",
+      "surface": 214,
+      "bedrooms": 2,
+      "before": 6900000,
+      "after": 6950000,
+      "pct": 0.007246376811594235
+     }
+    ],
+    "trend": {
+     "before": 33803,
+     "after": 34028,
+     "pct": 0.006671727395411553
+    }
+   },
+   "Aïn Diab": {
+    "new": 13,
+    "gone": 8,
+    "cuts": [
+     {
+      "id": "58734514",
+      "district": "Aïn Diab",
+      "surface": 298,
+      "bedrooms": 3,
+      "before": 4300000,
+      "after": 4100000,
+      "pct": -0.046511627906976716
+     },
+     {
+      "id": "8414224",
+      "district": "Aïn Diab",
+      "surface": 225,
+      "bedrooms": 4,
+      "before": 5450000,
+      "after": 5250000,
+      "pct": -0.03669724770642202
+     },
+     {
+      "id": "8454433",
+      "district": "Aïn Diab",
+      "surface": 159,
+      "bedrooms": 2,
+      "before": 3300000,
+      "after": 3180000,
+      "pct": -0.036363636363636376
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 24222,
+     "after": 24186,
+     "pct": -0.0014934926392148329
+    }
+   },
+   "Casablanca Finance City": {
+    "new": 20,
+    "gone": 14,
+    "cuts": [
+     {
+      "id": "8416640",
+      "district": "Casablanca Finance City",
+      "surface": 80,
+      "bedrooms": 1,
+      "before": 2080000,
+      "after": 1930000,
+      "pct": -0.07211538461538458
+     },
+     {
+      "id": "58350567",
+      "district": "Casablanca Finance City",
+      "surface": 168,
+      "bedrooms": 3,
+      "before": 5000000,
+      "after": 4800000,
+      "pct": -0.040000000000000036
+     },
+     {
+      "id": "8010682",
+      "district": "Casablanca Finance City",
+      "surface": 71,
+      "bedrooms": 2,
+      "before": 1690000,
+      "after": 1650000,
+      "pct": -0.023668639053254448
+     },
+     {
+      "id": "58550782",
+      "district": "Casablanca Finance City",
+      "surface": 168,
+      "bedrooms": 2,
+      "before": 3450000,
+      "after": 3400000,
+      "pct": -0.01449275362318836
+     },
+     {
+      "id": "8230436",
+      "district": "Casablanca Finance City",
+      "surface": 350,
+      "bedrooms": 4,
+      "before": 8000000,
+      "after": 7900000,
+      "pct": -0.012499999999999956
+     },
+     {
+      "id": "8399814",
+      "district": "Casablanca Finance City",
+      "surface": 80,
+      "bedrooms": 2,
+      "before": 1450000,
+      "after": 1440000,
+      "pct": -0.006896551724137945
+     }
+    ],
+    "rises": [
+     {
+      "id": "58378994",
+      "district": "Casablanca Finance City",
+      "surface": 58,
+      "bedrooms": 1,
+      "before": 800000,
+      "after": 880000,
+      "pct": 0.10000000000000009
+     },
+     {
+      "id": "8357587",
+      "district": "Casablanca Finance City",
+      "surface": 48,
+      "bedrooms": 1,
+      "before": 1270000,
+      "after": 1300000,
+      "pct": 0.023622047244094446
+     }
+    ],
+    "trend": {
+     "before": 24161,
+     "after": 24138,
+     "pct": -0.0009578544061303873
+    }
+   },
+   "Riviera": {
+    "new": 3,
+    "gone": 6,
+    "cuts": [
+     {
+      "id": "58604273",
+      "district": "Riviera",
+      "surface": 139,
+      "bedrooms": 3,
+      "before": 2100000,
+      "after": 1950000,
+      "pct": -0.0714285714285714
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 21429,
+     "after": 22321,
+     "pct": 0.04166666666666674
+    }
+   },
+   "Oasis": {
+    "new": 22,
+    "gone": 19,
+    "cuts": [
+     {
+      "id": "8205085",
+      "district": "Oasis",
+      "surface": 98,
+      "bedrooms": 3,
+      "before": 1900000,
+      "after": 1650000,
+      "pct": -0.13157894736842102
+     },
+     {
+      "id": "58991114",
+      "district": "Oasis",
+      "surface": 61,
+      "bedrooms": 1,
+      "before": 1500000,
+      "after": 1350000,
+      "pct": -0.09999999999999998
+     },
+     {
+      "id": "8393994",
+      "district": "Oasis",
+      "surface": 50,
+      "bedrooms": 1,
+      "before": 1450000,
+      "after": 1370000,
+      "pct": -0.05517241379310345
+     },
+     {
+      "id": "8334913",
+      "district": "Oasis",
+      "surface": 59,
+      "bedrooms": 1,
+      "before": 1430000,
+      "after": 1400000,
+      "pct": -0.020979020979020935
+     },
+     {
+      "id": "59018488",
+      "district": "Oasis",
+      "surface": 61,
+      "bedrooms": 1,
+      "before": 1400000,
+      "after": 1380000,
+      "pct": -0.014285714285714235
+     },
+     {
+      "id": "8444424",
+      "district": "Oasis",
+      "surface": 45,
+      "bedrooms": 1,
+      "before": 1060000,
+      "after": 1050000,
+      "pct": -0.009433962264150941
+     },
+     {
+      "id": "8233872",
+      "district": "Oasis",
+      "surface": 65,
+      "bedrooms": 1,
+      "before": 1350000,
+      "after": 1340000,
+      "pct": -0.007407407407407418
+     }
+    ],
+    "rises": [
+     {
+      "id": "8397501",
+      "district": "Oasis",
+      "surface": 45,
+      "bedrooms": 1,
+      "before": 1070000,
+      "after": 1365000,
+      "pct": 0.2757009345794392
+     },
+     {
+      "id": "8389429",
+      "district": "Oasis",
+      "surface": 51,
+      "bedrooms": 1,
+      "before": 1100000,
+      "after": 1150000,
+      "pct": 0.045454545454545414
+     },
+     {
+      "id": "8425841",
+      "district": "Oasis",
+      "surface": 40,
+      "bedrooms": 1,
+      "before": 1180000,
+      "after": 1320000,
+      "pct": 0.11864406779661008
+     },
+     {
+      "id": "58993535",
+      "district": "Oasis",
+      "surface": 63,
+      "bedrooms": 1,
+      "before": 1520000,
+      "after": 1530000,
+      "pct": 0.006578947368421018
+     }
+    ],
+    "trend": {
+     "before": 21254,
+     "after": 21064,
+     "pct": -0.008931903639679661
+    }
+   },
+   "Ain Diab Extension": {
+    "new": 3,
+    "gone": 9,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 18829,
+     "after": 20629,
+     "pct": 0.09559531850998537
+    }
+   },
+   "Ferme Bretone": {
+    "new": 15,
+    "gone": 10,
+    "cuts": [
+     {
+      "id": "56521768",
+      "district": "Ferme Bretone",
+      "surface": 96,
+      "bedrooms": 2,
+      "before": 1700000,
+      "after": 1650000,
+      "pct": -0.02941176470588236
+     },
+     {
+      "id": "58687007",
+      "district": "Ferme Bretone",
+      "surface": 56,
+      "bedrooms": 1,
+      "before": 1320000,
+      "after": 1290000,
+      "pct": -0.022727272727272707
+     }
+    ],
+    "rises": [
+     {
+      "id": "8311827",
+      "district": "Ferme Bretone",
+      "surface": 66,
+      "bedrooms": 1,
+      "before": 1590000,
+      "after": 1700000,
+      "pct": 0.0691823899371069
+     },
+     {
+      "id": "8321064",
+      "district": "Ferme Bretone",
+      "surface": 43,
+      "bedrooms": 1,
+      "before": 1280000,
+      "after": 1800000,
+      "pct": 0.40625
+     },
+     {
+      "id": "58687316",
+      "district": "Ferme Bretone",
+      "surface": 93,
+      "bedrooms": 2,
+      "before": 1990000,
+      "after": 2150000,
+      "pct": 0.08040201005025116
+     }
+    ],
+    "trend": {
+     "before": 20254,
+     "after": 20306,
+     "pct": 0.0025699091626167903
+    }
+   },
+   "Tantonville": {
+    "new": 10,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 13367,
+     "after": 19574,
+     "pct": 0.4643965886596628
+    }
+   },
+   "Oasis sud": {
+    "new": 3,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Triangle d'Or": {
+    "new": 12,
+    "gone": 11,
+    "cuts": [
+     {
+      "id": "8447665",
+      "district": "Triangle d'Or",
+      "surface": 94,
+      "bedrooms": 2,
+      "before": 1850000,
+      "after": 1820000,
+      "pct": -0.01621621621621616
+     },
+     {
+      "id": "8353800",
+      "district": "Triangle d'Or",
+      "surface": 197,
+      "bedrooms": 3,
+      "before": 3650000,
+      "after": 3600000,
+      "pct": -0.013698630136986356
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 18857,
+     "after": 19048,
+     "pct": 0.010101010101009944
+    }
+   },
+   "Racine Extension": {
+    "new": 1,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Racine": {
+    "new": 32,
+    "gone": 26,
+    "cuts": [
+     {
+      "id": "8394717",
+      "district": "Racine",
+      "surface": 282,
+      "bedrooms": 4,
+      "before": 5200000,
+      "after": 4800000,
+      "pct": -0.07692307692307687
+     },
+     {
+      "id": "57573380",
+      "district": "Racine",
+      "surface": 241,
+      "bedrooms": 3,
+      "before": 3650000,
+      "after": 3500000,
+      "pct": -0.04109589041095896
+     },
+     {
+      "id": "58991828",
+      "district": "Racine",
+      "surface": 206,
+      "bedrooms": 3,
+      "before": 2900000,
+      "after": 2800000,
+      "pct": -0.03448275862068961
+     },
+     {
+      "id": "58544869",
+      "district": "Racine",
+      "surface": 182,
+      "bedrooms": 3,
+      "before": 3700000,
+      "after": 3600000,
+      "pct": -0.027027027027026973
+     },
+     {
+      "id": "8428596",
+      "district": "Racine",
+      "surface": 229,
+      "bedrooms": 3,
+      "before": 5000000,
+      "after": 4900000,
+      "pct": -0.020000000000000018
+     }
+    ],
+    "rises": [
+     {
+      "id": "8442328",
+      "district": "Racine",
+      "surface": 111,
+      "bedrooms": 2,
+      "before": 2500000,
+      "after": 2800000,
+      "pct": 0.1200000000000001
+     },
+     {
+      "id": "8302703",
+      "district": "Racine",
+      "surface": 41,
+      "bedrooms": 1,
+      "before": 1150000,
+      "after": 1200000,
+      "pct": 0.04347826086956519
+     }
+    ],
+    "trend": {
+     "before": 18652,
+     "after": 18605,
+     "pct": -0.002548028311425643
+    }
+   },
+   "Les Princesses": {
+    "new": 52,
+    "gone": 28,
+    "cuts": [
+     {
+      "id": "8448102",
+      "district": "Les Princesses",
+      "surface": 140,
+      "bedrooms": 2,
+      "before": 4100000,
+      "after": 2650000,
+      "pct": -0.35365853658536583
+     },
+     {
+      "id": "8448887",
+      "district": "Les Princesses",
+      "surface": 40,
+      "bedrooms": 1,
+      "before": 1200000,
+      "after": 930000,
+      "pct": -0.22499999999999998
+     },
+     {
+      "id": "58373121",
+      "district": "Les Princesses",
+      "surface": 149,
+      "bedrooms": 3,
+      "before": 2850000,
+      "after": 2400000,
+      "pct": -0.1578947368421053
+     },
+     {
+      "id": "8324173",
+      "district": "Les Princesses",
+      "surface": 40,
+      "bedrooms": 1,
+      "before": 1100000,
+      "after": 950000,
+      "pct": -0.13636363636363635
+     },
+     {
+      "id": "8428675",
+      "district": "Les Princesses",
+      "surface": 178,
+      "bedrooms": 3,
+      "before": 3900000,
+      "after": 3700000,
+      "pct": -0.05128205128205132
+     },
+     {
+      "id": "8064230",
+      "district": "Les Princesses",
+      "surface": 143,
+      "bedrooms": 3,
+      "before": 2217620,
+      "after": 2112370,
+      "pct": -0.04746079129877978
+     },
+     {
+      "id": "58753605",
+      "district": "Les Princesses",
+      "surface": 135,
+      "bedrooms": 3,
+      "before": 2490000,
+      "after": 2400000,
+      "pct": -0.03614457831325302
+     },
+     {
+      "id": "8441393",
+      "district": "Les Princesses",
+      "surface": 109,
+      "bedrooms": 3,
+      "before": 1875000,
+      "after": 1825000,
+      "pct": -0.026666666666666616
+     },
+     {
+      "id": "8328446",
+      "district": "Les Princesses",
+      "surface": 160,
+      "bedrooms": 3,
+      "before": 2350000,
+      "after": 2290000,
+      "pct": -0.025531914893617058
+     }
+    ],
+    "rises": [
+     {
+      "id": "58619328",
+      "district": "Les Princesses",
+      "surface": 138,
+      "bedrooms": 3,
+      "before": 2250000,
+      "after": 2340000,
+      "pct": 0.040000000000000036
+     }
+    ],
+    "trend": {
+     "before": 18394,
+     "after": 18548,
+     "pct": 0.008382387567694938
+    }
+   },
+   "Palmier": {
+    "new": 24,
+    "gone": 17,
+    "cuts": [
+     {
+      "id": "58643635",
+      "district": "Palmier",
+      "surface": 56,
+      "bedrooms": 1,
+      "before": 1176000,
+      "after": 1120000,
+      "pct": -0.04761904761904767
+     },
+     {
+      "id": "8378143",
+      "district": "Palmier",
+      "surface": 65,
+      "bedrooms": 2,
+      "before": 1190000,
+      "after": 1170000,
+      "pct": -0.01680672268907568
+     },
+     {
+      "id": "8441398",
+      "district": "Palmier",
+      "surface": 65,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1230000,
+      "pct": -0.016000000000000014
+     },
+     {
+      "id": "8423568",
+      "district": "Palmier",
+      "surface": 153,
+      "bedrooms": 3,
+      "before": 2550000,
+      "after": 2540000,
+      "pct": -0.0039215686274509665
+     },
+     {
+      "id": "8407506",
+      "district": "Palmier",
+      "surface": 65,
+      "bedrooms": 1,
+      "before": 1350000,
+      "after": 1345000,
+      "pct": -0.0037037037037036535
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 18308,
+     "after": 18524,
+     "pct": 0.011825698021143971
+    }
+   },
+   "Franceville": {
+    "new": 12,
+    "gone": 13,
+    "cuts": [
+     {
+      "id": "58925866",
+      "district": "Franceville",
+      "surface": 104,
+      "bedrooms": 2,
+      "before": 2150000,
+      "after": 1900000,
+      "pct": -0.11627906976744184
+     }
+    ],
+    "rises": [
+     {
+      "id": "8347240",
+      "district": "Franceville",
+      "surface": 109,
+      "bedrooms": 3,
+      "before": 1765500,
+      "after": 1831200,
+      "pct": 0.037213254035683985
+     }
+    ],
+    "trend": {
+     "before": 18074,
+     "after": 17949,
+     "pct": -0.006936727102965001
+    }
+   },
+   "Gauthier": {
+    "new": 31,
+    "gone": 31,
+    "cuts": [
+     {
+      "id": "8429257",
+      "district": "Gauthier",
+      "surface": 121,
+      "bedrooms": 2,
+      "before": 2700000,
+      "after": 2300000,
+      "pct": -0.14814814814814814
+     },
+     {
+      "id": "8156543",
+      "district": "Gauthier",
+      "surface": 55,
+      "bedrooms": 1,
+      "before": 1520000,
+      "after": 1400000,
+      "pct": -0.07894736842105265
+     },
+     {
+      "id": "8371183",
+      "district": "Gauthier",
+      "surface": 223,
+      "bedrooms": 4,
+      "before": 3100000,
+      "after": 2950000,
+      "pct": -0.048387096774193505
+     },
+     {
+      "id": "8386171",
+      "district": "Gauthier",
+      "surface": 142,
+      "bedrooms": 2,
+      "before": 2200000,
+      "after": 2100000,
+      "pct": -0.045454545454545414
+     }
+    ],
+    "rises": [
+     {
+      "id": "58618622",
+      "district": "Gauthier",
+      "surface": 210,
+      "bedrooms": 3,
+      "before": 3600000,
+      "after": 3950000,
+      "pct": 0.09722222222222232
+     },
+     {
+      "id": "58618572",
+      "district": "Gauthier",
+      "surface": 360,
+      "bedrooms": 4,
+      "before": 6000000,
+      "after": 6950000,
+      "pct": 0.15833333333333344
+     }
+    ],
+    "trend": {
+     "before": 17417,
+     "after": 17857,
+     "pct": 0.025295459257723474
+    }
+   },
+   "Anfa": {
+    "new": 19,
+    "gone": 15,
+    "cuts": [
+     {
+      "id": "58789238",
+      "district": "Anfa",
+      "surface": 118,
+      "bedrooms": 2,
+      "before": 3650000,
+      "after": 1650000,
+      "pct": -0.547945205479452
+     },
+     {
+      "id": "58725700",
+      "district": "Anfa",
+      "surface": 70,
+      "bedrooms": 2,
+      "before": 2600000,
+      "after": 1750000,
+      "pct": -0.32692307692307687
+     },
+     {
+      "id": "8139805",
+      "district": "Anfa",
+      "surface": 49,
+      "bedrooms": 1,
+      "before": 1100000,
+      "after": 950000,
+      "pct": -0.13636363636363635
+     },
+     {
+      "id": "57679930",
+      "district": "Anfa",
+      "surface": 140,
+      "bedrooms": 3,
+      "before": 2300000,
+      "after": 2180000,
+      "pct": -0.05217391304347829
+     },
+     {
+      "id": "57097559",
+      "district": "Anfa",
+      "surface": 175,
+      "bedrooms": 4,
+      "before": 3150000,
+      "after": 3050000,
+      "pct": -0.031746031746031744
+     }
+    ],
+    "rises": [
+     {
+      "id": "8213536",
+      "district": "Anfa",
+      "surface": 129,
+      "bedrooms": 2,
+      "before": 3850000,
+      "after": 4100000,
+      "pct": 0.06493506493506485
+     }
+    ],
+    "trend": {
+     "before": 17355,
+     "after": 17279,
+     "pct": -0.00432709374730178
+    }
+   },
+   "Californie": {
+    "new": 24,
+    "gone": 11,
+    "cuts": [
+     {
+      "id": "57878463",
+      "district": "Californie",
+      "surface": 93,
+      "bedrooms": 2,
+      "before": 1420000,
+      "after": 1250000,
+      "pct": -0.11971830985915488
+     },
+     {
+      "id": "58921227",
+      "district": "Californie",
+      "surface": 122,
+      "bedrooms": 3,
+      "before": 2450000,
+      "after": 2250000,
+      "pct": -0.08163265306122447
+     },
+     {
+      "id": "58655658",
+      "district": "Californie",
+      "surface": 186,
+      "bedrooms": 4,
+      "before": 2700000,
+      "after": 2500000,
+      "pct": -0.07407407407407407
+     },
+     {
+      "id": "8342372",
+      "district": "Californie",
+      "surface": 151,
+      "bedrooms": 2,
+      "before": 2229600,
+      "after": 2123780,
+      "pct": -0.04746142805884468
+     },
+     {
+      "id": "59001241",
+      "district": "Californie",
+      "surface": 97,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1200000,
+      "pct": -0.040000000000000036
+     },
+     {
+      "id": "8048390",
+      "district": "Californie",
+      "surface": 116,
+      "bedrooms": 3,
+      "before": 1856000,
+      "after": 1800000,
+      "pct": -0.030172413793103425
+     }
+    ],
+    "rises": [
+     {
+      "id": "8214569",
+      "district": "Californie",
+      "surface": 237,
+      "bedrooms": 3,
+      "before": 3320000,
+      "after": 3380000,
+      "pct": 0.01807228915662651
+     },
+     {
+      "id": "58927866",
+      "district": "Californie",
+      "surface": 65,
+      "bedrooms": 1,
+      "before": 1120000,
+      "after": 1184000,
+      "pct": 0.05714285714285716
+     }
+    ],
+    "trend": {
+     "before": 16000,
+     "after": 16000,
+     "pct": 0.0
+    }
+   },
+   "C.I.L": {
+    "new": 5,
+    "gone": 10,
+    "cuts": [
+     {
+      "id": "8437331",
+      "district": "C.I.L",
+      "surface": 176,
+      "bedrooms": 3,
+      "before": 3000000,
+      "after": 2800000,
+      "pct": -0.06666666666666665
+     },
+     {
+      "id": "56981175",
+      "district": "C.I.L",
+      "surface": 151,
+      "bedrooms": 3,
+      "before": 1900000,
+      "after": 1800000,
+      "pct": -0.052631578947368474
+     }
+    ],
+    "rises": [
+     {
+      "id": "57172119",
+      "district": "C.I.L",
+      "surface": 266,
+      "bedrooms": 3,
+      "before": 3000000,
+      "after": 3200000,
+      "pct": 0.06666666666666665
+     }
+    ],
+    "trend": {
+     "before": 17052,
+     "after": 15719,
+     "pct": -0.07816865919380023
+    }
+   },
+   "El Manar El Hank": {
+    "new": 2,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Bourgogne": {
+    "new": 42,
+    "gone": 53,
+    "cuts": [
+     {
+      "id": "59085574",
+      "district": "Bourgogne",
+      "surface": 70,
+      "bedrooms": 1,
+      "before": 1650000,
+      "after": 1500000,
+      "pct": -0.09090909090909094
+     },
+     {
+      "id": "59028585",
+      "district": "Bourgogne",
+      "surface": 114,
+      "bedrooms": 3,
+      "before": 1850000,
+      "after": 1750000,
+      "pct": -0.05405405405405406
+     },
+     {
+      "id": "8094915",
+      "district": "Bourgogne",
+      "surface": 142,
+      "bedrooms": 3,
+      "before": 1700000,
+      "after": 1650000,
+      "pct": -0.02941176470588236
+     },
+     {
+      "id": "8130200",
+      "district": "Bourgogne",
+      "surface": 50,
+      "bedrooms": 1,
+      "before": 1390000,
+      "after": 1350000,
+      "pct": -0.02877697841726623
+     }
+    ],
+    "rises": [
+     {
+      "id": "59087203",
+      "district": "Bourgogne",
+      "surface": 122,
+      "bedrooms": 3,
+      "before": 300000,
+      "after": 3000000,
+      "pct": 9.0
+     }
+    ],
+    "trend": {
+     "before": 15357,
+     "after": 15479,
+     "pct": 0.007924203273040442
+    }
+   },
+   "Moulay Youssef": {
+    "new": 5,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Maarif": {
+    "new": 61,
+    "gone": 70,
+    "cuts": [
+     {
+      "id": "58951544",
+      "district": "Maarif",
+      "surface": 71,
+      "bedrooms": 1,
+      "before": 1290000,
+      "after": 1100000,
+      "pct": -0.1472868217054264
+     },
+     {
+      "id": "56865481",
+      "district": "Maarif",
+      "surface": 98,
+      "bedrooms": 3,
+      "before": 1900000,
+      "after": 1650000,
+      "pct": -0.13157894736842102
+     },
+     {
+      "id": "58960810",
+      "district": "Maarif",
+      "surface": 163,
+      "bedrooms": 3,
+      "before": 2200000,
+      "after": 1950000,
+      "pct": -0.11363636363636365
+     },
+     {
+      "id": "58798071",
+      "district": "Maarif",
+      "surface": 131,
+      "bedrooms": 3,
+      "before": 2000000,
+      "after": 1800000,
+      "pct": -0.09999999999999998
+     },
+     {
+      "id": "8382949",
+      "district": "Maarif",
+      "surface": 163,
+      "bedrooms": 2,
+      "before": 3200000,
+      "after": 3000000,
+      "pct": -0.0625
+     },
+     {
+      "id": "57944895",
+      "district": "Maarif",
+      "surface": 174,
+      "bedrooms": 3,
+      "before": 2390000,
+      "after": 2290000,
+      "pct": -0.04184100418410042
+     },
+     {
+      "id": "8450692",
+      "district": "Maarif",
+      "surface": 71,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1200000,
+      "pct": -0.040000000000000036
+     },
+     {
+      "id": "59063961",
+      "district": "Maarif",
+      "surface": 78,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1200000,
+      "pct": -0.040000000000000036
+     },
+     {
+      "id": "58876322",
+      "district": "Maarif",
+      "surface": 156,
+      "bedrooms": 3,
+      "before": 2800000,
+      "after": 2700000,
+      "pct": -0.0357142857142857
+     },
+     {
+      "id": "58956860",
+      "district": "Maarif",
+      "surface": 126,
+      "bedrooms": 3,
+      "before": 1850000,
+      "after": 1800000,
+      "pct": -0.027027027027026973
+     },
+     {
+      "id": "57944910",
+      "district": "Maarif",
+      "surface": 130,
+      "bedrooms": 2,
+      "before": 1730000,
+      "after": 1695000,
+      "pct": -0.020231213872832332
+     },
+     {
+      "id": "8126545",
+      "district": "Maarif",
+      "surface": 40,
+      "bedrooms": 1,
+      "before": 890000,
+      "after": 880000,
+      "pct": -0.011235955056179803
+     }
+    ],
+    "rises": [
+     {
+      "id": "8150422",
+      "district": "Maarif",
+      "surface": 206,
+      "bedrooms": 3,
+      "before": 1515000,
+      "after": 3180000,
+      "pct": 1.099009900990099
+     },
+     {
+      "id": "8387330",
+      "district": "Maarif",
+      "surface": 45,
+      "bedrooms": 1,
+      "before": 670000,
+      "after": 985000,
+      "pct": 0.4701492537313432
+     }
+    ],
+    "trend": {
+     "before": 15241,
+     "after": 15106,
+     "pct": -0.008832482782941464
+    }
+   },
+   "Val Fleuri": {
+    "new": 13,
+    "gone": 16,
+    "cuts": [
+     {
+      "id": "8433196",
+      "district": "Val Fleuri",
+      "surface": 162,
+      "bedrooms": 3,
+      "before": 2350000,
+      "after": 2200000,
+      "pct": -0.06382978723404253
+     },
+     {
+      "id": "57993208",
+      "district": "Val Fleuri",
+      "surface": 160,
+      "bedrooms": 3,
+      "before": 2300000,
+      "after": 2200000,
+      "pct": -0.04347826086956519
+     },
+     {
+      "id": "58853363",
+      "district": "Val Fleuri",
+      "surface": 162,
+      "bedrooms": 3,
+      "before": 2400000,
+      "after": 2350000,
+      "pct": -0.02083333333333337
+     },
+     {
+      "id": "59001731",
+      "district": "Val Fleuri",
+      "surface": 150,
+      "bedrooms": 3,
+      "before": 2700000,
+      "after": 2650000,
+      "pct": -0.01851851851851849
+     },
+     {
+      "id": "8429296",
+      "district": "Val Fleuri",
+      "surface": 107,
+      "bedrooms": 3,
+      "before": 1520000,
+      "after": 1500000,
+      "pct": -0.013157894736842146
+     },
+     {
+      "id": "8442886",
+      "district": "Val Fleuri",
+      "surface": 139,
+      "bedrooms": 3,
+      "before": 1950000,
+      "after": 1925000,
+      "pct": -0.012820512820512775
+     }
+    ],
+    "rises": [
+     {
+      "id": "56681362",
+      "district": "Val Fleuri",
+      "surface": 150,
+      "bedrooms": 3,
+      "before": 1200000,
+      "after": 1600000,
+      "pct": 0.33333333333333326
+     }
+    ],
+    "trend": {
+     "before": 15244,
+     "after": 15054,
+     "pct": -0.012460431654676252
+    }
+   },
+   "Derb Ben Houmane": {
+    "new": 5,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Hermitage": {
+    "new": 8,
+    "gone": 2,
+    "cuts": [
+     {
+      "id": "8438220",
+      "district": "Hermitage",
+      "surface": 40,
+      "bedrooms": 1,
+      "before": 1150000,
+      "after": 1050000,
+      "pct": -0.08695652173913049
+     },
+     {
+      "id": "8433406",
+      "district": "Hermitage",
+      "surface": 110,
+      "bedrooms": 3,
+      "before": 1700000,
+      "after": 1650000,
+      "pct": -0.02941176470588236
+     },
+     {
+      "id": "59028432",
+      "district": "Hermitage",
+      "surface": 140,
+      "bedrooms": 3,
+      "before": 2100000,
+      "after": 2050000,
+      "pct": -0.023809523809523836
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 17595,
+     "after": 14844,
+     "pct": -0.1563768606224628
+    }
+   },
+   "Bachkou": {
+    "new": 5,
+    "gone": 6,
+    "cuts": [
+     {
+      "id": "58092275",
+      "district": "Bachkou",
+      "surface": 138,
+      "bedrooms": 3,
+      "before": 2000000,
+      "after": 1950000,
+      "pct": -0.025000000000000022
+     }
+    ],
+    "rises": [
+     {
+      "id": "59093579",
+      "district": "Bachkou",
+      "surface": 105,
+      "bedrooms": 2,
+      "before": 1315000,
+      "after": 1415000,
+      "pct": 0.07604562737642584
+     }
+    ],
+    "trend": {
+     "before": 14918,
+     "after": 14702,
+     "pct": -0.014468030112112618
+    }
+   },
+   "Maârif Extension": {
+    "new": 30,
+    "gone": 31,
+    "cuts": [
+     {
+      "id": "8442080",
+      "district": "Maârif Extension",
+      "surface": 71,
+      "bedrooms": 1,
+      "before": 1290000,
+      "after": 1100000,
+      "pct": -0.1472868217054264
+     },
+     {
+      "id": "8450682",
+      "district": "Maârif Extension",
+      "surface": 88,
+      "bedrooms": 2,
+      "before": 1050000,
+      "after": 1000000,
+      "pct": -0.04761904761904767
+     },
+     {
+      "id": "8251314",
+      "district": "Maârif Extension",
+      "surface": 85,
+      "bedrooms": 2,
+      "before": 1300000,
+      "after": 1250000,
+      "pct": -0.038461538461538436
+     },
+     {
+      "id": "58212644",
+      "district": "Maârif Extension",
+      "surface": 111,
+      "bedrooms": 2,
+      "before": 1700000,
+      "after": 1650000,
+      "pct": -0.02941176470588236
+     }
+    ],
+    "rises": [
+     {
+      "id": "8272965",
+      "district": "Maârif Extension",
+      "surface": 113,
+      "bedrooms": 3,
+      "before": 2440000,
+      "after": 2660000,
+      "pct": 0.0901639344262295
+     },
+     {
+      "id": "8272960",
+      "district": "Maârif Extension",
+      "surface": 69,
+      "bedrooms": 1,
+      "before": 1400000,
+      "after": 1490000,
+      "pct": 0.06428571428571428
+     }
+    ],
+    "trend": {
+     "before": 14394,
+     "after": 14412,
+     "pct": 0.0012383900928791824
+    }
+   },
+   "Quartier des Hôpitaux": {
+    "new": 48,
+    "gone": 40,
+    "cuts": [
+     {
+      "id": "58593010",
+      "district": "Quartier des Hôpitaux",
+      "surface": 53,
+      "bedrooms": 1,
+      "before": 1110000,
+      "after": 900000,
+      "pct": -0.18918918918918914
+     },
+     {
+      "id": "57715291",
+      "district": "Quartier des Hôpitaux",
+      "surface": 134,
+      "bedrooms": 3,
+      "before": 1400000,
+      "after": 1200000,
+      "pct": -0.1428571428571429
+     },
+     {
+      "id": "58478277",
+      "district": "Quartier des Hôpitaux",
+      "surface": 156,
+      "bedrooms": 3,
+      "before": 2850000,
+      "after": 2525000,
+      "pct": -0.11403508771929827
+     },
+     {
+      "id": "7831761",
+      "district": "Quartier des Hôpitaux",
+      "surface": 169,
+      "bedrooms": 3,
+      "before": 2350000,
+      "after": 2300000,
+      "pct": -0.021276595744680882
+     }
+    ],
+    "rises": [
+     {
+      "id": "8443010",
+      "district": "Quartier des Hôpitaux",
+      "surface": 41,
+      "bedrooms": 1,
+      "before": 750000,
+      "after": 1100000,
+      "pct": 0.46666666666666656
+     }
+    ],
+    "trend": {
+     "before": 14113,
+     "after": 14286,
+     "pct": 0.01224489795918382
+    }
+   },
+   "Abdelmoumen": {
+    "new": 8,
+    "gone": 9,
+    "cuts": [
+     {
+      "id": "56864141",
+      "district": "Abdelmoumen",
+      "surface": 135,
+      "bedrooms": 3,
+      "before": 1800000,
+      "after": 1780000,
+      "pct": -0.011111111111111072
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 13918,
+     "after": 13955,
+     "pct": 0.002675875949135431
+    }
+   },
+   "Plateau (Al Batha)": {
+    "new": 6,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 15623,
+     "after": 13871,
+     "pct": -0.11216386439564052
+    }
+   },
+   "Burger": {
+    "new": 12,
+    "gone": 8,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 13860,
+     "after": 13860,
+     "pct": 0.0
+    }
+   },
+   "Derb Ghallef": {
+    "new": 4,
+    "gone": 7,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 13665,
+     "after": 13830,
+     "pct": 0.01208897485493221
+    }
+   },
+   "Sidi Belyout": {
+    "new": 11,
+    "gone": 8,
+    "cuts": [
+     {
+      "id": "58710009",
+      "district": "Sidi Belyout",
+      "surface": 86,
+      "bedrooms": 2,
+      "before": 1100000,
+      "after": 990000,
+      "pct": -0.09999999999999998
+     },
+     {
+      "id": "58971969",
+      "district": "Sidi Belyout",
+      "surface": 140,
+      "bedrooms": 2,
+      "before": 1600000,
+      "after": 1550000,
+      "pct": -0.03125
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 13534,
+     "after": 13426,
+     "pct": -0.007973251028806638
+    }
+   },
+   "Laimoune": {
+    "new": 0,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 13229,
+     "after": 13372,
+     "pct": 0.01080388207288041
+    }
+   },
+   "Almaz": {
+    "new": 6,
+    "gone": 6,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 13035,
+     "after": 13095,
+     "pct": 0.004657904053815054
+    }
+   },
+   "Lekrimat": {
+    "new": 3,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Mandarona": {
+    "new": 6,
+    "gone": 0,
+    "cuts": [
+     {
+      "id": "56368025",
+      "district": "Mandarona",
+      "surface": 95,
+      "bedrooms": 2,
+      "before": 900000,
+      "after": 840000,
+      "pct": -0.06666666666666665
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 12500,
+     "after": 12999,
+     "pct": 0.03993085566119259
+    }
+   },
+   "2 Mars": {
+    "new": 15,
+    "gone": 20,
+    "cuts": [
+     {
+      "id": "57584772",
+      "district": "2 Mars",
+      "surface": 85,
+      "bedrooms": 2,
+      "before": 1500000,
+      "after": 1220000,
+      "pct": -0.18666666666666665
+     },
+     {
+      "id": "58856040",
+      "district": "2 Mars",
+      "surface": 160,
+      "bedrooms": 3,
+      "before": 1800000,
+      "after": 1700000,
+      "pct": -0.05555555555555558
+     },
+     {
+      "id": "58852740",
+      "district": "2 Mars",
+      "surface": 110,
+      "bedrooms": 3,
+      "before": 1700000,
+      "after": 1650000,
+      "pct": -0.02941176470588236
+     }
+    ],
+    "rises": [
+     {
+      "id": "57277274",
+      "district": "2 Mars",
+      "surface": 176,
+      "bedrooms": 3,
+      "before": 732000,
+      "after": 2640000,
+      "pct": 2.6065573770491803
+     }
+    ],
+    "trend": {
+     "before": 13000,
+     "after": 12965,
+     "pct": -0.0026833631484795006
+    }
+   },
+   "Dar Bouazza": {
+    "new": 51,
+    "gone": 55,
+    "cuts": [
+     {
+      "id": "58473075",
+      "district": "Dar Bouazza",
+      "surface": 71,
+      "bedrooms": 2,
+      "before": 1635000,
+      "after": 890000,
+      "pct": -0.45565749235474007
+     },
+     {
+      "id": "58647225",
+      "district": "Dar Bouazza",
+      "surface": 70,
+      "bedrooms": 2,
+      "before": 348000,
+      "after": 310000,
+      "pct": -0.10919540229885061
+     },
+     {
+      "id": "58979594",
+      "district": "Dar Bouazza",
+      "surface": 76,
+      "bedrooms": 3,
+      "before": 1200000,
+      "after": 1090000,
+      "pct": -0.09166666666666667
+     },
+     {
+      "id": "8377942",
+      "district": "Dar Bouazza",
+      "surface": 232,
+      "bedrooms": 2,
+      "before": 1950000,
+      "after": 1850000,
+      "pct": -0.05128205128205132
+     },
+     {
+      "id": "8356075",
+      "district": "Dar Bouazza",
+      "surface": 137,
+      "bedrooms": 3,
+      "before": 2300000,
+      "after": 2200000,
+      "pct": -0.04347826086956519
+     },
+     {
+      "id": "58849358",
+      "district": "Dar Bouazza",
+      "surface": 66,
+      "bedrooms": 2,
+      "before": 630000,
+      "after": 620000,
+      "pct": -0.015873015873015928
+     }
+    ],
+    "rises": [
+     {
+      "id": "8328360",
+      "district": "Dar Bouazza",
+      "surface": 104,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1450000,
+      "pct": 0.15999999999999992
+     },
+     {
+      "id": "8393015",
+      "district": "Dar Bouazza",
+      "surface": 176,
+      "bedrooms": 3,
+      "before": 3000000,
+      "after": 3200000,
+      "pct": 0.06666666666666665
+     },
+     {
+      "id": "58595181",
+      "district": "Dar Bouazza",
+      "surface": 135,
+      "bedrooms": 3,
+      "before": 1190000,
+      "after": 1350000,
+      "pct": 0.134453781512605
+     }
+    ],
+    "trend": {
+     "before": 12931,
+     "after": 12888,
+     "pct": -0.0033564952683474703
+    }
+   },
+   "Beauséjour": {
+    "new": 14,
+    "gone": 14,
+    "cuts": [
+     {
+      "id": "8447379",
+      "district": "Beauséjour",
+      "surface": 100,
+      "bedrooms": 3,
+      "before": 1400000,
+      "after": 1200000,
+      "pct": -0.1428571428571429
+     },
+     {
+      "id": "8443487",
+      "district": "Beauséjour",
+      "surface": 104,
+      "bedrooms": 3,
+      "before": 1050000,
+      "after": 960000,
+      "pct": -0.08571428571428574
+     },
+     {
+      "id": "8333453",
+      "district": "Beauséjour",
+      "surface": 129,
+      "bedrooms": 2,
+      "before": 1678710,
+      "after": 1599060,
+      "pct": -0.04744714691638219
+     },
+     {
+      "id": "8234581",
+      "district": "Beauséjour",
+      "surface": 155,
+      "bedrooms": 3,
+      "before": 2420000,
+      "after": 2370000,
+      "pct": -0.02066115702479343
+     },
+     {
+      "id": "58771853",
+      "district": "Beauséjour",
+      "surface": 38,
+      "bedrooms": 1,
+      "before": 790000,
+      "after": 780000,
+      "pct": -0.012658227848101222
+     }
+    ],
+    "rises": [
+     {
+      "id": "58365691",
+      "district": "Beauséjour",
+      "surface": 173,
+      "bedrooms": 3,
+      "before": 1640000,
+      "after": 1650000,
+      "pct": 0.0060975609756097615
+     },
+     {
+      "id": "57468945",
+      "district": "Beauséjour",
+      "surface": 87,
+      "bedrooms": 2,
+      "before": 1040000,
+      "after": 1050000,
+      "pct": 0.009615384615384581
+     }
+    ],
+    "trend": {
+     "before": 12744,
+     "after": 12667,
+     "pct": -0.006094702297233967
+    }
+   },
+   "Mers Sultan": {
+    "new": 20,
+    "gone": 9,
+    "cuts": [],
+    "rises": [
+     {
+      "id": "8446719",
+      "district": "Mers Sultan",
+      "surface": 101,
+      "bedrooms": 2,
+      "before": 1780000,
+      "after": 1818000,
+      "pct": 0.02134831460674147
+     },
+     {
+      "id": "8349326",
+      "district": "Mers Sultan",
+      "surface": 54,
+      "bedrooms": 1,
+      "before": 1250000,
+      "after": 1300000,
+      "pct": 0.040000000000000036
+     },
+     {
+      "id": "59069837",
+      "district": "Mers Sultan",
+      "surface": 51,
+      "bedrooms": 1,
+      "before": 800000,
+      "after": 900000,
+      "pct": 0.125
+     }
+    ],
+    "trend": {
+     "before": 12437,
+     "after": 12590,
+     "pct": 0.012298269492514002
+    }
+   },
+   "Liberté": {
+    "new": 4,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 11947,
+     "after": 12127,
+     "pct": 0.015099715099715194
+    }
+   },
+   "Derb Omar": {
+    "new": 7,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 11068,
+     "after": 12081,
+     "pct": 0.09144619211733307
+    }
+   },
+   "Belvédère": {
+    "new": 41,
+    "gone": 30,
+    "cuts": [
+     {
+      "id": "58317925",
+      "district": "Belvédère",
+      "surface": 89,
+      "bedrooms": 2,
+      "before": 1400000,
+      "after": 1300000,
+      "pct": -0.0714285714285714
+     },
+     {
+      "id": "8129047",
+      "district": "Belvédère",
+      "surface": 106,
+      "bedrooms": 2,
+      "before": 1525000,
+      "after": 1420000,
+      "pct": -0.06885245901639347
+     },
+     {
+      "id": "56876624",
+      "district": "Belvédère",
+      "surface": 111,
+      "bedrooms": 2,
+      "before": 1000000,
+      "after": 950000,
+      "pct": -0.050000000000000044
+     },
+     {
+      "id": "8338852",
+      "district": "Belvédère",
+      "surface": 92,
+      "bedrooms": 2,
+      "before": 1150000,
+      "after": 1100000,
+      "pct": -0.04347826086956519
+     },
+     {
+      "id": "59087229",
+      "district": "Belvédère",
+      "surface": 125,
+      "bedrooms": 2,
+      "before": 1370000,
+      "after": 1320000,
+      "pct": -0.03649635036496346
+     },
+     {
+      "id": "8338855",
+      "district": "Belvédère",
+      "surface": 98,
+      "bedrooms": 3,
+      "before": 1380000,
+      "after": 1360000,
+      "pct": -0.01449275362318836
+     },
+     {
+      "id": "7714870",
+      "district": "Belvédère",
+      "surface": 122,
+      "bedrooms": 3,
+      "before": 1620000,
+      "after": 1600000,
+      "pct": -0.012345679012345734
+     }
+    ],
+    "rises": [
+     {
+      "id": "8338851",
+      "district": "Belvédère",
+      "surface": 118,
+      "bedrooms": 2,
+      "before": 1280000,
+      "after": 1530000,
+      "pct": 0.1953125
+     },
+     {
+      "id": "8338856",
+      "district": "Belvédère",
+      "surface": 129,
+      "bedrooms": 2,
+      "before": 1210000,
+      "after": 1340000,
+      "pct": 0.1074380165289257
+     },
+     {
+      "id": "8132990",
+      "district": "Belvédère",
+      "surface": 106,
+      "bedrooms": 2,
+      "before": 1400000,
+      "after": 1430000,
+      "pct": 0.021428571428571352
+     },
+     {
+      "id": "8338850",
+      "district": "Belvédère",
+      "surface": 109,
+      "bedrooms": 3,
+      "before": 1040000,
+      "after": 1430000,
+      "pct": 0.375
+     },
+     {
+      "id": "8338853",
+      "district": "Belvédère",
+      "surface": 55,
+      "bedrooms": 1,
+      "before": 709670,
+      "after": 900000,
+      "pct": 0.2681950765848915
+     },
+     {
+      "id": "8233859",
+      "district": "Belvédère",
+      "surface": 89,
+      "bedrooms": 2,
+      "before": 1170000,
+      "after": 1220000,
+      "pct": 0.042735042735042805
+     },
+     {
+      "id": "8338854",
+      "district": "Belvédère",
+      "surface": 170,
+      "bedrooms": 2,
+      "before": 1250000,
+      "after": 1470000,
+      "pct": 0.17599999999999993
+     }
+    ],
+    "trend": {
+     "before": 12000,
+     "after": 11961,
+     "pct": -0.0032360956274000152
+    }
+   },
+   "Centre Ville": {
+    "new": 5,
+    "gone": 7,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 11940,
+     "after": 11729,
+     "pct": -0.017632019747862104
+    }
+   },
+   "Alsace Lorraine": {
+    "new": 3,
+    "gone": 3,
+    "cuts": [
+     {
+      "id": "58447282",
+      "district": "Alsace Lorraine",
+      "surface": 105,
+      "bedrooms": 2,
+      "before": 1700000,
+      "after": 1600000,
+      "pct": -0.05882352941176472
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 11711,
+     "after": 11711,
+     "pct": 0.0
+    }
+   },
+   "Fonciere": {
+    "new": 8,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 11109,
+     "after": 11399,
+     "pct": 0.026136553568444132
+    }
+   },
+   "Ben Ejdia": {
+    "new": 3,
+    "gone": 2,
+    "cuts": [
+     {
+      "id": "8450364",
+      "district": "Ben Ejdia",
+      "surface": 70,
+      "bedrooms": 2,
+      "before": 900000,
+      "after": 850000,
+      "pct": -0.05555555555555558
+     }
+    ],
+    "rises": [
+     {
+      "id": "8348694",
+      "district": "Ben Ejdia",
+      "surface": 39,
+      "bedrooms": 1,
+      "before": 680000,
+      "after": 750000,
+      "pct": 0.10294117647058831
+     },
+     {
+      "id": "58561706",
+      "district": "Ben Ejdia",
+      "surface": 51,
+      "bedrooms": 1,
+      "before": 680000,
+      "after": 750000,
+      "pct": 0.10294117647058831
+     }
+    ],
+    "trend": {
+     "before": 10800,
+     "after": 11248,
+     "pct": 0.041468819246597066
+    }
+   },
+   "Hay Chrifa": {
+    "new": 4,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 10963,
+     "after": 10891,
+     "pct": -0.00654001868576759
+    }
+   },
+   "Route d'Azemmour": {
+    "new": 0,
+    "gone": 3,
+    "cuts": [
+     {
+      "id": "58660245",
+      "district": "Route d'Azemmour",
+      "surface": 121,
+      "bedrooms": 2,
+      "before": 1550000,
+      "after": 1500000,
+      "pct": -0.032258064516129004
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 10795,
+     "after": 10875,
+     "pct": 0.007444168734491274
+    }
+   },
+   "La Gironde": {
+    "new": 12,
+    "gone": 19,
+    "cuts": [
+     {
+      "id": "57878699",
+      "district": "La Gironde",
+      "surface": 144,
+      "bedrooms": 2,
+      "before": 1600000,
+      "after": 1440000,
+      "pct": -0.09999999999999998
+     },
+     {
+      "id": "51381100",
+      "district": "La Gironde",
+      "surface": 104,
+      "bedrooms": 3,
+      "before": 1069000,
+      "after": 980000,
+      "pct": -0.08325537885874645
+     },
+     {
+      "id": "59021023",
+      "district": "La Gironde",
+      "surface": 81,
+      "bedrooms": 2,
+      "before": 850000,
+      "after": 820000,
+      "pct": -0.03529411764705881
+     },
+     {
+      "id": "8136589",
+      "district": "La Gironde",
+      "surface": 104,
+      "bedrooms": 3,
+      "before": 1060000,
+      "after": 1040000,
+      "pct": -0.018867924528301883
+     }
+    ],
+    "rises": [
+     {
+      "id": "57128255",
+      "district": "La Gironde",
+      "surface": 97,
+      "bedrooms": 2,
+      "before": 1080000,
+      "after": 1130000,
+      "pct": 0.04629629629629628
+     }
+    ],
+    "trend": {
+     "before": 11071,
+     "after": 10870,
+     "pct": -0.018232819074333717
+    }
+   },
+   "Al Osra": {
+    "new": 1,
+    "gone": 2,
+    "cuts": [
+     {
+      "id": "8373273",
+      "district": "Al Osra",
+      "surface": 120,
+      "bedrooms": 4,
+      "before": 1150000,
+      "after": 1070000,
+      "pct": -0.06956521739130439
+     }
+    ],
+    "rises": [],
+    "trend": null
+   },
+   "Route d'El Jadida": {
+    "new": 0,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Sidi Maarouf": {
+    "new": 27,
+    "gone": 18,
+    "cuts": [
+     {
+      "id": "8264319",
+      "district": "Sidi Maarouf",
+      "surface": 116,
+      "bedrooms": 3,
+      "before": 1250000,
+      "after": 1000000,
+      "pct": -0.19999999999999996
+     },
+     {
+      "id": "58175170",
+      "district": "Sidi Maarouf",
+      "surface": 135,
+      "bedrooms": 3,
+      "before": 1120000,
+      "after": 1050000,
+      "pct": -0.0625
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 10751,
+     "after": 10714,
+     "pct": -0.003446859428857252
+    }
+   },
+   "Roches Noires": {
+    "new": 17,
+    "gone": 12,
+    "cuts": [
+     {
+      "id": "58845937",
+      "district": "Roches Noires",
+      "surface": 112,
+      "bedrooms": 2,
+      "before": 800000,
+      "after": 760000,
+      "pct": -0.050000000000000044
+     },
+     {
+      "id": "58280792",
+      "district": "Roches Noires",
+      "surface": 75,
+      "bedrooms": 1,
+      "before": 860000,
+      "after": 840000,
+      "pct": -0.023255813953488413
+     },
+     {
+      "id": "55587139",
+      "district": "Roches Noires",
+      "surface": 51,
+      "bedrooms": 1,
+      "before": 780000,
+      "after": 765000,
+      "pct": -0.019230769230769273
+     },
+     {
+      "id": "58188885",
+      "district": "Roches Noires",
+      "surface": 55,
+      "bedrooms": 1,
+      "before": 880000,
+      "after": 870000,
+      "pct": -0.011363636363636354
+     },
+     {
+      "id": "58362873",
+      "district": "Roches Noires",
+      "surface": 110,
+      "bedrooms": 2,
+      "before": 1120000,
+      "after": 1108000,
+      "pct": -0.010714285714285676
+     }
+    ],
+    "rises": [
+     {
+      "id": "57853317",
+      "district": "Roches Noires",
+      "surface": 72,
+      "bedrooms": 2,
+      "before": 730000,
+      "after": 740000,
+      "pct": 0.013698630136986356
+     }
+    ],
+    "trend": {
+     "before": 10607,
+     "after": 10714,
+     "pct": 0.010136438567570405
+    }
+   },
+   "Aïn Chock": {
+    "new": 23,
+    "gone": 17,
+    "cuts": [
+     {
+      "id": "58861807",
+      "district": "Aïn Chock",
+      "surface": 77,
+      "bedrooms": 2,
+      "before": 840000,
+      "after": 800000,
+      "pct": -0.04761904761904767
+     },
+     {
+      "id": "8287431",
+      "district": "Aïn Chock",
+      "surface": 88,
+      "bedrooms": 2,
+      "before": 1200000,
+      "after": 1150000,
+      "pct": -0.04166666666666663
+     },
+     {
+      "id": "59090698",
+      "district": "Aïn Chock",
+      "surface": 63,
+      "bedrooms": 2,
+      "before": 720000,
+      "after": 700000,
+      "pct": -0.02777777777777779
+     },
+     {
+      "id": "58036158",
+      "district": "Aïn Chock",
+      "surface": 91,
+      "bedrooms": 3,
+      "before": 800000,
+      "after": 780000,
+      "pct": -0.025000000000000022
+     },
+     {
+      "id": "58617055",
+      "district": "Aïn Chock",
+      "surface": 100,
+      "bedrooms": 3,
+      "before": 800000,
+      "after": 790000,
+      "pct": -0.012499999999999956
+     }
+    ],
+    "rises": [
+     {
+      "id": "58206625",
+      "district": "Aïn Chock",
+      "surface": 82,
+      "bedrooms": 3,
+      "before": 700000,
+      "after": 750000,
+      "pct": 0.0714285714285714
+     }
+    ],
+    "trend": {
+     "before": 10373,
+     "after": 10516,
+     "pct": 0.013723030247505541
+    }
+   },
+   "Hay Hassani": {
+    "new": 13,
+    "gone": 21,
+    "cuts": [
+     {
+      "id": "57900553",
+      "district": "Hay Hassani",
+      "surface": 61,
+      "bedrooms": 2,
+      "before": 450000,
+      "after": 420000,
+      "pct": -0.06666666666666665
+     },
+     {
+      "id": "57572364",
+      "district": "Hay Hassani",
+      "surface": 157,
+      "bedrooms": 3,
+      "before": 2157740,
+      "after": 2055340,
+      "pct": -0.04745706155514562
+     },
+     {
+      "id": "57868228",
+      "district": "Hay Hassani",
+      "surface": 129,
+      "bedrooms": 2,
+      "before": 1678709,
+      "after": 1599064,
+      "pct": -0.04744419670115552
+     },
+     {
+      "id": "58991256",
+      "district": "Hay Hassani",
+      "surface": 120,
+      "bedrooms": 3,
+      "before": 1190000,
+      "after": 1150000,
+      "pct": -0.03361344537815125
+     },
+     {
+      "id": "57521295",
+      "district": "Hay Hassani",
+      "surface": 155,
+      "bedrooms": 3,
+      "before": 2420000,
+      "after": 2370000,
+      "pct": -0.02066115702479343
+     },
+     {
+      "id": "58488953",
+      "district": "Hay Hassani",
+      "surface": 69,
+      "bedrooms": 2,
+      "before": 490000,
+      "after": 480000,
+      "pct": -0.020408163265306145
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 10230,
+     "after": 10222,
+     "pct": -0.0007520307701139872
+    }
+   },
+   "Nassim": {
+    "new": 6,
+    "gone": 9,
+    "cuts": [
+     {
+      "id": "59085794",
+      "district": "Nassim",
+      "surface": 126,
+      "bedrooms": 3,
+      "before": 1570000,
+      "after": 1490000,
+      "pct": -0.05095541401273884
+     }
+    ],
+    "rises": [
+     {
+      "id": "8113234",
+      "district": "Nassim",
+      "surface": 94,
+      "bedrooms": 2,
+      "before": 830000,
+      "after": 900000,
+      "pct": 0.0843373493975903
+     },
+     {
+      "id": "59093516",
+      "district": "Nassim",
+      "surface": 88,
+      "bedrooms": 2,
+      "before": 820000,
+      "after": 860000,
+      "pct": 0.04878048780487809
+     }
+    ],
+    "trend": {
+     "before": 10148,
+     "after": 10056,
+     "pct": -0.009062576888378415
+    }
+   },
+   "Ain Sebaa": {
+    "new": 28,
+    "gone": 43,
+    "cuts": [
+     {
+      "id": "8226710",
+      "district": "Ain Sebaa",
+      "surface": 42,
+      "bedrooms": 1,
+      "before": 650000,
+      "after": 567000,
+      "pct": -0.12769230769230766
+     },
+     {
+      "id": "57111930",
+      "district": "Ain Sebaa",
+      "surface": 82,
+      "bedrooms": 3,
+      "before": 880000,
+      "after": 820000,
+      "pct": -0.06818181818181823
+     },
+     {
+      "id": "8374573",
+      "district": "Ain Sebaa",
+      "surface": 60,
+      "bedrooms": 2,
+      "before": 650000,
+      "after": 640000,
+      "pct": -0.01538461538461533
+     }
+    ],
+    "rises": [
+     {
+      "id": "8452187",
+      "district": "Ain Sebaa",
+      "surface": 56,
+      "bedrooms": 2,
+      "before": 360000,
+      "after": 370000,
+      "pct": 0.02777777777777768
+     },
+     {
+      "id": "55810873",
+      "district": "Ain Sebaa",
+      "surface": 95,
+      "bedrooms": 2,
+      "before": 950000,
+      "after": 960000,
+      "pct": 0.010526315789473717
+     }
+    ],
+    "trend": {
+     "before": 10000,
+     "after": 10000,
+     "pct": 0.0
+    }
+   },
+   "Bouskoura": {
+    "new": 46,
+    "gone": 59,
+    "cuts": [
+     {
+      "id": "56528220",
+      "district": "Bouskoura",
+      "surface": 77,
+      "bedrooms": 2,
+      "before": 1350000,
+      "after": 1200000,
+      "pct": -0.11111111111111116
+     },
+     {
+      "id": "59091411",
+      "district": "Bouskoura",
+      "surface": 92,
+      "bedrooms": 2,
+      "before": 1100000,
+      "after": 1050000,
+      "pct": -0.045454545454545414
+     },
+     {
+      "id": "8411478",
+      "district": "Bouskoura",
+      "surface": 112,
+      "bedrooms": 2,
+      "before": 2350000,
+      "after": 2260000,
+      "pct": -0.03829787234042559
+     },
+     {
+      "id": "59048870",
+      "district": "Bouskoura",
+      "surface": 60,
+      "bedrooms": 1,
+      "before": 600000,
+      "after": 580000,
+      "pct": -0.033333333333333326
+     },
+     {
+      "id": "8444223",
+      "district": "Bouskoura",
+      "surface": 159,
+      "bedrooms": 3,
+      "before": 3500000,
+      "after": 3450000,
+      "pct": -0.014285714285714235
+     },
+     {
+      "id": "56454082",
+      "district": "Bouskoura",
+      "surface": 127,
+      "bedrooms": 3,
+      "before": 980000,
+      "after": 975000,
+      "pct": -0.005102040816326481
+     }
+    ],
+    "rises": [
+     {
+      "id": "8320282",
+      "district": "Bouskoura",
+      "surface": 106,
+      "bedrooms": 3,
+      "before": 1150000,
+      "after": 1200000,
+      "pct": 0.04347826086956519
+     },
+     {
+      "id": "8441861",
+      "district": "Bouskoura",
+      "surface": 250,
+      "bedrooms": 3,
+      "before": 5800000,
+      "after": 6000000,
+      "pct": 0.034482758620689724
+     }
+    ],
+    "trend": {
+     "before": 9929,
+     "after": 10000,
+     "pct": 0.007194244604316502
+    }
+   },
+   "Hay Inara": {
+    "new": 1,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 10055,
+     "after": 9877,
+     "pct": -0.017704169046259266
+    }
+   },
+   "Aïn Borja": {
+    "new": 17,
+    "gone": 27,
+    "cuts": [
+     {
+      "id": "58617914",
+      "district": "Aïn Borja",
+      "surface": 126,
+      "bedrooms": 3,
+      "before": 890000,
+      "after": 825000,
+      "pct": -0.0730337078651685
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 9815,
+     "after": 9815,
+     "pct": 0.0
+    }
+   },
+   "Hay Zobir": {
+    "new": 0,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Al Fida": {
+    "new": 1,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 9302,
+     "after": 9542,
+     "pct": 0.025815217391304435
+    }
+   },
+   "Beausite": {
+    "new": 5,
+    "gone": 6,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 9406,
+     "after": 9093,
+     "pct": -0.03324775353016696
+    }
+   },
+   "Oulfa": {
+    "new": 82,
+    "gone": 62,
+    "cuts": [
+     {
+      "id": "59086343",
+      "district": "Oulfa",
+      "surface": 58,
+      "bedrooms": 2,
+      "before": 500000,
+      "after": 450000,
+      "pct": -0.09999999999999998
+     },
+     {
+      "id": "58997394",
+      "district": "Oulfa",
+      "surface": 56,
+      "bedrooms": 2,
+      "before": 560000,
+      "after": 520000,
+      "pct": -0.0714285714285714
+     },
+     {
+      "id": "58920350",
+      "district": "Oulfa",
+      "surface": 54,
+      "bedrooms": 2,
+      "before": 560000,
+      "after": 520000,
+      "pct": -0.0714285714285714
+     },
+     {
+      "id": "57345292",
+      "district": "Oulfa",
+      "surface": 46,
+      "bedrooms": 2,
+      "before": 280000,
+      "after": 265000,
+      "pct": -0.0535714285714286
+     },
+     {
+      "id": "58587423",
+      "district": "Oulfa",
+      "surface": 55,
+      "bedrooms": 2,
+      "before": 400000,
+      "after": 380000,
+      "pct": -0.050000000000000044
+     },
+     {
+      "id": "58371726",
+      "district": "Oulfa",
+      "surface": 125,
+      "bedrooms": 2,
+      "before": 1290000,
+      "after": 1250000,
+      "pct": -0.03100775193798455
+     },
+     {
+      "id": "57703130",
+      "district": "Oulfa",
+      "surface": 68,
+      "bedrooms": 3,
+      "before": 490000,
+      "after": 480000,
+      "pct": -0.020408163265306145
+     },
+     {
+      "id": "57934711",
+      "district": "Oulfa",
+      "surface": 50,
+      "bedrooms": 2,
+      "before": 740000,
+      "after": 730000,
+      "pct": -0.013513513513513487
+     }
+    ],
+    "rises": [
+     {
+      "id": "59045499",
+      "district": "Oulfa",
+      "surface": 46,
+      "bedrooms": 2,
+      "before": 300000,
+      "after": 310000,
+      "pct": 0.03333333333333344
+     }
+    ],
+    "trend": {
+     "before": 9091,
+     "after": 9091,
+     "pct": 0.0
+    }
+   },
+   "Hay Al Amal": {
+    "new": 1,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Al Farah Dar Essalam": {
+    "new": 1,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Al Mostakbal": {
+    "new": 1,
+    "gone": 1,
+    "cuts": [
+     {
+      "id": "56160232",
+      "district": "Al Mostakbal",
+      "surface": 116,
+      "bedrooms": 3,
+      "before": 1250000,
+      "after": 1000000,
+      "pct": -0.19999999999999996
+     }
+    ],
+    "rises": [],
+    "trend": null
+   },
+   "Al Qods": {
+    "new": 11,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 9014,
+     "after": 8947,
+     "pct": -0.0074013157894735615
+    }
+   },
+   "Sbata": {
+    "new": 3,
+    "gone": 5,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 8683,
+     "after": 8683,
+     "pct": 0.0
+    }
+   },
+   "Bournazil": {
+    "new": 2,
+    "gone": 1,
+    "cuts": [
+     {
+      "id": "58775099",
+      "district": "Bournazil",
+      "surface": 109,
+      "bedrooms": 3,
+      "before": 700000,
+      "after": 650000,
+      "pct": -0.0714285714285714
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 8571,
+     "after": 8605,
+     "pct": 0.003875968992248291
+    }
+   },
+   "Lissasfa": {
+    "new": 7,
+    "gone": 5,
+    "cuts": [
+     {
+      "id": "58434131",
+      "district": "Lissasfa",
+      "surface": 105,
+      "bedrooms": 3,
+      "before": 1150000,
+      "after": 1100000,
+      "pct": -0.04347826086956519
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 8137,
+     "after": 8511,
+     "pct": 0.04589891384249678
+    }
+   },
+   "Ben M'sick": {
+    "new": 0,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 8387,
+     "after": 8387,
+     "pct": 0.0
+    }
+   },
+   "Al Azhar": {
+    "new": 5,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 8333,
+     "after": 8333,
+     "pct": 0.0
+    }
+   },
+   "Sidi Othmane": {
+    "new": 9,
+    "gone": 4,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 7646,
+     "after": 8144,
+     "pct": 0.06505059062509022
+    }
+   },
+   "Hay Mohammadi": {
+    "new": 8,
+    "gone": 9,
+    "cuts": [
+     {
+      "id": "58287157",
+      "district": "Hay Mohammadi",
+      "surface": 96,
+      "bedrooms": 3,
+      "before": 800000,
+      "after": 760000,
+      "pct": -0.050000000000000044
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 8163,
+     "after": 8025,
+     "pct": -0.016975308641975384
+    }
+   },
+   "Sidi Bernoussi": {
+    "new": 32,
+    "gone": 23,
+    "cuts": [
+     {
+      "id": "58186558",
+      "district": "Sidi Bernoussi",
+      "surface": 71,
+      "bedrooms": 2,
+      "before": 547681,
+      "after": 490000,
+      "pct": -0.10531860699932993
+     },
+     {
+      "id": "58733049",
+      "district": "Sidi Bernoussi",
+      "surface": 78,
+      "bedrooms": 2,
+      "before": 740000,
+      "after": 730000,
+      "pct": -0.013513513513513487
+     },
+     {
+      "id": "58433568",
+      "district": "Sidi Bernoussi",
+      "surface": 71,
+      "bedrooms": 2,
+      "before": 540000,
+      "after": 539999,
+      "pct": -1.8518518518639837e-06
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 7663,
+     "after": 7639,
+     "pct": -0.00306626745066918
+    }
+   },
+   "Hay Alfalah": {
+    "new": 1,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Hay Sadri": {
+    "new": 0,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 7488,
+     "after": 7400,
+     "pct": -0.011736139214892805
+    }
+   },
+   "Zone Industrielle": {
+    "new": 0,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
+   "Sidi Moumen": {
+    "new": 33,
+    "gone": 24,
+    "cuts": [
+     {
+      "id": "58212536",
+      "district": "Sidi Moumen",
+      "surface": 72,
+      "bedrooms": 1,
+      "before": 700000,
+      "after": 587000,
+      "pct": -0.16142857142857148
+     },
+     {
+      "id": "58918451",
+      "district": "Sidi Moumen",
+      "surface": 73,
+      "bedrooms": 2,
+      "before": 657000,
+      "after": 587000,
+      "pct": -0.106544901065449
+     },
+     {
+      "id": "59091277",
+      "district": "Sidi Moumen",
+      "surface": 75,
+      "bedrooms": 3,
+      "before": 580000,
+      "after": 520000,
+      "pct": -0.10344827586206895
+     },
+     {
+      "id": "58807718",
+      "district": "Sidi Moumen",
+      "surface": 55,
+      "bedrooms": 2,
+      "before": 360000,
+      "after": 330000,
+      "pct": -0.08333333333333337
+     },
+     {
+      "id": "58905425",
+      "district": "Sidi Moumen",
+      "surface": 67,
+      "bedrooms": 2,
+      "before": 650000,
+      "after": 600000,
+      "pct": -0.07692307692307687
+     },
+     {
+      "id": "58226448",
+      "district": "Sidi Moumen",
+      "surface": 64,
+      "bedrooms": 2,
+      "before": 590000,
+      "after": 550000,
+      "pct": -0.06779661016949157
+     },
+     {
+      "id": "56568112",
+      "district": "Sidi Moumen",
+      "surface": 149,
+      "bedrooms": 3,
+      "before": 930000,
+      "after": 900000,
+      "pct": -0.032258064516129004
+     },
+     {
+      "id": "58943381",
+      "district": "Sidi Moumen",
+      "surface": 60,
+      "bedrooms": 2,
+      "before": 395000,
+      "after": 385000,
+      "pct": -0.025316455696202556
+     },
+     {
+      "id": "58771879",
+      "district": "Sidi Moumen",
+      "surface": 76,
+      "bedrooms": 2,
+      "before": 490000,
+      "after": 480000,
+      "pct": -0.020408163265306145
+     }
+    ],
+    "rises": [
+     {
+      "id": "8299927",
+      "district": "Sidi Moumen",
+      "surface": 98,
+      "bedrooms": 3,
+      "before": 750000,
+      "after": 860000,
+      "pct": 0.14666666666666672
+     },
+     {
+      "id": "8428521",
+      "district": "Sidi Moumen",
+      "surface": 95,
+      "bedrooms": 3,
+      "before": 700000,
+      "after": 750000,
+      "pct": 0.0714285714285714
+     },
+     {
+      "id": "58969102",
+      "district": "Sidi Moumen",
+      "surface": 120,
+      "bedrooms": 14,
+      "before": 250000,
+      "after": 2500000,
+      "pct": 9.0
+     }
+    ],
+    "trend": {
+     "before": 7188,
+     "after": 7200,
+     "pct": 0.0017391304347826875
+    }
+   },
+   "Anassi": {
+    "new": 0,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 7200,
+     "after": 7200,
+     "pct": 0.0
+    }
+   },
+   "Hay Albaraka": {
+    "new": 0,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 6993,
+     "after": 6993,
+     "pct": 0.0
+    }
+   },
+   "Hay Moulay Rachid": {
+    "new": 1,
+    "gone": 1,
+    "cuts": [
+     {
+      "id": "58242506",
+      "district": "Hay Moulay Rachid",
+      "surface": 74,
+      "bedrooms": 2,
+      "before": 460000,
+      "after": 430000,
+      "pct": -0.06521739130434778
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 6667,
+     "after": 6774,
+     "pct": 0.016129032258064502
+    }
+   },
+   "Salmia": {
+    "new": 2,
+    "gone": 2,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 6719,
+     "after": 6719,
+     "pct": 0.0
+    }
+   },
+   "Errahma": {
+    "new": 14,
+    "gone": 12,
+    "cuts": [
+     {
+      "id": "59069593",
+      "district": "Errahma",
+      "surface": 84,
+      "bedrooms": 2,
+      "before": 603500,
+      "after": 577500,
+      "pct": -0.04308202154101082
+     }
+    ],
+    "rises": [
+     {
+      "id": "59074710",
+      "district": "Errahma",
+      "surface": 56,
+      "bedrooms": 2,
+      "before": 275000,
+      "after": 350000,
+      "pct": 0.2727272727272727
+     }
+    ],
+    "trend": {
+     "before": 6461,
+     "after": 6562,
+     "pct": 0.015693832599118718
+    }
+   },
+   "Al Madina Aljadida": {
+    "new": 0,
+    "gone": 3,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 6240,
+     "after": 6361,
+     "pct": 0.019349477682811145
+    }
+   },
+   "Zone Industrielle Moulay Rachid": {
+    "new": 0,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   }
+  }
+ },
  "quartiers": [
   {
-   "n": 39,
-   "median": 33803,
-   "median_price": 5471000,
-   "median_surface": 150,
+   "n": 38,
+   "median": 34028,
+   "median_price": 5525500,
+   "median_surface": 159,
    "min": 12245,
    "max": 48077,
    "name": "Marina",
@@ -24,10 +5490,10 @@
    "rank": 1
   },
   {
-   "n": 129,
-   "median": 24222,
+   "n": 135,
+   "median": 24186,
    "median_price": 4000000,
-   "median_surface": 185,
+   "median_surface": 189,
    "min": 6034,
    "max": 48529,
    "name": "Aïn Diab",
@@ -36,9 +5502,9 @@
   },
   {
    "n": 141,
-   "median": 24161,
-   "median_price": 2730000,
-   "median_surface": 120,
+   "median": 24138,
+   "median_price": 2900000,
+   "median_surface": 123,
    "min": 3571,
    "max": 45736,
    "name": "Casablanca Finance City",
@@ -46,8 +5512,8 @@
    "rank": 3
   },
   {
-   "n": 55,
-   "median": 21429,
+   "n": 51,
+   "median": 22321,
    "median_price": 1459000,
    "median_surface": 65,
    "min": 11413,
@@ -57,10 +5523,10 @@
    "rank": 4
   },
   {
-   "n": 208,
-   "median": 21254,
-   "median_price": 1600000,
-   "median_surface": 78,
+   "n": 210,
+   "median": 21064,
+   "median_price": 1640000,
+   "median_surface": 84,
    "min": 2045,
    "max": 35500,
    "name": "Oasis",
@@ -68,142 +5534,142 @@
    "rank": 5
   },
   {
-   "n": 168,
-   "median": 20254,
-   "median_price": 1910000,
-   "median_surface": 99,
-   "min": 10152,
-   "max": 31731,
-   "name": "Ferme Bretone",
-   "slug": "ferme-bretone",
+   "n": 40,
+   "median": 20629,
+   "median_price": 2691875,
+   "median_surface": 134,
+   "min": 13095,
+   "max": 28804,
+   "name": "Ain Diab Extension",
+   "slug": "ain-diab-extension",
    "rank": 6
   },
   {
+   "n": 175,
+   "median": 20306,
+   "median_price": 1870000,
+   "median_surface": 97,
+   "min": 10152,
+   "max": 41860,
+   "name": "Ferme Bretone",
+   "slug": "ferme-bretone",
+   "rank": 7
+  },
+  {
+   "n": 29,
+   "median": 19574,
+   "median_price": 1756000,
+   "median_surface": 108,
+   "min": 6296,
+   "max": 28611,
+   "name": "Tantonville",
+   "slug": "tantonville",
+   "rank": 8
+  },
+  {
+   "n": 9,
+   "median": 19553,
+   "median_price": 3050000,
+   "median_surface": 146,
+   "min": 15447,
+   "max": 32400,
+   "name": "Oasis sud",
+   "slug": "oasis-sud",
+   "rank": 9
+  },
+  {
    "n": 91,
-   "median": 18857,
+   "median": 19048,
    "median_price": 3600000,
-   "median_surface": 192,
+   "median_surface": 193,
    "min": 8133,
    "max": 29957,
    "name": "Triangle d'Or",
    "slug": "triangle-d-or",
-   "rank": 7
+   "rank": 10
   },
   {
-   "n": 46,
-   "median": 18829,
-   "median_price": 2550000,
-   "median_surface": 128,
-   "min": 9449,
-   "max": 28085,
-   "name": "Ain Diab Extension",
-   "slug": "ain-diab-extension",
-   "rank": 8
-  },
-  {
-   "n": 344,
-   "median": 18652,
-   "median_price": 3300000,
-   "median_surface": 180,
-   "min": 2546,
-   "max": 80000,
-   "name": "Racine",
-   "slug": "racine",
-   "rank": 9
-  },
-  {
-   "n": 14,
-   "median": 18495,
-   "median_price": 3910000,
-   "median_surface": 198,
+   "n": 15,
+   "median": 18807,
+   "median_price": 3880000,
+   "median_surface": 197,
    "min": 2500,
    "max": 29375,
    "name": "Racine Extension",
    "slug": "racine-extension",
-   "rank": 10
-  },
-  {
-   "n": 302,
-   "median": 18394,
-   "median_price": 1700000,
-   "median_surface": 102,
-   "min": 10145,
-   "max": 53049,
-   "name": "Les Princesses",
-   "slug": "les-princesses",
    "rank": 11
   },
   {
-   "n": 239,
-   "median": 18308,
-   "median_price": 1650000,
-   "median_surface": 100,
-   "min": 8582,
-   "max": 33158,
-   "name": "Palmier",
-   "slug": "palmier",
+   "n": 343,
+   "median": 18605,
+   "median_price": 3300000,
+   "median_surface": 180,
+   "min": 2546,
+   "max": 35268,
+   "name": "Racine",
+   "slug": "racine",
    "rank": 12
   },
   {
-   "n": 76,
-   "median": 18074,
-   "median_price": 1450000,
-   "median_surface": 84,
-   "min": 10435,
-   "max": 33980,
-   "name": "Franceville",
-   "slug": "franceville",
+   "n": 323,
+   "median": 18548,
+   "median_price": 1700000,
+   "median_surface": 102,
+   "min": 9434,
+   "max": 53049,
+   "name": "Les Princesses",
+   "slug": "les-princesses",
    "rank": 13
   },
   {
-   "n": 27,
-   "median": 17595,
-   "median_price": 1240000,
-   "median_surface": 84,
-   "min": 8607,
-   "max": 28947,
-   "name": "Hermitage",
-   "slug": "hermitage",
+   "n": 244,
+   "median": 18524,
+   "median_price": 1625000,
+   "median_surface": 98,
+   "min": 8582,
+   "max": 32432,
+   "name": "Palmier",
+   "slug": "palmier",
    "rank": 14
   },
   {
-   "n": 272,
-   "median": 17417,
+   "n": 73,
+   "median": 17949,
+   "median_price": 1450000,
+   "median_surface": 85,
+   "min": 10435,
+   "max": 26829,
+   "name": "Franceville",
+   "slug": "franceville",
+   "rank": 15
+  },
+  {
+   "n": 268,
+   "median": 17857,
    "median_price": 2800000,
-   "median_surface": 168,
+   "median_surface": 164,
    "min": 4933,
    "max": 35238,
    "name": "Gauthier",
    "slug": "gauthier",
-   "rank": 15
+   "rank": 16
   },
   {
-   "n": 232,
-   "median": 17355,
-   "median_price": 2150000,
+   "n": 235,
+   "median": 17279,
+   "median_price": 2160000,
    "median_surface": 136,
    "min": 2350,
    "max": 92025,
    "name": "Anfa",
    "slug": "anfa",
-   "rank": 16
-  },
-  {
-   "n": 52,
-   "median": 17052,
-   "median_price": 1827500,
-   "median_surface": 99,
-   "min": 10000,
-   "max": 35000,
-   "name": "C.I.L",
-   "slug": "c-i-l",
    "rank": 17
   },
   {
-   "n": 273,
+   "n": 283,
    "median": 16000,
-   "median_price": 1870000,
-   "median_surface": 125,
+   "median_price": 1851250,
+   "median_surface": 124,
    "min": 7823,
    "max": 27273,
    "name": "Californie",
@@ -211,30 +5677,30 @@
    "rank": 18
   },
   {
-   "n": 16,
-   "median": 15623,
-   "median_price": 2055000,
-   "median_surface": 138,
-   "min": 11538,
-   "max": 25000,
-   "name": "Plateau (Al Batha)",
-   "slug": "plateau-al-batha",
+   "n": 46,
+   "median": 15719,
+   "median_price": 1875000,
+   "median_surface": 132,
+   "min": 10000,
+   "max": 29545,
+   "name": "C.I.L",
+   "slug": "c-i-l",
    "rank": 19
   },
   {
-   "n": 12,
-   "median": 15359,
-   "median_price": 1225000,
-   "median_surface": 93,
-   "min": 11464,
-   "max": 24370,
-   "name": "Moulay Youssef",
-   "slug": "moulay-youssef",
+   "n": 9,
+   "median": 15504,
+   "median_price": 1700000,
+   "median_surface": 129,
+   "min": 5600,
+   "max": 20000,
+   "name": "El Manar El Hank",
+   "slug": "el-manar-el-hank",
    "rank": 20
   },
   {
-   "n": 413,
-   "median": 15357,
+   "n": 406,
+   "median": 15479,
    "median_price": 1590000,
    "median_surface": 104,
    "min": 2221,
@@ -244,19 +5710,19 @@
    "rank": 21
   },
   {
-   "n": 171,
-   "median": 15244,
-   "median_price": 1960000,
-   "median_surface": 130,
-   "min": 8000,
-   "max": 31053,
-   "name": "Val Fleuri",
-   "slug": "val-fleuri",
+   "n": 17,
+   "median": 15333,
+   "median_price": 1250000,
+   "median_surface": 97,
+   "min": 10208,
+   "max": 24370,
+   "name": "Moulay Youssef",
+   "slug": "moulay-youssef",
    "rank": 22
   },
   {
-   "n": 746,
-   "median": 15241,
+   "n": 739,
+   "median": 15106,
    "median_price": 1700000,
    "median_surface": 121,
    "min": 2857,
@@ -266,587 +5732,642 @@
    "rank": 23
   },
   {
-   "n": 66,
-   "median": 14918,
-   "median_price": 1591452,
+   "n": 170,
+   "median": 15054,
+   "median_price": 1950000,
+   "median_surface": 130,
+   "min": 8214,
+   "max": 31053,
+   "name": "Val Fleuri",
+   "slug": "val-fleuri",
+   "rank": 24
+  },
+  {
+   "n": 9,
+   "median": 14894,
+   "median_price": 1800000,
+   "median_surface": 120,
+   "min": 13385,
+   "max": 27255,
+   "name": "Derb Ben Houmane",
+   "slug": "derb-ben-houmane",
+   "rank": 25
+  },
+  {
+   "n": 55,
+   "median": 14844,
+   "median_price": 1700000,
+   "median_surface": 122,
+   "min": 8607,
+   "max": 28947,
+   "name": "Hermitage",
+   "slug": "hermitage",
+   "rank": 26
+  },
+  {
+   "n": 64,
+   "median": 14702,
+   "median_price": 1500000,
    "median_surface": 106,
    "min": 9057,
    "max": 26042,
    "name": "Bachkou",
    "slug": "bachkou",
-   "rank": 24
+   "rank": 27
   },
   {
    "n": 225,
-   "median": 14394,
+   "median": 14412,
    "median_price": 1600000,
-   "median_surface": 120,
+   "median_surface": 116,
    "min": 7549,
-   "max": 30556,
+   "max": 33684,
    "name": "Maârif Extension",
    "slug": "maarif-extension",
-   "rank": 25
+   "rank": 28
   },
   {
-   "n": 349,
-   "median": 14113,
+   "n": 360,
+   "median": 14286,
    "median_price": 1800000,
-   "median_surface": 134,
+   "median_surface": 132,
    "min": 6536,
    "max": 30000,
    "name": "Quartier des Hôpitaux",
    "slug": "quartier-des-hopitaux",
-   "rank": 26
+   "rank": 29
   },
   {
-   "n": 88,
-   "median": 13918,
-   "median_price": 1462500,
+   "n": 86,
+   "median": 13955,
+   "median_price": 1482500,
    "median_surface": 121,
    "min": 2090,
    "max": 54000,
    "name": "Abdelmoumen",
    "slug": "abdelmoumen",
-   "rank": 27
+   "rank": 30
   },
   {
-   "n": 35,
+   "n": 21,
+   "median": 13871,
+   "median_price": 1800000,
+   "median_surface": 132,
+   "min": 9639,
+   "max": 25000,
+   "name": "Plateau (Al Batha)",
+   "slug": "plateau-al-batha",
+   "rank": 31
+  },
+  {
+   "n": 39,
    "median": 13860,
-   "median_price": 1780000,
-   "median_surface": 131,
-   "min": 8011,
+   "median_price": 1800000,
+   "median_surface": 140,
+   "min": 8143,
    "max": 25714,
    "name": "Burger",
    "slug": "burger",
-   "rank": 28
+   "rank": 32
   },
   {
-   "n": 37,
-   "median": 13665,
-   "median_price": 1550000,
-   "median_surface": 114,
+   "n": 33,
+   "median": 13830,
+   "median_price": 1650000,
+   "median_surface": 116,
    "min": 9714,
    "max": 17054,
    "name": "Derb Ghallef",
    "slug": "derb-ghallef",
-   "rank": 29
+   "rank": 33
   },
   {
-   "n": 127,
-   "median": 13534,
+   "n": 129,
+   "median": 13426,
    "median_price": 1800000,
    "median_surface": 130,
    "min": 6607,
    "max": 35714,
    "name": "Sidi Belyout",
    "slug": "sidi-belyout",
-   "rank": 30
+   "rank": 34
   },
   {
-   "n": 20,
-   "median": 13367,
-   "median_price": 1650000,
-   "median_surface": 127,
-   "min": 6296,
-   "max": 25714,
-   "name": "Tantonville",
-   "slug": "tantonville",
-   "rank": 31
-  },
-  {
-   "n": 18,
-   "median": 13229,
-   "median_price": 1087500,
+   "n": 15,
+   "median": 13372,
+   "median_price": 1100000,
    "median_surface": 80,
-   "min": 3000,
+   "min": 9684,
    "max": 22614,
    "name": "Laimoune",
    "slug": "laimoune",
-   "rank": 32
+   "rank": 35
   },
   {
-   "n": 72,
-   "median": 13035,
-   "median_price": 1205500,
+   "n": 75,
+   "median": 13095,
+   "median_price": 1250000,
    "median_surface": 93,
    "min": 5965,
    "max": 63636,
    "name": "Almaz",
    "slug": "almaz",
-   "rank": 33
+   "rank": 36
   },
   {
-   "n": 203,
+   "n": 9,
    "median": 13000,
-   "median_price": 1700000,
-   "median_surface": 133,
+   "median_price": 1690000,
+   "median_surface": 122,
+   "min": 10069,
+   "max": 26786,
+   "name": "Lekrimat",
+   "slug": "lekrimat",
+   "rank": 37
+  },
+  {
+   "n": 34,
+   "median": 12999,
+   "median_price": 1350000,
+   "median_surface": 100,
+   "min": 8358,
+   "max": 21368,
+   "name": "Mandarona",
+   "slug": "mandarona",
+   "rank": 38
+  },
+  {
+   "n": 199,
+   "median": 12965,
+   "median_price": 1690000,
+   "median_surface": 132,
    "min": 3167,
-   "max": 28378,
+   "max": 30233,
    "name": "2 Mars",
    "slug": "2-mars",
-   "rank": 34
+   "rank": 39
   },
   {
-   "n": 607,
-   "median": 12931,
-   "median_price": 1290000,
+   "n": 596,
+   "median": 12888,
+   "median_price": 1300000,
    "median_surface": 95,
    "min": 2058,
    "max": 43103,
    "name": "Dar Bouazza",
    "slug": "dar-bouazza",
-   "rank": 35
+   "rank": 40
   },
   {
-   "n": 155,
-   "median": 12744,
+   "n": 153,
+   "median": 12667,
    "median_price": 1500000,
-   "median_surface": 120,
+   "median_surface": 118,
    "min": 6566,
    "max": 38000,
    "name": "Beauséjour",
    "slug": "beausejour",
-   "rank": 36
+   "rank": 41
   },
   {
-   "n": 25,
-   "median": 12500,
-   "median_price": 1190000,
-   "median_surface": 97,
-   "min": 8358,
-   "max": 20946,
-   "name": "Mandarona",
-   "slug": "mandarona",
-   "rank": 37
-  },
-  {
-   "n": 143,
-   "median": 12437,
-   "median_price": 1480000,
-   "median_surface": 117,
+   "n": 151,
+   "median": 12590,
+   "median_price": 1400000,
+   "median_surface": 111,
    "min": 2800,
    "max": 100000,
    "name": "Mers Sultan",
    "slug": "mers-sultan",
-   "rank": 38
+   "rank": 42
   },
   {
-   "n": 357,
-   "median": 12000,
-   "median_price": 1300000,
-   "median_surface": 108,
-   "min": 2000,
-   "max": 100000,
-   "name": "Belvédère",
-   "slug": "belvedere",
-   "rank": 39
-  },
-  {
-   "n": 17,
-   "median": 11947,
-   "median_price": 1500000,
-   "median_surface": 122,
+   "n": 18,
+   "median": 12127,
+   "median_price": 1550000,
+   "median_surface": 126,
    "min": 6866,
    "max": 16705,
    "name": "Liberté",
    "slug": "liberte",
-   "rank": 40
+   "rank": 43
   },
   {
-   "n": 78,
-   "median": 11940,
+   "n": 23,
+   "median": 12081,
+   "median_price": 1500000,
+   "median_surface": 125,
+   "min": 2083,
+   "max": 23913,
+   "name": "Derb Omar",
+   "slug": "derb-omar",
+   "rank": 44
+  },
+  {
+   "n": 366,
+   "median": 11961,
+   "median_price": 1335000,
+   "median_surface": 108,
+   "min": 3000,
+   "max": 100000,
+   "name": "Belvédère",
+   "slug": "belvedere",
+   "rank": 45
+  },
+  {
+   "n": 76,
+   "median": 11729,
    "median_price": 1200000,
    "median_surface": 100,
    "min": 2667,
    "max": 35714,
    "name": "Centre Ville",
    "slug": "centre-ville",
-   "rank": 41
+   "rank": 46
   },
   {
    "n": 24,
    "median": 11711,
-   "median_price": 1575000,
-   "median_surface": 134,
-   "min": 8380,
+   "median_price": 1400000,
+   "median_surface": 128,
+   "min": 9274,
    "max": 19444,
    "name": "Alsace Lorraine",
    "slug": "alsace-lorraine",
-   "rank": 42
-  },
-  {
-   "n": 16,
-   "median": 11109,
-   "median_price": 1350000,
-   "median_surface": 122,
-   "min": 8920,
-   "max": 17241,
-   "name": "Fonciere",
-   "slug": "fonciere",
-   "rank": 43
-  },
-  {
-   "n": 135,
-   "median": 11071,
-   "median_price": 1185000,
-   "median_surface": 101,
-   "min": 5800,
-   "max": 16667,
-   "name": "La Gironde",
-   "slug": "la-gironde",
-   "rank": 44
-  },
-  {
-   "n": 18,
-   "median": 11068,
-   "median_price": 1275000,
-   "median_surface": 118,
-   "min": 2083,
-   "max": 23913,
-   "name": "Derb Omar",
-   "slug": "derb-omar",
-   "rank": 45
-  },
-  {
-   "n": 28,
-   "median": 10963,
-   "median_price": 1050000,
-   "median_surface": 94,
-   "min": 8500,
-   "max": 13883,
-   "name": "Hay Chrifa",
-   "slug": "hay-chrifa",
-   "rank": 46
-  },
-  {
-   "n": 10,
-   "median": 10940,
-   "median_price": 975000,
-   "median_surface": 96,
-   "min": 9167,
-   "max": 42254,
-   "name": "Al Osra",
-   "slug": "al-osra",
    "rank": 47
   },
   {
-   "n": 26,
-   "median": 10800,
-   "median_price": 1076250,
-   "median_surface": 108,
-   "min": 7345,
-   "max": 17436,
-   "name": "Ben Ejdia",
-   "slug": "ben-ejdia",
+   "n": 21,
+   "median": 11399,
+   "median_price": 1150000,
+   "median_surface": 119,
+   "min": 8920,
+   "max": 22667,
+   "name": "Fonciere",
+   "slug": "fonciere",
    "rank": 48
   },
   {
-   "n": 26,
-   "median": 10795,
-   "median_price": 1025000,
+   "n": 28,
+   "median": 11248,
+   "median_price": 1055000,
+   "median_surface": 102,
+   "min": 7345,
+   "max": 19231,
+   "name": "Ben Ejdia",
+   "slug": "ben-ejdia",
+   "rank": 49
+  },
+  {
+   "n": 29,
+   "median": 10891,
+   "median_price": 1050000,
+   "median_surface": 91,
+   "min": 8500,
+   "max": 14789,
+   "name": "Hay Chrifa",
+   "slug": "hay-chrifa",
+   "rank": 50
+  },
+  {
+   "n": 23,
+   "median": 10875,
+   "median_price": 950000,
    "median_surface": 96,
    "min": 2917,
    "max": 21277,
    "name": "Route d'Azemmour",
    "slug": "route-d-azemmour",
-   "rank": 49
+   "rank": 51
   },
   {
-   "n": 300,
+   "n": 127,
+   "median": 10870,
+   "median_price": 1150000,
+   "median_surface": 104,
+   "min": 5800,
+   "max": 16667,
+   "name": "La Gironde",
+   "slug": "la-gironde",
+   "rank": 52
+  },
+  {
+   "n": 9,
+   "median": 10769,
+   "median_price": 900000,
+   "median_surface": 96,
+   "min": 8917,
+   "max": 12162,
+   "name": "Al Osra",
+   "slug": "al-osra",
+   "rank": 53
+  },
+  {
+   "n": 10,
    "median": 10751,
+   "median_price": 1100000,
+   "median_surface": 97,
+   "min": 5000,
+   "max": 20833,
+   "name": "Route d'El Jadida",
+   "slug": "route-d-el-jadida",
+   "rank": 54
+  },
+  {
+   "n": 307,
+   "median": 10714,
    "median_price": 950000,
-   "median_surface": 88,
+   "median_surface": 87,
    "min": 5000,
    "max": 96774,
    "name": "Sidi Maarouf",
    "slug": "sidi-maarouf",
-   "rank": 50
+   "rank": 55
   },
   {
-   "n": 202,
-   "median": 10607,
-   "median_price": 1045625,
+   "n": 206,
+   "median": 10714,
+   "median_price": 1050000,
    "median_surface": 96,
    "min": 3168,
    "max": 81761,
    "name": "Roches Noires",
    "slug": "roches-noires",
-   "rank": 51
+   "rank": 56
   },
   {
-   "n": 224,
-   "median": 10373,
-   "median_price": 943000,
-   "median_surface": 87,
+   "n": 232,
+   "median": 10516,
+   "median_price": 950000,
+   "median_surface": 88,
    "min": 2889,
-   "max": 96552,
+   "max": 76190,
    "name": "Aïn Chock",
    "slug": "ain-chock",
-   "rank": 52
+   "rank": 57
   },
   {
-   "n": 242,
-   "median": 10230,
-   "median_price": 1000325,
-   "median_surface": 88,
+   "n": 233,
+   "median": 10222,
+   "median_price": 1000000,
+   "median_surface": 86,
    "min": 4407,
    "max": 92537,
    "name": "Hay Hassani",
    "slug": "hay-hassani",
-   "rank": 53
+   "rank": 58
   },
   {
-   "n": 81,
-   "median": 10148,
-   "median_price": 930000,
+   "n": 78,
+   "median": 10056,
+   "median_price": 921000,
    "median_surface": 92,
    "min": 4700,
    "max": 71264,
    "name": "Nassim",
    "slug": "nassim",
-   "rank": 54
+   "rank": 59
   },
   {
-   "n": 18,
-   "median": 10055,
-   "median_price": 935000,
-   "median_surface": 84,
-   "min": 5882,
-   "max": 13067,
-   "name": "Hay Inara",
-   "slug": "hay-inara",
-   "rank": 55
-  },
-  {
-   "n": 405,
+   "n": 394,
    "median": 10000,
-   "median_price": 810000,
-   "median_surface": 76,
+   "median_price": 800000,
+   "median_surface": 75,
    "min": 4400,
    "max": 100000,
    "name": "Ain Sebaa",
    "slug": "ain-sebaa",
-   "rank": 56
+   "rank": 60
   },
   {
-   "n": 595,
-   "median": 9929,
+   "n": 580,
+   "median": 10000,
    "median_price": 950000,
    "median_surface": 96,
    "min": 2973,
    "max": 90789,
    "name": "Bouskoura",
    "slug": "bouskoura",
-   "rank": 57
+   "rank": 61
   },
   {
-   "n": 132,
+   "n": 17,
+   "median": 9877,
+   "median_price": 980000,
+   "median_surface": 93,
+   "min": 5882,
+   "max": 13067,
+   "name": "Hay Inara",
+   "slug": "hay-inara",
+   "rank": 62
+  },
+  {
+   "n": 122,
    "median": 9815,
-   "median_price": 945000,
+   "median_price": 950000,
    "median_surface": 96,
-   "min": 3200,
+   "min": 5366,
    "max": 75000,
    "name": "Aïn Borja",
    "slug": "ain-borja",
-   "rank": 58
+   "rank": 63
   },
   {
-   "n": 10,
-   "median": 9741,
-   "median_price": 545000,
-   "median_surface": 64,
-   "min": 5400,
-   "max": 14960,
-   "name": "Al Mostakbal",
-   "slug": "al-mostakbal",
-   "rank": 59
-  },
-  {
-   "n": 11,
-   "median": 9639,
-   "median_price": 800000,
-   "median_surface": 90,
-   "min": 5000,
-   "max": 20833,
-   "name": "Route d'El Jadida",
-   "slug": "route-d-el-jadida",
-   "rank": 60
-  },
-  {
-   "n": 13,
-   "median": 9615,
-   "median_price": 695000,
-   "median_surface": 66,
+   "n": 12,
+   "median": 9685,
+   "median_price": 722500,
+   "median_surface": 68,
    "min": 6909,
    "max": 13740,
    "name": "Hay Zobir",
    "slug": "hay-zobir",
-   "rank": 61
+   "rank": 64
   },
   {
-   "n": 21,
-   "median": 9406,
-   "median_price": 720000,
-   "median_surface": 76,
-   "min": 3909,
-   "max": 15565,
-   "name": "Beausite",
-   "slug": "beausite",
-   "rank": 62
-  },
-  {
-   "n": 33,
-   "median": 9302,
-   "median_price": 670000,
+   "n": 30,
+   "median": 9542,
+   "median_price": 680000,
    "median_surface": 76,
    "min": 3964,
    "max": 13281,
    "name": "Al Fida",
    "slug": "al-fida",
-   "rank": 63
+   "rank": 65
   },
   {
-   "n": 10,
-   "median": 9290,
-   "median_price": 810000,
-   "median_surface": 88,
-   "min": 7619,
-   "max": 25000,
-   "name": "Hay Al Amal",
-   "slug": "hay-al-amal",
-   "rank": 64
+   "n": 20,
+   "median": 9093,
+   "median_price": 760000,
+   "median_surface": 76,
+   "min": 3909,
+   "max": 14474,
+   "name": "Beausite",
+   "slug": "beausite",
+   "rank": 66
   },
   {
-   "n": 657,
+   "n": 663,
    "median": 9091,
-   "median_price": 620000,
+   "median_price": 610000,
    "median_surface": 65,
    "min": 2909,
    "max": 100000,
    "name": "Oulfa",
    "slug": "oulfa",
-   "rank": 65
+   "rank": 67
   },
   {
-   "n": 61,
-   "median": 9014,
-   "median_price": 840000,
+   "n": 9,
+   "median": 9080,
+   "median_price": 790000,
    "median_surface": 88,
+   "min": 7619,
+   "max": 25000,
+   "name": "Hay Al Amal",
+   "slug": "hay-al-amal",
+   "rank": 68
+  },
+  {
+   "n": 7,
+   "median": 9000,
+   "median_price": 450000,
+   "median_surface": 55,
+   "min": 5273,
+   "max": 11027,
+   "name": "Al Farah Dar Essalam",
+   "slug": "al-farah-dar-essalam",
+   "rank": 69
+  },
+  {
+   "n": 10,
+   "median": 8953,
+   "median_price": 530000,
+   "median_surface": 63,
+   "min": 5400,
+   "max": 14960,
+   "name": "Al Mostakbal",
+   "slug": "al-mostakbal",
+   "rank": 70
+  },
+  {
+   "n": 69,
+   "median": 8947,
+   "median_price": 820000,
+   "median_surface": 87,
    "min": 5472,
    "max": 15000,
    "name": "Al Qods",
    "slug": "al-qods",
-   "rank": 66
+   "rank": 71
   },
   {
-   "n": 38,
+   "n": 36,
    "median": 8683,
-   "median_price": 627500,
+   "median_price": 600000,
    "median_surface": 70,
    "min": 3692,
    "max": 18056,
    "name": "Sbata",
    "slug": "sbata",
-   "rank": 67
+   "rank": 72
   },
   {
-   "n": 44,
-   "median": 8571,
-   "median_price": 625000,
+   "n": 45,
+   "median": 8605,
+   "median_price": 650000,
    "median_surface": 66,
    "min": 5806,
-   "max": 37000,
+   "max": 37736,
    "name": "Bournazil",
    "slug": "bournazil",
-   "rank": 68
+   "rank": 73
   },
   {
-   "n": 29,
+   "n": 87,
+   "median": 8511,
+   "median_price": 750000,
+   "median_surface": 80,
+   "min": 3125,
+   "max": 90076,
+   "name": "Lissasfa",
+   "slug": "lissasfa",
+   "rank": 74
+  },
+  {
+   "n": 27,
    "median": 8387,
-   "median_price": 620000,
+   "median_price": 600000,
    "median_surface": 69,
    "min": 4697,
    "max": 15517,
    "name": "Ben M'sick",
    "slug": "ben-m-sick",
-   "rank": 69
+   "rank": 75
   },
   {
-   "n": 29,
+   "n": 32,
    "median": 8333,
-   "median_price": 720000,
-   "median_surface": 84,
+   "median_price": 675000,
+   "median_surface": 77,
    "min": 4545,
    "max": 12621,
    "name": "Al Azhar",
    "slug": "al-azhar",
-   "rank": 70
+   "rank": 76
+  },
+  {
+   "n": 74,
+   "median": 8144,
+   "median_price": 605000,
+   "median_surface": 73,
+   "min": 2708,
+   "max": 22535,
+   "name": "Sidi Othmane",
+   "slug": "sidi-othmane",
+   "rank": 77
   },
   {
    "n": 129,
-   "median": 8163,
+   "median": 8025,
    "median_price": 690000,
    "median_surface": 82,
    "min": 2800,
    "max": 20833,
    "name": "Hay Mohammadi",
    "slug": "hay-mohammadi",
-   "rank": 71
+   "rank": 78
   },
   {
-   "n": 84,
-   "median": 8137,
-   "median_price": 585000,
-   "median_surface": 72,
-   "min": 3125,
-   "max": 90076,
-   "name": "Lissasfa",
-   "slug": "lissasfa",
-   "rank": 72
-  },
-  {
-   "n": 9,
-   "median": 8000,
-   "median_price": 450000,
-   "median_surface": 55,
-   "min": 5273,
-   "max": 14646,
-   "name": "Al Farah Dar Essalam",
-   "slug": "al-farah-dar-essalam",
-   "rank": 73
-  },
-  {
-   "n": 306,
-   "median": 7663,
-   "median_price": 595000,
-   "median_surface": 76,
+   "n": 312,
+   "median": 7639,
+   "median_price": 600000,
+   "median_surface": 77,
    "min": 2264,
    "max": 100000,
    "name": "Sidi Bernoussi",
    "slug": "sidi-bernoussi",
-   "rank": 74
+   "rank": 79
   },
   {
-   "n": 68,
-   "median": 7646,
-   "median_price": 600000,
-   "median_surface": 72,
-   "min": 2708,
-   "max": 22535,
-   "name": "Sidi Othmane",
-   "slug": "sidi-othmane",
-   "rank": 75
+   "n": 9,
+   "median": 7455,
+   "median_price": 500000,
+   "median_surface": 80,
+   "min": 5000,
+   "max": 9398,
+   "name": "Hay Alfalah",
+   "slug": "hay-alfalah",
+   "rank": 80
   },
   {
-   "n": 16,
-   "median": 7488,
-   "median_price": 595000,
+   "n": 15,
+   "median": 7400,
+   "median_price": 590000,
    "median_surface": 92,
    "min": 3667,
    "max": 9123,
    "name": "Hay Sadri",
    "slug": "hay-sadri",
-   "rank": 76
+   "rank": 81
   },
   {
    "n": 8,
@@ -857,7 +6378,18 @@
    "max": 12800,
    "name": "Zone Industrielle",
    "slug": "zone-industrielle",
-   "rank": 77
+   "rank": 82
+  },
+  {
+   "n": 383,
+   "median": 7200,
+   "median_price": 530000,
+   "median_surface": 70,
+   "min": 2321,
+   "max": 66667,
+   "name": "Sidi Moumen",
+   "slug": "sidi-moumen",
+   "rank": 83
   },
   {
    "n": 17,
@@ -868,40 +6400,29 @@
    "max": 9697,
    "name": "Anassi",
    "slug": "anassi",
-   "rank": 78
+   "rank": 84
   },
   {
-   "n": 379,
-   "median": 7188,
-   "median_price": 530000,
-   "median_surface": 70,
-   "min": 2083,
-   "max": 66667,
-   "name": "Sidi Moumen",
-   "slug": "sidi-moumen",
-   "rank": 79
-  },
-  {
-   "n": 9,
-   "median": 7143,
-   "median_price": 500000,
-   "median_surface": 80,
-   "min": 5000,
-   "max": 8750,
-   "name": "Hay Alfalah",
-   "slug": "hay-alfalah",
-   "rank": 80
-  },
-  {
-   "n": 22,
+   "n": 20,
    "median": 6993,
    "median_price": 520000,
-   "median_surface": 74,
+   "median_surface": 73,
    "min": 5705,
    "max": 9048,
    "name": "Hay Albaraka",
    "slug": "hay-albaraka",
-   "rank": 81
+   "rank": 85
+  },
+  {
+   "n": 37,
+   "median": 6774,
+   "median_price": 460000,
+   "median_surface": 68,
+   "min": 3079,
+   "max": 11628,
+   "name": "Hay Moulay Rachid",
+   "slug": "hay-moulay-rachid",
+   "rank": 86
   },
   {
    "n": 43,
@@ -912,40 +6433,29 @@
    "max": 11047,
    "name": "Salmia",
    "slug": "salmia",
-   "rank": 82
+   "rank": 87
   },
   {
-   "n": 37,
-   "median": 6667,
-   "median_price": 460000,
-   "median_surface": 68,
-   "min": 3079,
-   "max": 11628,
-   "name": "Hay Moulay Rachid",
-   "slug": "hay-moulay-rachid",
-   "rank": 83
-  },
-  {
-   "n": 200,
-   "median": 6461,
-   "median_price": 390000,
-   "median_surface": 60,
+   "n": 202,
+   "median": 6562,
+   "median_price": 400000,
+   "median_surface": 62,
    "min": 4074,
-   "max": 60714,
+   "max": 82353,
    "name": "Errahma",
    "slug": "errahma",
-   "rank": 84
+   "rank": 88
   },
   {
-   "n": 27,
-   "median": 6240,
-   "median_price": 420000,
-   "median_surface": 65,
+   "n": 24,
+   "median": 6361,
+   "median_price": 390000,
+   "median_surface": 62,
    "min": 3313,
-   "max": 20455,
+   "max": 9000,
    "name": "Al Madina Aljadida",
    "slug": "al-madina-aljadida",
-   "rank": 85
+   "rank": 89
   },
   {
    "n": 8,
@@ -956,24 +6466,12 @@
    "max": 6727,
    "name": "Zone Industrielle Moulay Rachid",
    "slug": "zone-industrielle-moulay-rachid",
-   "rank": 86
+   "rank": 90
   }
  ],
  "autres_quartiers": [
   {
    "name": "Ahl Loghlam (Hay Assalam)",
-   "n": 7
-  },
-  {
-   "name": "Al Hadika",
-   "n": 7
-  },
-  {
-   "name": "Derb Ben Houmane",
-   "n": 7
-  },
-  {
-   "name": "El Manar El Hank",
    "n": 7
   },
   {
@@ -985,10 +6483,6 @@
    "n": 7
   },
   {
-   "name": "Lahraouiyine",
-   "n": 7
-  },
-  {
    "name": "Le Domaine D'Anfa",
    "n": 7
   },
@@ -997,15 +6491,19 @@
    "n": 7
   },
   {
+   "name": "Zone Industrielle Oukacha",
+   "n": 7
+  },
+  {
+   "name": "Al Hadika",
+   "n": 6
+  },
+  {
    "name": "Hay Laymouna",
    "n": 6
   },
   {
-   "name": "Hay Moulay Rachid 1",
-   "n": 6
-  },
-  {
-   "name": "La Floride",
+   "name": "Hay Salama",
    "n": 6
   },
   {
@@ -1013,35 +6511,35 @@
    "n": 6
   },
   {
-   "name": "Lekrimat",
-   "n": 6
-  },
-  {
-   "name": "Oasis sud",
-   "n": 6
-  },
-  {
-   "name": "Tacharouk (Hay Al Walaa)",
-   "n": 6
-  },
-  {
-   "name": "Zone Industrielle Oukacha",
-   "n": 6
-  },
-  {
-   "name": "Hay Arsalan",
+   "name": "Garage Allal",
    "n": 5
   },
   {
-   "name": "Derb Chorfa",
-   "n": 4
-  },
-  {
-   "name": "Florida",
-   "n": 4
-  },
-  {
    "name": "Hay Al Fadl",
+   "n": 5
+  },
+  {
+   "name": "Hay Moulay Rachid 1",
+   "n": 5
+  },
+  {
+   "name": "La Floride",
+   "n": 5
+  },
+  {
+   "name": "Lahraouiyine",
+   "n": 5
+  },
+  {
+   "name": "Tacharouk (Hay Al Walaa)",
+   "n": 5
+  },
+  {
+   "name": "Dar Lamane",
+   "n": 4
+  },
+  {
+   "name": "Derb Chorfa",
    "n": 4
   },
   {
@@ -1053,7 +6551,7 @@
    "n": 4
   },
   {
-   "name": "Hay Salama",
+   "name": "Polo",
    "n": 4
   },
   {
@@ -1061,11 +6559,15 @@
    "n": 4
   },
   {
-   "name": "Dar Lamane",
+   "name": "Al Batha",
    "n": 3
   },
   {
-   "name": "Garage Allal",
+   "name": "Derb Salama",
+   "n": 3
+  },
+  {
+   "name": "Florida",
    "n": 3
   },
   {
@@ -1077,11 +6579,11 @@
    "n": 3
   },
   {
-   "name": "Hay Antaria",
+   "name": "Hay Arrahma",
    "n": 3
   },
   {
-   "name": "Hay Arrahma",
+   "name": "Hay Arsalan",
    "n": 3
   },
   {
@@ -1097,19 +6599,11 @@
    "n": 3
   },
   {
-   "name": "Polo",
-   "n": 3
-  },
-  {
    "name": "Sour Jdid",
    "n": 3
   },
   {
    "name": "Al Andalous",
-   "n": 2
-  },
-  {
-   "name": "Al Batha",
    "n": 2
   },
   {
@@ -1126,14 +6620,6 @@
   },
   {
    "name": "Derb Loubila",
-   "n": 2
-  },
-  {
-   "name": "Derb Mesfioui",
-   "n": 2
-  },
-  {
-   "name": "Derb Salama",
    "n": 2
   },
   {
@@ -1157,6 +6643,10 @@
    "n": 2
   },
   {
+   "name": "Hay El Azhar",
+   "n": 2
+  },
+  {
    "name": "Hay Moulay Abdellah",
    "n": 2
   },
@@ -1170,14 +6660,6 @@
   },
   {
    "name": "Hay Rajaa",
-   "n": 2
-  },
-  {
-   "name": "Hay Tarik",
-   "n": 2
-  },
-  {
-   "name": "Hay Tasahol",
    "n": 2
   },
   {
@@ -1205,27 +6687,11 @@
    "n": 1
   },
   {
-   "name": "City Dar Es Salaam",
-   "n": 1
-  },
-  {
    "name": "Derb Abdellah",
    "n": 1
   },
   {
-   "name": "Derb Al Madania",
-   "n": 1
-  },
-  {
-   "name": "Derb Carlotti",
-   "n": 1
-  },
-  {
    "name": "Derb Douam",
-   "n": 1
-  },
-  {
-   "name": "Derb El Mitre",
    "n": 1
   },
   {
@@ -1234,6 +6700,10 @@
   },
   {
    "name": "Derb Lahjar",
+   "n": 1
+  },
+  {
+   "name": "Derb Mesfioui",
    "n": 1
   },
   {
@@ -1249,15 +6719,11 @@
    "n": 1
   },
   {
+   "name": "Hay Antaria",
+   "n": 1
+  },
+  {
    "name": "Hay Laalou",
-   "n": 1
-  },
-  {
-   "name": "Hay Laâyoune",
-   "n": 1
-  },
-  {
-   "name": "Hay Lmkansa",
    "n": 1
   },
   {
@@ -1282,6 +6748,14 @@
   },
   {
    "name": "Hay Smara",
+   "n": 1
+  },
+  {
+   "name": "Hay Tarik",
+   "n": 1
+  },
+  {
+   "name": "Hay Tasahol",
    "n": 1
   },
   {
