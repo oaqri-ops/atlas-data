@@ -1423,18 +1423,19 @@ def home_week(cities):
         tot[0] += st["n"]
         tot[1] += new or 0
         tot[2] += cuts or 0
-        cell = lambda v: "-" if v is None else str(v)
+        cell = lambda v: "-" if v is None else n(v)
         rows.append(f'              <tr><th scope="row"><a href="/{c["slug"]}/">{e(c["name"])}</a></th><td>{n(st["n"])}</td>'
                     f'<td>{cell(new)}</td><td{" class=\"cut\"" if cuts else ""}>{cell(cuts)}</td></tr>')
     with_changes = [(c, st) for c, st in cities if st["changes"]]
     # Aucune ville comparable au relevé précédent (premier relevé, changement de source) : "-" comme les villes
-    t_new, t_cuts = (str(tot[1]), tot[2]) if with_changes else ("-", None)
+    t_new, t_cuts = (n(tot[1]), tot[2]) if with_changes else ("-", None)
     total = (f'<tr><th scope="row">Total</th><td>{n(tot[0])}</td><td>{t_new}</td>'
-             f'<td{" class=\"cut\"" if t_cuts else ""}>{"-" if t_cuts is None else t_cuts}</td></tr>')
+             f'<td{" class=\"cut\"" if t_cuts else ""}>{"-" if t_cuts is None else n(t_cuts)}</td></tr>')
     if with_changes:
         c, st = with_changes[0]
-        span = between(st["changes"], st["date"])
-        foot = (f"Nouvelles annonces et baisses de prix : {span[0].lower() + span[1:]}. "
+        prev = long_date(st["changes"]["prev_date"])
+        foot = (f"En ligne : appartements à vendre retenus après retrait des doublons et des annonces incomplètes. "
+                f"Nouvelles : absentes du relevé du {prev}. Prix en baisse : prix demandé plus bas qu'au relevé du {prev}. "
                 "Prix demandés, pas prix de vente.")
     else:
         prev = [previous_raw(c["slug"], st["date"])[0] for c, st in cities]
@@ -1534,6 +1535,10 @@ def render_home(cfg, all_stats):
     city_list = join_fr([c["name"] for c, _ in cities])
     source = join_fr(sorted({SOURCE_NAMES.get(s, s.capitalize()) for _, st in cities for s in st["source"].split("+")}))
     week_rows, week_total, week_foot = home_week(cities)
+    changed = [st for _, st in cities if st["changes"]]
+    week_new = sum(st["changes"]["new"] for st in changed)
+    week_cuts = sum(len(st["changes"]["cuts"]) for st in changed)
+    prev_date = changed[0]["changes"]["prev_date"] if changed else None
     # Plusieurs portails dans le relevé (Avito et Mubawab) : l'offre Pro parle de pige multiportail sans doublons
     multi = any("+" in st["source"] for _, st in cities)
     dups = sum(st.get("cross_dups", 0) for _, st in cities)
@@ -1583,10 +1588,12 @@ def render_home(cfg, all_stats):
         "OG_DESC": e(f"Combien coûte le m² dans votre quartier ? Prix médians à {city_list}, "
                      f"sur {n(total)} annonces, mis à jour chaque lundi."),
         "LD_JSON": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
-        "HERO_LEDE": (f"Pour les agences de {e(city_list)} : {n(total)} annonces d'appartements à vendre {when} sur {source}"
-                      + (", un bien publié sur les deux portails compté une seule fois. " if multi else ". ")
-                      + "Les nouvelles annonces et les baisses de prix sont signalées d'un relevé à l'autre. "
-                      "Ce sont des prix demandés, pas des prix de vente."),
+        "HERO_LEDE": ((f"Depuis le {long_date(prev_date)}, {n(week_new)} nouvelles annonces sont apparues et "
+                       f"{n(week_cuts)} prix ont baissé dans les {len(cities)} villes. " if changed else
+                       f"{n(total)} annonces d'appartements à vendre {when} sur {source}. ")
+                      + f"Les agences Pro reçoivent ces annonces chaque lundi dans un fichier Excel, avec le titre, l'agence et le lien"
+                      + (", Avito et Mubawab réunis sans doublons." if multi else ".")),
+        "WEEK_TITLE": (f"Ce qui a changé depuis le {long_date(prev_date)}" if changed else f"Relevé du {long_date(date)}"),
         "AGENCY_H2": f"La pige {e(source)} de votre ville, chaque lundi",
         "AGENCY_P": (f"Pour les agences de {e(city_list)}. "
                      + (f"Les annonces des deux portails arrivent dans un seul fichier Excel, prêt à filtrer : titre, agence, prix, surface et lien. "
@@ -1598,7 +1605,7 @@ def render_home(cfg, all_stats):
                        + (f"toutes les annonces {e(source)}, sans doublons, " if multi else f"toutes les annonces {e(source)}, ")
                        + "dans un fichier Excel chaque lundi."),
         "PRO_ROW_ANNONCES": f"Toutes les annonces {e(source)} de votre ville" + (", sans doublons" if multi else ""),
-        "WEEK_INTRO": f"Relevé du {long_date(date)}, annonces exploitables par ville.",
+        "WEEK_INTRO": f"Relevé du {long_date(date)}, par ville.",
         "WEEK_ROWS": week_rows,
         "WEEK_TOTAL": week_total,
         "WEEK_FOOT": week_foot,
