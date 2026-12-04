@@ -11,10 +11,12 @@ Usage : APIFY_TOKEN=... python scripts/fetch_apify.py [--date AAAA-MM-JJ]
 import argparse
 import csv
 import datetime
+import http.client
 import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,12 +29,34 @@ RUN_TIMEOUT = 20 * 60      # secondes, par ville
 PAGE = 5000                # annonces par requête de lecture du dataset
 
 
+# Coupures réseau passagères (connexion interrompue, réponse incomplète, erreur 5xx ou 429) : les lectures (GET)
+# sont relancées. Le 23 et le 30 novembre 2026, une seule réponse tronquée pendant l'attente d'un run
+# (IncompleteRead) avait suffi à faire échouer tout le relevé.
+RETRY_DELAYS = (5, 15, 30, 60, 120)
+TRANSIENT = (http.client.IncompleteRead, http.client.RemoteDisconnected, ConnectionError, TimeoutError,
+             urllib.error.URLError, json.JSONDecodeError)
+
+
 def api(method, path, token, payload=None, **params):
     url = f"{API}{path}?" + urllib.parse.urlencode({"token": token, **params})
     data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(url, data=data, method=method, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return json.load(resp)
+    # Un POST (lancement d'un run) n'est jamais relancé : il risquerait de lancer deux runs.
+    delays = RETRY_DELAYS if method == "GET" else ()
+    for attempt in range(len(delays) + 1):
+        req = urllib.request.Request(url, data=data, method=method, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == len(delays):
+                raise
+            error = exc
+        except TRANSIENT as exc:
+            if attempt == len(delays):
+                raise
+            error = exc
+        print(f"  {method} {path} : {type(error).__name__}, nouvel essai dans {delays[attempt]} s", file=sys.stderr)
+        time.sleep(delays[attempt])
 
 
 def run_actor(actor, token, location, sources):
@@ -44,7 +68,7 @@ def run_actor(actor, token, location, sources):
     while run["status"] in ("READY", "RUNNING"):
         if time.time() > deadline:
             sys.exit(f"{location} : le run {run['id']} ne s'est pas terminé à temps")
-        run = api("GET", f"/actor-runs/{run['id']}", token, waitForFinish=60)["data"]
+        run = api("GET", f"/actor-runs/{run['id']}", token, waitForFinish=30)["data"]
     if run["status"] != "SUCCEEDED":
         message = run.get("statusMessage") or run["status"]
         sys.exit(f"{location} : le run {run['id']} a échoué ({message}). Aucun fichier écrit.")
