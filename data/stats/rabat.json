@@ -1,292 +1,92 @@
 {
- "n": 974,
+ "n": 971,
  "median": 20000,
  "median_price": 2600000,
  "median_surface": 126,
  "min": 2381,
  "max": 95556,
- "cross_dups": 78,
- "raw": 1551,
- "date": "2026-12-04",
+ "cross_dups": 81,
+ "raw": 1561,
+ "date": "2026-12-07",
  "source": "avito+mubawab",
  "source_name": "Avito et Mubawab",
  "changes": {
-  "new": 121,
-  "gone": 112,
+  "new": 28,
+  "gone": 26,
   "cuts": [
    {
-    "id": "57677261",
-    "district": "Agdal",
-    "surface": 134,
-    "bedrooms": 3,
-    "before": 4000000,
-    "after": 2700000,
-    "pct": -0.32499999999999996
-   },
-   {
-    "id": "58688817",
-    "district": "Hay Nahda",
-    "surface": 116,
-    "bedrooms": 3,
-    "before": 1900000,
-    "after": 1600000,
-    "pct": -0.1578947368421053
-   },
-   {
-    "id": "58789377",
-    "district": "Yacoub El Mansour",
-    "surface": 50,
-    "bedrooms": 2,
-    "before": 340000,
-    "after": 290000,
-    "pct": -0.1470588235294118
-   },
-   {
-    "id": "8451428",
+    "id": "57838926",
     "district": "Hassan",
-    "surface": 170,
-    "bedrooms": 3,
-    "before": 4500000,
-    "after": 4000000,
-    "pct": -0.11111111111111116
-   },
-   {
-    "id": "8353888",
-    "district": "Agdal",
-    "surface": 330,
-    "bedrooms": 4,
-    "before": 5030000,
-    "after": 4600000,
-    "pct": -0.08548707753479123
-   },
-   {
-    "id": "59037054",
-    "district": "Agdal",
-    "surface": 135,
-    "bedrooms": 3,
-    "before": 2200000,
-    "after": 2100000,
-    "pct": -0.045454545454545414
-   },
-   {
-    "id": "8450515",
-    "district": "Hay Riad",
-    "surface": 245,
-    "bedrooms": 4,
-    "before": 4700000,
-    "after": 4500000,
-    "pct": -0.04255319148936165
-   },
-   {
-    "id": "59050486",
-    "district": "Yacoub El Mansour",
-    "surface": 69,
-    "bedrooms": 2,
-    "before": 1550000,
-    "after": 1499000,
-    "pct": -0.032903225806451664
-   },
-   {
-    "id": "58965110",
-    "district": "Agdal",
-    "surface": 118,
-    "bedrooms": 4,
-    "before": 2200000,
-    "after": 2150000,
-    "pct": -0.022727272727272707
-   },
-   {
-    "id": "8397179",
-    "district": "Souissi",
-    "surface": 78,
+    "surface": 107,
     "bedrooms": 2,
     "before": 2600000,
-    "after": 2550000,
-    "pct": -0.019230769230769273
+    "after": 2300000,
+    "pct": -0.11538461538461542
+   },
+   {
+    "id": "8421604",
+    "district": "Quartier de l'Océan",
+    "surface": 244,
+    "bedrooms": 4,
+    "before": 2700000,
+    "after": 2500000,
+    "pct": -0.07407407407407407
+   },
+   {
+    "id": "58265783",
+    "district": "Hay Riad",
+    "surface": 118,
+    "bedrooms": 3,
+    "before": 4800000,
+    "after": 4600000,
+    "pct": -0.04166666666666663
    }
   ],
   "rises": [
    {
-    "id": "8446312",
-    "district": "Hay Riad",
-    "surface": 215,
-    "bedrooms": 3,
-    "before": 5000000,
-    "after": 5400000,
-    "pct": 0.08000000000000007
-   },
-   {
-    "id": "8452175",
-    "district": "Hay Riad",
-    "surface": 207,
-    "bedrooms": 4,
-    "before": 3400000,
-    "after": 5300000,
-    "pct": 0.5588235294117647
-   },
-   {
-    "id": "58949968",
+    "id": "58923964",
     "district": "Agdal",
-    "surface": 126,
-    "bedrooms": 3,
-    "before": 2300000,
-    "after": 2850000,
-    "pct": 0.23913043478260865
-   },
-   {
-    "id": "8422356",
-    "district": "Riyad Extension",
-    "surface": 85,
-    "bedrooms": 2,
-    "before": 2150000,
-    "after": 2250000,
-    "pct": 0.04651162790697683
-   },
-   {
-    "id": "8405158",
-    "district": "Hay Achchabab",
-    "surface": 112,
-    "bedrooms": 3,
-    "before": 1150000,
-    "after": 1160000,
-    "pct": 0.008695652173912993
-   },
-   {
-    "id": "58003327",
-    "district": "Hay Riad",
-    "surface": 150,
-    "bedrooms": 3,
-    "before": 3800000,
-    "after": 3900000,
-    "pct": 0.026315789473684292
-   },
-   {
-    "id": "56272533",
-    "district": "Agdal",
-    "surface": 170,
+    "surface": 200,
     "bedrooms": 3,
     "before": 3300000,
     "after": 3500000,
     "pct": 0.06060606060606055
-   },
-   {
-    "id": "58547308",
-    "district": "Yacoub El Mansour",
-    "surface": 112,
-    "bedrooms": 3,
-    "before": 1150000,
-    "after": 1160000,
-    "pct": 0.008695652173912993
-   },
-   {
-    "id": "58537169",
-    "district": "Yacoub El Mansour",
-    "surface": 112,
-    "bedrooms": 2,
-    "before": 1150000,
-    "after": 1160000,
-    "pct": 0.008695652173912993
-   },
-   {
-    "id": "58155927",
-    "district": "Hassan",
-    "surface": 93,
-    "bedrooms": 3,
-    "before": 1520000,
-    "after": 1550000,
-    "pct": 0.019736842105263053
-   },
-   {
-    "id": "58461785",
-    "district": "Agdal",
-    "surface": 190,
-    "bedrooms": 3,
-    "before": 2900000,
-    "after": 3100000,
-    "pct": 0.06896551724137923
-   },
-   {
-    "id": "57780764",
-    "district": "Agdal",
-    "surface": 153,
-    "bedrooms": 3,
-    "before": 3500000,
-    "after": 3600000,
-    "pct": 0.02857142857142847
    }
   ],
   "trend": {
-   "before": 19808,
+   "before": 20000,
    "after": 20000,
-   "pct": 0.009696715863463101
+   "pct": 0.0
   },
-  "prev_date": "2026-11-18",
-  "days": 16,
+  "prev_date": "2026-12-04",
+  "days": 3,
   "quartiers": {
    "Souissi": {
-    "new": 7,
-    "gone": 6,
-    "cuts": [
-     {
-      "id": "8397179",
-      "district": "Souissi",
-      "surface": 78,
-      "bedrooms": 2,
-      "before": 2600000,
-      "after": 2550000,
-      "pct": -0.019230769230769273
-     }
-    ],
+    "new": 1,
+    "gone": 0,
+    "cuts": [],
     "rises": [],
     "trend": {
-     "before": 29412,
-     "after": 30294,
-     "pct": 0.030000000000000027
+     "before": 30294,
+     "after": 30588,
+     "pct": 0.009708737864077666
     }
    },
    "Hay Riad": {
-    "new": 33,
-    "gone": 23,
+    "new": 3,
+    "gone": 8,
     "cuts": [
      {
-      "id": "8450515",
+      "id": "58265783",
       "district": "Hay Riad",
-      "surface": 245,
-      "bedrooms": 4,
-      "before": 4700000,
-      "after": 4500000,
-      "pct": -0.04255319148936165
+      "surface": 118,
+      "bedrooms": 3,
+      "before": 4800000,
+      "after": 4600000,
+      "pct": -0.04166666666666663
      }
     ],
-    "rises": [
-     {
-      "id": "8446312",
-      "district": "Hay Riad",
-      "surface": 215,
-      "bedrooms": 3,
-      "before": 5000000,
-      "after": 5400000,
-      "pct": 0.08000000000000007
-     },
-     {
-      "id": "8452175",
-      "district": "Hay Riad",
-      "surface": 207,
-      "bedrooms": 4,
-      "before": 3400000,
-      "after": 5300000,
-      "pct": 0.5588235294117647
-     },
-     {
-      "id": "58003327",
-      "district": "Hay Riad",
-      "surface": 150,
-      "bedrooms": 3,
-      "before": 3800000,
-      "after": 3900000,
-      "pct": 0.026315789473684292
-     }
-    ],
+    "rises": [],
     "trend": {
      "before": 25000,
      "after": 25000,
@@ -294,203 +94,139 @@
     }
    },
    "Agdal": {
-    "new": 26,
-    "gone": 21,
-    "cuts": [
-     {
-      "id": "57677261",
-      "district": "Agdal",
-      "surface": 134,
-      "bedrooms": 3,
-      "before": 4000000,
-      "after": 2700000,
-      "pct": -0.32499999999999996
-     },
-     {
-      "id": "8353888",
-      "district": "Agdal",
-      "surface": 330,
-      "bedrooms": 4,
-      "before": 5030000,
-      "after": 4600000,
-      "pct": -0.08548707753479123
-     },
-     {
-      "id": "59037054",
-      "district": "Agdal",
-      "surface": 135,
-      "bedrooms": 3,
-      "before": 2200000,
-      "after": 2100000,
-      "pct": -0.045454545454545414
-     },
-     {
-      "id": "58965110",
-      "district": "Agdal",
-      "surface": 118,
-      "bedrooms": 4,
-      "before": 2200000,
-      "after": 2150000,
-      "pct": -0.022727272727272707
-     }
-    ],
+    "new": 6,
+    "gone": 4,
+    "cuts": [],
     "rises": [
      {
-      "id": "58949968",
+      "id": "58923964",
       "district": "Agdal",
-      "surface": 126,
-      "bedrooms": 3,
-      "before": 2300000,
-      "after": 2850000,
-      "pct": 0.23913043478260865
-     },
-     {
-      "id": "56272533",
-      "district": "Agdal",
-      "surface": 170,
+      "surface": 200,
       "bedrooms": 3,
       "before": 3300000,
       "after": 3500000,
       "pct": 0.06060606060606055
-     },
-     {
-      "id": "58461785",
-      "district": "Agdal",
-      "surface": 190,
-      "bedrooms": 3,
-      "before": 2900000,
-      "after": 3100000,
-      "pct": 0.06896551724137923
-     },
-     {
-      "id": "57780764",
-      "district": "Agdal",
-      "surface": 153,
-      "bedrooms": 3,
-      "before": 3500000,
-      "after": 3600000,
-      "pct": 0.02857142857142847
      }
     ],
     "trend": {
-     "before": 20161,
-     "after": 20245,
-     "pct": 0.004171779141104226
+     "before": 20245,
+     "after": 20290,
+     "pct": 0.002195871761089263
     }
    },
    "Haut Agdal": {
-    "new": 4,
-    "gone": 7,
-    "cuts": [],
-    "rises": [],
-    "trend": {
-     "before": 19433,
-     "after": 19608,
-     "pct": 0.00899340994302733
-    }
-   },
-   "Aviation - Mabella": {
     "new": 1,
     "gone": 1,
     "cuts": [],
     "rises": [],
-    "trend": null
-   },
-   "Hassan": {
-    "new": 11,
-    "gone": 11,
-    "cuts": [
-     {
-      "id": "8451428",
-      "district": "Hassan",
-      "surface": 170,
-      "bedrooms": 3,
-      "before": 4500000,
-      "after": 4000000,
-      "pct": -0.11111111111111116
-     }
-    ],
-    "rises": [
-     {
-      "id": "58155927",
-      "district": "Hassan",
-      "surface": 93,
-      "bedrooms": 3,
-      "before": 1520000,
-      "after": 1550000,
-      "pct": 0.019736842105263053
-     }
-    ],
     "trend": {
-     "before": 18875,
-     "after": 18875,
-     "pct": 0.0
+     "before": 19608,
+     "after": 20064,
+     "pct": 0.023248407643312152
     }
    },
+   "Hassan": {
+    "new": 2,
+    "gone": 2,
+    "cuts": [
+     {
+      "id": "57838926",
+      "district": "Hassan",
+      "surface": 107,
+      "bedrooms": 2,
+      "before": 2600000,
+      "after": 2300000,
+      "pct": -0.11538461538461542
+     }
+    ],
+    "rises": [],
+    "trend": {
+     "before": 18875,
+     "after": 19083,
+     "pct": 0.011037527593819041
+    }
+   },
+   "Aviation - Mabella": {
+    "new": 0,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": null
+   },
    "Médina de Rabat": {
-    "new": 1,
-    "gone": 4,
+    "new": 0,
+    "gone": 0,
     "cuts": [],
     "rises": [],
     "trend": null
    },
    "Hay El Menzah": {
     "new": 0,
-    "gone": 1,
+    "gone": 0,
     "cuts": [],
     "rises": [],
     "trend": null
    },
    "Guich Oudaya": {
-    "new": 5,
-    "gone": 6,
+    "new": 3,
+    "gone": 0,
     "cuts": [],
     "rises": [],
     "trend": {
-     "before": 16372,
-     "after": 16344,
-     "pct": -0.001706970128022789
+     "before": 16344,
+     "after": 16372,
+     "pct": 0.0017098888572242288
     }
    },
    "Quartier de l'Océan": {
-    "new": 1,
-    "gone": 4,
-    "cuts": [],
+    "new": 0,
+    "gone": 2,
+    "cuts": [
+     {
+      "id": "8421604",
+      "district": "Quartier de l'Océan",
+      "surface": 244,
+      "bedrooms": 4,
+      "before": 2700000,
+      "after": 2500000,
+      "pct": -0.07407407407407407
+     }
+    ],
     "rises": [],
     "trend": {
-     "before": 16605,
-     "after": 16304,
-     "pct": -0.018095700752975508
+     "before": 16304,
+     "after": 16327,
+     "pct": 0.0013605442176871652
     }
    },
    "Hay el Fath": {
-    "new": 7,
-    "gone": 3,
+    "new": 0,
+    "gone": 2,
     "cuts": [],
     "rises": [],
     "trend": {
-     "before": 15865,
+     "before": 16250,
      "after": 16250,
-     "pct": 0.024285505978419275
+     "pct": 0.0
+    }
+   },
+   "Diour Jamaa": {
+    "new": 2,
+    "gone": 0,
+    "cuts": [],
+    "rises": [],
+    "trend": {
+     "before": 15351,
+     "after": 15591,
+     "pct": 0.015668202764977046
     }
    },
    "Kébibat": {
     "new": 2,
-    "gone": 1,
+    "gone": 0,
     "cuts": [],
     "rises": [],
     "trend": null
-   },
-   "Diour Jamaa": {
-    "new": 2,
-    "gone": 4,
-    "cuts": [],
-    "rises": [],
-    "trend": {
-     "before": 16071,
-     "after": 15351,
-     "pct": -0.04483430799220267
-    }
    },
    "Aakkari": {
     "new": 0,
@@ -500,82 +236,34 @@
     "trend": null
    },
    "Yacoub El Mansour": {
-    "new": 6,
-    "gone": 4,
-    "cuts": [
-     {
-      "id": "58789377",
-      "district": "Yacoub El Mansour",
-      "surface": 50,
-      "bedrooms": 2,
-      "before": 340000,
-      "after": 290000,
-      "pct": -0.1470588235294118
-     },
-     {
-      "id": "59050486",
-      "district": "Yacoub El Mansour",
-      "surface": 69,
-      "bedrooms": 2,
-      "before": 1550000,
-      "after": 1499000,
-      "pct": -0.032903225806451664
-     }
-    ],
-    "rises": [
-     {
-      "id": "58547308",
-      "district": "Yacoub El Mansour",
-      "surface": 112,
-      "bedrooms": 3,
-      "before": 1150000,
-      "after": 1160000,
-      "pct": 0.008695652173912993
-     },
-     {
-      "id": "58537169",
-      "district": "Yacoub El Mansour",
-      "surface": 112,
-      "bedrooms": 2,
-      "before": 1150000,
-      "after": 1160000,
-      "pct": 0.008695652173912993
-     }
-    ],
+    "new": 1,
+    "gone": 1,
+    "cuts": [],
+    "rises": [],
     "trend": {
-     "before": 12500,
+     "before": 12778,
      "after": 12778,
-     "pct": 0.022222222222222143
+     "pct": 0.0
     }
    },
    "Hay Nahda": {
-    "new": 2,
-    "gone": 3,
-    "cuts": [
-     {
-      "id": "58688817",
-      "district": "Hay Nahda",
-      "surface": 116,
-      "bedrooms": 3,
-      "before": 1900000,
-      "after": 1600000,
-      "pct": -0.1578947368421053
-     }
-    ],
+    "new": 1,
+    "gone": 2,
+    "cuts": [],
     "rises": [],
     "trend": {
-     "before": 9556,
-     "after": 9589,
-     "pct": 0.003405826458142025
+     "before": 9589,
+     "after": 10000,
+     "pct": 0.04287204102915765
     }
    }
   }
  },
  "quartiers": [
   {
-   "n": 56,
-   "median": 30294,
-   "median_price": 5050000,
+   "n": 57,
+   "median": 30588,
+   "median_price": 5100000,
    "median_surface": 170,
    "min": 14189,
    "max": 48077,
@@ -584,10 +272,10 @@
    "rank": 1
   },
   {
-   "n": 255,
+   "n": 249,
    "median": 25000,
    "median_price": 3850000,
-   "median_surface": 157,
+   "median_surface": 156,
    "min": 10000,
    "max": 48837,
    "name": "Hay Riad",
@@ -596,7 +284,7 @@
   },
   {
    "n": 203,
-   "median": 20245,
+   "median": 20290,
    "median_price": 2700000,
    "median_surface": 140,
    "min": 2381,
@@ -607,14 +295,25 @@
   },
   {
    "n": 27,
-   "median": 19608,
+   "median": 20064,
    "median_price": 4000000,
-   "median_surface": 208,
+   "median_surface": 200,
    "min": 9111,
    "max": 28571,
    "name": "Haut Agdal",
    "slug": "haut-agdal",
    "rank": 4
+  },
+  {
+   "n": 60,
+   "median": 19083,
+   "median_price": 2150000,
+   "median_surface": 104,
+   "min": 3000,
+   "max": 50781,
+   "name": "Hassan",
+   "slug": "hassan",
+   "rank": 5
   },
   {
    "n": 10,
@@ -625,17 +324,6 @@
    "max": 23239,
    "name": "Aviation - Mabella",
    "slug": "aviation-mabella",
-   "rank": 5
-  },
-  {
-   "n": 62,
-   "median": 18875,
-   "median_price": 2212500,
-   "median_surface": 107,
-   "min": 3000,
-   "max": 50781,
-   "name": "Hassan",
-   "slug": "hassan",
    "rank": 6
   },
   {
@@ -661,10 +349,10 @@
    "rank": 8
   },
   {
-   "n": 38,
-   "median": 16344,
-   "median_price": 1375000,
-   "median_surface": 80,
+   "n": 41,
+   "median": 16372,
+   "median_price": 1400000,
+   "median_surface": 84,
    "min": 8000,
    "max": 24444,
    "name": "Guich Oudaya",
@@ -672,10 +360,10 @@
    "rank": 9
   },
   {
-   "n": 43,
-   "median": 16304,
+   "n": 41,
+   "median": 16327,
    "median_price": 1630000,
-   "median_surface": 95,
+   "median_surface": 94,
    "min": 7937,
    "max": 26582,
    "name": "Quartier de l'Océan",
@@ -683,10 +371,10 @@
    "rank": 10
   },
   {
-   "n": 34,
+   "n": 32,
    "median": 16250,
-   "median_price": 1635000,
-   "median_surface": 96,
+   "median_price": 1610000,
+   "median_surface": 95,
    "min": 9223,
    "max": 41989,
    "name": "Hay el Fath",
@@ -694,25 +382,25 @@
    "rank": 11
   },
   {
-   "n": 10,
-   "median": 15921,
-   "median_price": 1700000,
-   "median_surface": 104,
-   "min": 12000,
-   "max": 28571,
-   "name": "Kébibat",
-   "slug": "kebibat",
-   "rank": 12
-  },
-  {
-   "n": 27,
-   "median": 15351,
+   "n": 29,
+   "median": 15591,
    "median_price": 1500000,
    "median_surface": 109,
    "min": 6000,
    "max": 20482,
    "name": "Diour Jamaa",
    "slug": "diour-jamaa",
+   "rank": 12
+  },
+  {
+   "n": 12,
+   "median": 15359,
+   "median_price": 1900000,
+   "median_surface": 108,
+   "min": 12000,
+   "max": 28571,
+   "name": "Kébibat",
+   "slug": "kebibat",
    "rank": 13
   },
   {
@@ -738,10 +426,10 @@
    "rank": 15
   },
   {
-   "n": 33,
-   "median": 9589,
-   "median_price": 900000,
-   "median_surface": 95,
+   "n": 32,
+   "median": 10000,
+   "median_price": 940000,
+   "median_surface": 92,
    "min": 7143,
    "max": 95556,
    "name": "Hay Nahda",
@@ -757,10 +445,6 @@
   {
    "name": "El Youssoufia",
    "n": 6
-  },
-  {
-   "name": "Mabella",
-   "n": 4
   },
   {
    "name": "Massira",
@@ -783,6 +467,14 @@
    "n": 3
   },
   {
+   "name": "Les Orangers",
+   "n": 3
+  },
+  {
+   "name": "Mabella",
+   "n": 3
+  },
+  {
    "name": "Al Kamra",
    "n": 2
   },
@@ -799,8 +491,8 @@
    "n": 2
   },
   {
-   "name": "Les Orangers",
-   "n": 2
+   "name": "Abi Ragrag",
+   "n": 1
   },
   {
    "name": "Aviation",
