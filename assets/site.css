@@ -583,3 +583,7 @@ h1,h2,h3{font-stretch:112%;font-weight:650;letter-spacing:-.02em}
   .presets{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .presets button{white-space:nowrap;min-height:44px;font-size:14px}
 }
+.sectors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px;margin-top:32px}
+.sector{padding:24px}.sector h3{font-size:19px}.sector p{margin-top:8px;color:var(--muted);font-size:15px}.sector .sector-median{color:var(--ink)}
+.sector-list{list-style:none;margin:14px 0 0;padding:0;font-size:15px}.sector-list li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--line)}
+.sector-list span{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}

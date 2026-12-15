@@ -58,6 +58,48 @@ def load_presentations():
 PRESENTATIONS = load_presentations()
 
 
+def load_villes():
+    """Présentation des villes et secteurs de quartiers (data/villes.json), écrits à la main."""
+    path = os.path.join(ROOT, "data", "villes.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf8") as f:
+        return json.load(f)
+
+
+VILLES = load_villes()
+
+
+def city_intro_section(city, st):
+    """Le marché en bref : texte de la ville et quartiers groupés par secteur, avec la médiane de chaque secteur."""
+    v = VILLES.get(city["slug"])
+    if not v:
+        return ""
+    cname = city["name"]
+    by_slug = {q["slug"]: q for q in st["ranked"]}
+    cards = []
+    for sec in v.get("secteurs", []):
+        qs = sorted((by_slug[s] for s in sec["quartiers"] if s in by_slug), key=lambda q: -q["median"])
+        if not qs:
+            continue
+        rows = [r["ppm2"] for q in qs for r in q["rows"]]
+        lis = "".join(f'<li><a href="/{city["slug"]}/{q["slug"]}/">{e(q["name"])}</a><span>{n(q["median"])}</span></li>' for q in qs)
+        cards.append(f'''<div class="card sector"><h3>{e(sec["titre"])}</h3><p>{e(sec["texte"])}</p>
+          <p class="sector-median">Médiane du secteur : <strong>{n(statistics.median(rows))} MAD/m²</strong> sur {n(len(rows))} annonces</p>
+          <ul class="sector-list">{lis}</ul></div>''')
+    intro = "".join(f"<p>{e(p)}</p>" for p in v.get("intro", []))
+    grid = f'''
+        <div class="sectors">{"".join(cards)}</div>
+        <p class="card-foot">Prix médian demandé en MAD/m² de chaque quartier classé. Les secteurs sont un regroupement indicatif.</p>''' if cards else ""
+    return f"""
+    <section class="block" id="secteurs" aria-labelledby="secteurs-title">
+      <div class="shell">
+        <div class="block-copy presentation"><h2 id="secteurs-title">Le marché de {e(cname)} en bref</h2>{intro}</div>{grid}
+      </div>
+    </section>
+"""
+
+
 def presentation_block(city, q):
     paras = PRESENTATIONS.get(city["slug"], {}).get(q["slug"])
     if not paras:
@@ -1060,9 +1102,20 @@ def city_faq(city, st, cfg):
     q3 = (f"Au prix médian demandé, environ {join_fr([f'{m2(q['median'])} m² {q['prep']}' for q in ranked])}. "
           if ranked else f"Au prix médian demandé de la ville, environ {m2(st['median'])} m². ")
     q3 += "Les petites surfaces étant souvent plus chères au m², peu d'annonces affichent réellement ce prix dans les quartiers les plus chers."
+    extra = []
+    if len(ranked) >= 6:
+        cheap = ranked[-3:][::-1]
+        extra.append((f"Quels sont les quartiers les moins chers de {cname} ?",
+                      f"Parmi les quartiers comptant {rank_rule(cfg)}, les prix médians demandés les plus bas sont "
+                      f"{join_fr([f'{prep(q['name'], cfg)} ({n(q['median'])} MAD/m²)' for q in cheap])}."))
+        most = sorted(ranked, key=lambda q: -q["n"])[:3]
+        extra.append((f"Dans quels quartiers de {cname} trouve-t-on le plus d'annonces ?",
+                      f"{cap(join_fr([f'{named(q['name'], cfg)} ({n(q['n'])} annonces, {n(q['median'])} MAD/m²)' for q in most]))} "
+                      f"concentrent le plus d'appartements à vendre dans le relevé du {long_date(date)}."))
     faq = [(f"Quel est le prix au m² d'un appartement à {cname} ?", q1),
            (f"Quel est le quartier le plus cher de {cname} ?", q2),
            (f"Que peut-on acheter avec 1 million de dirhams à {cname} ?", q3),
+           *extra,
            ("Ces prix sont-ils des prix de vente ?",
             "Non. Ce sont les prix demandés dans les annonces, avant négociation. Ils décrivent l'offre publiée et ses écarts entre quartiers, pas le prix final signé chez le notaire.")]
     html_ = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)
@@ -1144,7 +1197,7 @@ def city_page(city, st, cfg):
     <section class="page-hero" aria-labelledby="page-title">
       <div class="shell">
         {crumbs([("Accueil", "/"), (cname, path)])}
-        <h1 id="page-title">Prix immobilier à {e(cname)}, quartier par quartier</h1>
+        <h1 id="page-title">Prix au m² à {e(cname)}, quartier par quartier</h1>
         <p class="hero-lede">Le prix médian demandé au m² des appartements à vendre à {e(cname)}, à partir de {st['n']} annonces relevées sur {st['source_name']} le {long_date(date)}. Les chiffres sont mis à jour chaque semaine.</p>
         <div class="facts">
           <div class="hl"><span>Prix médian à {e(cname)}</span><strong>{n(st['median'])}</strong><small>MAD/m²</small></div>
@@ -1153,7 +1206,7 @@ def city_page(city, st, cfg):
         </div>{since_line(st['changes'], st['changes'], 'de ' + e(cname), '#evolution') if st['changes'] else ''}
       </div>
     </section>
-{city_calc_section(city, st, cfg)}{city_chart_section(city, st, cfg, rank_text)}{changes_block(city, st)}
+{city_intro_section(city, st)}{city_calc_section(city, st, cfg)}{city_chart_section(city, st, cfg, rank_text)}{changes_block(city, st)}
     <section class="block" aria-labelledby="tableau-title">
       <div class="shell">
         <h2 id="tableau-title" style="margin-bottom:20px">Ce que permet 1 million de MAD</h2>
