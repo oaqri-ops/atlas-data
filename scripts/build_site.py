@@ -46,6 +46,32 @@ def load_config():
         return json.load(f)
 
 
+def load_presentations():
+    """Textes de présentation des quartiers (data/quartiers.json), écrits à la main."""
+    path = os.path.join(ROOT, "data", "quartiers.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf8") as f:
+        return json.load(f)
+
+
+PRESENTATIONS = load_presentations()
+
+
+def presentation_block(city, q):
+    paras = PRESENTATIONS.get(city["slug"], {}).get(q["slug"])
+    if not paras:
+        return ""
+    body = "".join(f"<p>{e(p)}</p>" for p in paras)
+    return f"""
+    <section class="block" aria-labelledby="quartier-title">
+      <div class="shell"><div class="block-copy presentation">
+        <h2 id="quartier-title">Le quartier en quelques mots</h2>{body}
+      </div></div>
+    </section>
+"""
+
+
 def latest_raw(slug):
     files = sorted(glob.glob(os.path.join(ROOT, "data", "raw", f"{slug}-*.csv")))
     if not files:
@@ -784,7 +810,7 @@ def quartier_page(city, st, q, cfg):
         </div>{since_line(st['changes'], st['changes']['quartiers'].get(name), 'du quartier') if st['changes'] and st['changes']['quartiers'].get(name) else ''}{sample}
       </div>
     </section>
-
+{presentation_block(city, q)}
     <section class="block" aria-labelledby="budget-title">
       <div class="shell block-grid">
         <div class="block-copy">

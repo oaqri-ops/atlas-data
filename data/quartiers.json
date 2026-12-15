@@ -1,0 +1,71 @@
+{
+  "_note": "Présentation des quartiers, affichée sur leur page. Clé : slug de la ville, puis slug du quartier. Un paragraphe par élément. Pas de chiffres ici : ils sont recalculés à chaque relevé.",
+  "casablanca": {
+    "les-princesses": [
+      "Les Princesses est un quartier résidentiel de l'arrondissement de Maârif, au sud-ouest du centre de Casablanca. On y trouve surtout des immeubles de standing moyen à haut, quelques villas et des rues calmes, à quelques minutes des commerces du Maârif.",
+      "Sa proximité avec le Maârif en fait un quartier recherché par les familles et les cadres qui veulent rester près du centre sans en subir l'animation."
+    ],
+    "quartier-des-hopitaux": [
+      "Le Quartier des Hôpitaux doit son nom au CHU Ibn Rochd, le grand centre hospitalier universitaire de Casablanca, et à la faculté de médecine voisine. Il se situe au sud du centre-ville.",
+      "Le bâti mêle immeubles anciens et résidences plus récentes. La demande vient en partie des professionnels de santé et des étudiants, ce qui soutient aussi la location."
+    ],
+    "maarif": [
+      "Le Maârif est l'un des quartiers les plus centraux et les plus animés de Casablanca : rues commerçantes, boutiques de prêt-à-porter, restaurants et bureaux. Le Twin Center marque sa lisière, sur le boulevard Zerktouni.",
+      "On y trouve surtout des appartements en immeuble, de l'ancien comme du neuf. C'est un marché profond, avec beaucoup d'annonces, où l'état de l'immeuble et l'étage pèsent fortement sur le prix."
+    ],
+    "bourgogne": [
+      "Bourgogne est un quartier résidentiel dense à l'ouest du centre-ville de Casablanca, à proximité de la mosquée Hassan II et du front de mer.",
+      "Le parc est composé surtout d'immeubles d'appartements, souvent anciens, avec quelques résidences récentes. Sa position entre le centre-ville, la Corniche et Anfa en fait un quartier recherché."
+    ],
+    "ain-diab": [
+      "Aïn Diab est le quartier balnéaire de Casablanca, le long de la Corniche à l'ouest de la ville : plages, hôtels, restaurants et, à proximité, le Morocco Mall.",
+      "L'offre va des appartements en résidence avec vue mer aux villas. Les prix varient fortement selon la vue et la distance à la Corniche, ce qui explique l'écart important entre les annonces d'un même quartier."
+    ],
+    "oasis": [
+      "Oasis est un quartier résidentiel au sud du Maârif, connu pour ses villas et ses rues arborées. Il est desservi par la gare de Casa-Oasis.",
+      "À côté des villas, de nombreuses résidences d'appartements se sont construites. Le quartier attire les familles qui cherchent du calme à distance raisonnable du centre."
+    ],
+    "bouskoura": [
+      "Bouskoura est une commune au sud de Casablanca, rattachée ici aux quartiers de la ville. Elle est connue pour sa forêt, ses golfs et la Ville Verte, un grand projet résidentiel.",
+      "L'offre est récente : résidences fermées, appartements avec espaces verts et villas, pour des acheteurs qui acceptent des trajets plus longs vers le centre de Casablanca."
+    ],
+    "lissasfa": [
+      "Lissasfa est un quartier du sud-ouest de Casablanca, le long de la route d'El Jadida. Il mêle une zone industrielle et des ensembles résidentiels récents.",
+      "Le quartier attire les acheteurs qui cherchent un appartement récent, souvent dans des résidences avec parking, loin de l'animation des quartiers centraux."
+    ]
+  },
+  "rabat": {
+    "hay-riad": [
+      "Hay Riad est un quartier résidentiel moderne au sud de Rabat, aménagé à partir des années 1980. Il est traversé par l'avenue Annakhil, qui concentre sièges d'entreprises, administrations et commerces, autour du centre commercial Mahaj Riad.",
+      "On y trouve des villas, des immeubles de standing et de nombreuses résidences récentes. C'est l'un des quartiers les plus demandés de Rabat par les familles et les cadres."
+    ],
+    "agdal": [
+      "L'Agdal est un quartier central de Rabat, au sud-ouest du centre-ville. Il est desservi par la gare de Rabat-Agdal, où s'arrête le train à grande vitesse, et proche de l'université Mohammed V.",
+      "Animé et commerçant, avec l'avenue de France et la rue Oued Fès, il compte surtout des appartements en immeuble. La présence des étudiants et des administrations y entretient aussi une forte demande locative."
+    ]
+  },
+  "tanger": {
+    "ziatene": [
+      "Ziatene est un quartier du sud de Tanger qui s'est fortement développé ces dernières années, avec de nombreux programmes résidentiels récents.",
+      "L'offre est surtout composée d'appartements neufs ou récents, en résidence."
+    ],
+    "du-golf": [
+      "Le quartier du Golf s'étend autour du golf de Tanger, à l'ouest du centre-ville. C'est un secteur résidentiel recherché, avec des villas et des résidences de standing.",
+      "Sa proximité avec le centre, ses espaces verts et son calme en font un quartier prisé."
+    ],
+    "la-nouvelle-ville-ibn-battouta": [
+      "La Nouvelle Ville Ibn Battouta est une ville nouvelle aménagée par le groupe Al Omrane en périphérie de Tanger, pour accueillir une partie de la croissance de la ville.",
+      "L'offre y est récente : résidences d'appartements, souvent en programme économique ou intermédiaire, et quelques villas, pour des acheteurs qui acceptent une distance plus grande au centre."
+    ]
+  },
+  "marrakech": {
+    "massira-2": [
+      "Massira 2 fait partie du grand ensemble résidentiel de la Massira, à l'ouest de Marrakech, construit par tranches (Massira 1, 2 et 3) dans l'arrondissement de Ménara.",
+      "C'est un quartier d'habitat populaire et intermédiaire, avec des immeubles et des maisons, des commerces de proximité et des écoles."
+    ],
+    "gueliz": [
+      "Guéliz est le centre de la ville nouvelle de Marrakech, créé pendant le protectorat. Il s'organise autour de l'avenue Mohammed V et concentre commerces, restaurants, bureaux et galeries, à quelques minutes de la médina.",
+      "On y trouve surtout des appartements en immeuble, anciens ou récents. Très demandé, autant par les résidents que par les investisseurs en location, c'est l'un des marchés les plus actifs de Marrakech."
+    ]
+  }
+}
