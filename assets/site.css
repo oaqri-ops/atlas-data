@@ -446,6 +446,7 @@
 .strip .axis-line{top:85px}
 .strip .pt{top:calc(85px + var(--y))}
 @media (min-width:1041px){.block-copy{position:sticky;top:100px}}
+.presentation{position:static}.presentation p{max-width:46em}
 @media (max-width:600px){.page-hero .hero-lede{font-size:16px}.block{padding:56px 0}.block-copy .btn{width:100%}.pro-actions .btn{flex:1 1 100%}}
 
 /* Évolution depuis le relevé précédent */
