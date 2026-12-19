@@ -1,0 +1,31 @@
+{
+  "_note": "Présentation des villes, affichée en haut de leur page. intro : un paragraphe par élément. secteurs : groupes de quartiers (slugs), avec leur médiane recalculée à chaque relevé. Pas de chiffres dans les textes.",
+  "marrakech": {
+    "intro": [
+      "Marrakech offre un marché immobilier très contrasté. Les appartements du centre moderne, autour de Guéliz et de l'Hivernage, côtoient de grands quartiers résidentiels plus abordables, et la ville s'étend le long des routes qui en sortent, où se construit l'essentiel des programmes neufs.",
+      "Le marché attire aussi des investisseurs, en particulier pour la location touristique. C'est l'une des raisons des écarts importants entre quartiers, et parfois entre deux annonces d'un même quartier."
+    ],
+    "secteurs": [
+      {
+        "titre": "Le centre moderne",
+        "texte": "Guéliz et l'Hivernage forment le cœur de la ville nouvelle, entre la gare et la médina. C'est là que se concentrent le plus d'annonces, surtout des appartements en immeuble.",
+        "quartiers": ["gueliz", "hivernage", "centre-ville", "victor-hugo", "majorelle", "semlalia", "el-ghoul"]
+      },
+      {
+        "titre": "Agdal et l'avenue Mohammed VI",
+        "texte": "Au sud de la ville, autour de l'avenue Mohammed VI et de ses hôtels, des résidences récentes de standing, souvent recherchées pour la location.",
+        "quartiers": ["agdal", "av-mohammed-vi", "riad-al-atlas"]
+      },
+      {
+        "titre": "Les grands quartiers résidentiels",
+        "texte": "Massira, M'Hamid, Azzouzia, Mabrouka ou Daoudiate : des quartiers d'habitat, avec beaucoup d'appartements familiaux à des prix plus accessibles.",
+        "quartiers": ["m-hamid", "massira", "massira-1", "massira-2", "massira-3", "azzouzia", "mabrouka", "es-saada", "daoudiate", "hay-izdihar", "allal-el-fassi", "targa", "hay-targa", "hay-charaf", "azli", "sidi-youssef-ben-ali", "amerchich", "socoma"]
+      },
+      {
+        "titre": "La Palmeraie et les routes",
+        "texte": "La Palmeraie est le secteur des villas et des résidences de standing. Le long des routes de Casablanca, de Safi, d'Amezmiz ou de l'Ourika se construisent les programmes neufs, avec des prix qui varient beaucoup selon la distance au centre.",
+        "quartiers": ["palmeraie", "route-de-casablanca", "route-de-safi", "route-d-amezmiz", "route-d-ourika", "route-de-fes", "route-de-tahanaoute", "route-de-ouarzazate", "route-d-agadir-essaouira", "route-de-tamansourt", "les-portes-de-marrakech"]
+      }
+    ]
+  }
+}
