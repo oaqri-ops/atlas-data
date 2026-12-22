@@ -1099,8 +1099,11 @@ def city_faq(city, st, cfg):
               f"{n(ranked[0]['median'])} MAD/m². Les autres quartiers ont trop peu d'annonces pour une médiane fiable.")
     else:
         q2 = f"Aucun quartier de {cname} ne compte encore au moins {minimum} annonces dans ce relevé : trop peu pour comparer les médianes."
-    q3 = (f"Au prix médian demandé, environ {join_fr([f'{m2(q['median'])} m² {q['prep']}' for q in ranked])}. "
-          if ranked else f"Au prix médian demandé de la ville, environ {m2(st['median'])} m². ")
+    q3 = f"Au prix médian demandé de {cname} ({n(st['median'])} MAD/m²), environ {m2(st['median'])} m². "
+    if len(ranked) >= 2:
+        top, bot = ranked[0], ranked[-1]
+        q3 += (f"Selon le quartier, cela va d'environ {m2(top['median'])} m² {top['prep']} à {m2(bot['median'])} m² {bot['prep']}. "
+               "Le tableau « Ce que permet 1 million de MAD » donne le détail pour chaque quartier. ")
     q3 += "Les petites surfaces étant souvent plus chères au m², peu d'annonces affichent réellement ce prix dans les quartiers les plus chers."
     extra = []
     if len(ranked) >= 6:
